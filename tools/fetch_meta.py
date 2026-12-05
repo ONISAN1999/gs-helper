@@ -103,40 +103,50 @@ JS_PULL_COMPS = r"""
     // --- บอร์ดรายเลเวล + อัตราชนะรอบ ---
     // อ่านจาก "รูปยูนิต" ในแต่ละแถว ไม่ใช่ข้อความ เพราะข้อความมีป้ายอื่นปนมาเยอะ
     // (เทียร์ ชื่อคอมพ์ Avg Place ฯลฯ) แล้วกลายเป็นชื่อยูนิตปลอมในผลลัพธ์
-    const early = [];
-    const lvRows = [...card.querySelectorAll("div")].filter(d => {
-      const t = d.innerText || "";
-      return /อัตราการชนะรอบ|Round Win Rate/.test(t) && t.length < 400;
-    });
-    lvRows.forEach(row => {
+    // บอร์ดต้นเกมอยู่ใน .CompEarlyOptions เท่านั้น (แถวละหนึ่งเลเวล 4,5,6,7)
+    // ห้ามจับจากข้อความทั้งการ์ด เพราะ .CompQuickStartLevels (สัดส่วนคนจบที่เลเวลไหน)
+    // มีคำว่าอัตราการชนะเหมือนกัน แล้วจะได้บอร์ดปลอมเลเวล 8 มาซ้ำ ๆ
+    const early = [], eseen = new Set();
+    card.querySelectorAll(".CompEarlyOptions .CompOptionCompContainer").forEach(row => {
       const units = [...row.querySelectorAll("img")]
         .filter(im => /champions\//.test(im.src || ""))
         .map(im => (im.alt || "").trim())
         .filter(Boolean);
+      const u = [...new Set(units)];
       const wm = (row.innerText || "").match(/([\d.]+)%/);
-      if (units.length >= 2 && wm) early.push([[...new Set(units)], +wm[1]]);
+      if (u.length < 2) return;
+      const key = u.join(",");
+      if (eseen.has(key)) return;
+      eseen.add(key);
+      early.push([u, wm ? +wm[1] : 0]);
     });
+    early.sort((a, b) => a[0].length - b[0].length);
 
     // --- แผนอัปเลเวล ---
-    // หัวข้อกับตัวคั่นต่างกันตามภาษาของหน้า จึงจับแบบยืดหยุ่น
-    // แผนอัปเลเวล: ข้อความเป็นบรรทัด "เลเวล N" แล้วบรรทัดถัดไปคือสเตจ (2-5) หรือ "-"
-    // บางเลเวลมีตัวเลขสถิติคั่นท้าย จึงไล่ทีละบรรทัดแทนการใช้ regex ยาว ๆ
-    const seg = (card.innerText.split(/การอัปเลเวล[:：]?|Leveling[:：]?/)[1] || "")
-      .split(/ลำดับความสำคัญ|Item Priority/)[0] || "";
-    const toks = seg.split("\n").map(s => s.trim()).filter(Boolean);
+    // ตารางอยู่ใน .CompQuickStartLevelsContainer และ innerText ออกมาเป็นบรรทัดเดียว
+    // ("เลเวล 3 - เลเวล 4 2-2 เลเวล 5 2-5 ...") จึงต้องใช้ regex ไล่ทั้งก้อน
+    const lvBox = card.querySelector(".CompQuickStartLevelsContainer")
+                || card.querySelector(".CompQuickStartLevels");
     const steps = [];
-    for (let i = 0; i < toks.length; i++) {
-      const mm = toks[i].match(/^(?:เลเวล|Level)\s*(\d+)$/);
-      if (mm && toks[i+1] && /^(\d-\d|-)$/.test(toks[i+1])) steps.push([+mm[1], toks[i+1]]);
+    if (lvBox) {
+      const txt = (lvBox.innerText || "").replace(/\s+/g, " ");
+      const re = /(?:เลเวล|Level)\s*(\d+)\s+(\d-\d|-)/g;
+      let m;
+      while ((m = re.exec(txt))) steps.push([+m[1], m[2]]);
     }
-    const plan = toks[0] || "";
+    // ชื่อแผน ("Fast 8" / "เลเวล 5") อยู่หัวหัวข้อการอัปเลเวล และซ้ำกับบรรทัดที่ 3 ของการ์ด
+    const planHead = (card.querySelector(".CompLevellingUpSection")
+                   || card.querySelector(".CompLevellingSection"));
+    const pm = planHead ? (planHead.innerText || "")
+      .match(/(?:การอัปเลเวล|Leveling)\s*[:：]?\s*([^\n]+)/) : null;
+    const plan = pm ? pm[1].trim() : "";
 
     out.push({
       name: L[ti + 1] || "?",
       tier: L[ti] || "",
       avg: ai >= 0 ? parseFloat(L[ai + 1]) : null,
       win: wi >= 0 ? parseFloat(L[wi + 1]) : null,
-      plan: L[ti + 2] || "",
+      plan: plan || L[ti + 2] || "",
       steps, early, board: board_pos, three, carries,
       units: units2.length >= 5 ? units2
            : [...new Set(board_pos.map(b => b[0]))].sort()
@@ -192,11 +202,23 @@ async () => {
   const r = await fetch("https://api-hc.metatft.com/tft-comps-api/unit_items_processed");
   const j = await r.json();
   const root = j.units || j;
+  // id ของยูนิต (DA_RenataGlasc19) ไม่ใช่ชื่อที่โชว์ ("Renata Glasc")
+  // จึงต้องเทียบกับ unit_lookup ของ MetaTFT แทนการตัดสตริงเอาเอง
+  let look = {};
+  try {
+    const ci = await (await fetch("https://api-hc.metatft.com/tft-comps-api/latest_cluster_info")).json();
+    const ul = ci.cluster_info.cluster_details.unit_lookup || {};
+    Object.keys(ul).forEach(k => {
+      const u = ul[k];
+      if (!u || !u.name) return;
+      [k, u.apiName, u.assetName].forEach(x => { if (x) look[String(x).toLowerCase()] = u.name; });
+    });
+  } catch (e) {}
   return Object.keys(root).map(id => {
     const u = root[id];
-    // ตัดคำนำหน้า/ท้ายของ id ให้เหลือชื่อยูนิต (DA_18_Akali_AD -> Akali)
-    const nm = id.replace(/^DA_|^TFT18_/, "").replace(/^18_/, "")
-                 .replace(/18(_\w+)?$/, "").replace(/_(AD|AP)$/, "");
+    const nm = look[String(id).toLowerCase()]
+            || id.replace(/^DA_/, "").replace(/^19_/, "").replace(/19(_\w+)?$/, "")
+                 .replace(/_(AD|AP)$/, "");
     return {
       unit: nm,
       items: (u.items || []).slice(0, 3).map(x =>
@@ -306,7 +328,7 @@ def main():
             page.wait_for_timeout(1500)
             n = page.evaluate("() => document.querySelectorAll('a[href*=\"/items/DA_Artifact_\"]').length")
             print(f"  อาร์ติแฟกต์ที่เห็น {n} ชิ้น", flush=True)
-            if n == last and n >= 24:
+            if n == last and n >= 12:
                 break
             last = n
         page.wait_for_timeout(1500)
@@ -351,7 +373,7 @@ def main():
         print(f"เก็บคอมพ์ได้แค่ {len(comps)} ชุด (ปกติ 40+) — ไม่เขียนทับไฟล์เดิม", file=sys.stderr)
         sys.exit(1)
 
-    if len(data.get("artifacts", [])) < 24:
+    if len(data.get("artifacts", [])) < 12:
         print(f"อาร์ติแฟกต์ได้แค่ {len(data.get('artifacts', []))} ชิ้น — ใช้ของเดิม", file=sys.stderr)
         if OUT.exists():
             try:
@@ -395,6 +417,22 @@ def main():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print("เขียน", OUT, f"({OUT.stat().st_size // 1024} KB)")
+
+    # comps.json — รูปแบบเดิมที่แอปรุ่นก่อนหน้าต้องมี ไม่งั้นหน้าโหลดข้อมูลล้มทั้งชุด
+    legacy = []
+    for c in data["comps"]:
+        legacy.append({
+            "name": c.get("name"), "tier": c.get("tier"),
+            "avgPlace": c.get("avg"), "plan": c.get("plan") or "",
+            "units": c.get("units") or [],
+            "carries": [{"unit": k[0], "items": k[1]} for k in (c.get("carries") or [])],
+            "games": 0,
+        })
+    comps_out = OUT.parent / "comps.json"
+    comps_out.write_text(json.dumps(
+        {"fetchedAt": data["fetchedAt"], "source": "metatft.com", "comps": legacy},
+        ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print("เขียน", comps_out, f"({comps_out.stat().st_size // 1024} KB)")
 
 
 if __name__ == "__main__":
