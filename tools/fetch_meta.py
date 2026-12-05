@@ -81,9 +81,11 @@ JS_PULL_COMPS = r"""
         const nm = (ch.alt || "").trim();
         if (!nm) return;
         units2.push(nm);
-        const items = imgs.filter(i => i !== ch)
+        // เอาเฉพาะรูปที่เป็นไอเทมจริง (src .../items/xxx.png)
+        // ไม่งั้นไอคอน "ยูนิตที่ต้องปลดล็อก" กับดาวจะถูกนับเป็นไอเทมแล้วไอเทมจริงตกหล่น
+        const items = imgs.filter(i => i !== ch && /\/items\//.test(i.src || ""))
           .map(i => (i.alt || "").trim())
-          .filter(x => x && !/Star Unit|ดาว/i.test(x));
+          .filter(Boolean);
         if (items.length) carries.push([nm, items.slice(0, 3)]);
       });
     }
@@ -125,21 +127,23 @@ JS_PULL_COMPS = r"""
     // --- แผนอัปเลเวล ---
     // ตารางอยู่ใน .CompQuickStartLevelsContainer และ innerText ออกมาเป็นบรรทัดเดียว
     // ("เลเวล 3 - เลเวล 4 2-2 เลเวล 5 2-5 ...") จึงต้องใช้ regex ไล่ทั้งก้อน
-    const lvBox = card.querySelector(".CompQuickStartLevelsContainer")
-                || card.querySelector(".CompQuickStartLevels");
+    // ต้องใช้ textContent ไม่ใช่ innerText เพราะบนเครื่อง CI แท็บนี้ถูกซ่อนอยู่
+    // (innerText ของสิ่งที่ซ่อนจะว่างเปล่า แล้วแผนอัปเลเวลจะหายไปทั้งหมด)
     const steps = [];
-    if (lvBox) {
-      const txt = (lvBox.innerText || "").replace(/\s+/g, " ");
-      const re = /(?:เลเวล|Level)\s*(\d+)\s+(\d-\d|-)/g;
-      let m;
-      while ((m = re.exec(txt))) steps.push([+m[1], m[2]]);
-    }
+    card.querySelectorAll(".CompQuickStartLevels .levelcontainer").forEach(lc => {
+      const st = ((lc.querySelector(".stage") || {}).textContent || "").match(/(\d+)/);
+      const lv = ((lc.querySelector(".level") || {}).textContent || "").trim();
+      if (!st) return;
+      const g = lv.match(/\d-\d/);
+      steps.push([+st[1], g ? g[0] : "-"]);
+    });
     // ชื่อแผน ("Fast 8" / "เลเวล 5") อยู่หัวหัวข้อการอัปเลเวล และซ้ำกับบรรทัดที่ 3 ของการ์ด
     const planHead = (card.querySelector(".CompLevellingUpSection")
                    || card.querySelector(".CompLevellingSection"));
-    const pm = planHead ? (planHead.innerText || "")
-      .match(/(?:การอัปเลเวล|Leveling)\s*[:：]?\s*([^\n]+)/) : null;
-    const plan = pm ? pm[1].trim() : "";
+    const ph = planHead ? (planHead.firstElementChild || planHead) : null;
+    const pm = ph ? (ph.textContent || "")
+      .match(/(?:การอัปเลเวล|Leveling)\s*[:：]?\s*([^\n]{1,24})/) : null;
+    const plan = pm ? pm[1].split(/เลเวล \d|Level \d/)[0].trim() : "";
 
     out.push({
       name: L[ti + 1] || "?",

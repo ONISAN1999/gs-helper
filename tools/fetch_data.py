@@ -59,18 +59,23 @@ def build_units_traits():
     ul = det.get("unit_lookup") or {}
     tl = det.get("trait_lookup") or {}
 
-    units = []
+    # ยูนิตของเซ็ตนี้ใช้ id แบบ DA_Jhin19 / DA_19_Ahri เท่านั้น
+    # ที่ต้องกรองเข้มเพราะ unit_lookup มีร่างแปลง (DA_Nidalee19_Cougar),
+    # ร่างจากพลังเสริม (DA_Elise19_HeroAugment_Override) และยูนิตเซ็ตเก่าปนอยู่
+    ok_id = re.compile(r"^DA_\w*19$|^DA_19_\w+$")
+    units, seen = [], set()
     for key, u in ul.items():
+        api = u.get("apiName") or key
         name, cost = u.get("name"), u.get("unit_cost")
         traits = [t for t in (u.get("traits") or []) if t]
-        # ตัดตัวเรียก / หุ่น / ไข่ (ราคา 0 หรือไม่มีเผ่า) และยูนิตเซ็ตเก่าที่ถูกเรียกมา
         if not name or not cost or not traits:
             continue
-        asset = (u.get("assetName") or u.get("apiName") or key)
-        if "19" not in asset and "19" not in (u.get("apiName") or ""):
+        if not ok_id.match(api) or api in seen:
             continue
+        seen.add(api)
+        asset = (u.get("assetName") or api)
         units.append({
-            "id": u.get("apiName") or key,
+            "id": api,
             "name": name,
             "cost": int(cost),
             "traits": traits,
@@ -85,12 +90,16 @@ def build_units_traits():
             by_name[u["name"]] = u
     units = list(by_name.values())
 
-    traits = []
+    # เผ่าจริงของเซ็ตนี้ใช้ id แบบ DA_Arcanist19 ส่วน DA_xxx19_UniqueTrait
+    # คือสกิลเฉพาะตัวของยูนิต ไม่ใช่เผ่าที่นับจำนวนบนกระดาน
+    ok_tr = re.compile(r"^DA_\w+19$")
+    traits, tseen = [], set()
     for key, t in tl.items():
         name = t.get("name")
         api = t.get("apiName") or key
-        if not name or "_UniqueTrait" in api:
+        if not name or not ok_tr.match(api) or api in tseen:
             continue
+        tseen.add(api)
         tiers = sorted({int(l["num"]) for l in (t.get("levels") or [])
                         if isinstance(l.get("num"), int)})
         traits.append({
