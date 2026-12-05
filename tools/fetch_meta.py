@@ -325,21 +325,23 @@ def main():
 
         print("เปิดหน้าอาร์ติแฟกต์…", flush=True)
         goto(page, URL_ART, 6000)
-        # ตารางโหลดแถวเพิ่มตอนเลื่อน ต้องเลื่อนหลายรอบจนจำนวนแถวนิ่ง
-        last = 0
-        for i in range(10):
-            page.mouse.wheel(0, 1600)
-            page.wait_for_timeout(1500)
-            n = page.evaluate("() => document.querySelectorAll('a[href*=\"/items/DA_Artifact_\"]').length")
-            print(f"  อาร์ติแฟกต์ที่เห็น {n} ชิ้น", flush=True)
-            if n == last and n >= 12:
-                break
-            last = n
-        page.wait_for_timeout(1500)
+        # ตัวเลขในตารางถูกวาดเฉพาะแถวที่อยู่ในจอ เลื่อนผ่านแล้วค่าจะหายไป
+        # จึงต้องเก็บสะสมทีละช่วงแล้วรวมกัน ไม่ใช่อ่านทีเดียวตอนจบ
+        arts = {}
         try:
-            arts = page.evaluate(JS_ARTIFACTS)
-            data["artifacts"] = arts
+            for i in range(18):
+                for row in page.evaluate(JS_ARTIFACTS):
+                    if row.get("id"):
+                        arts[row["id"]] = row
+                if i == 0:
+                    page.evaluate("() => window.scrollTo(0, 0)")
+                elif i < 15:
+                    page.mouse.wheel(0, 900)
+                else:
+                    page.evaluate("() => window.scrollTo(0, 0)")
+                page.wait_for_timeout(700)
             print(f"อาร์ติแฟกต์ {len(arts)} ชิ้น", flush=True)
+            data["artifacts"] = list(arts.values())
         except Exception as e:
             print("  อ่านอาร์ติแฟกต์ไม่สำเร็จ:", e, file=sys.stderr)
 
@@ -377,7 +379,7 @@ def main():
         print(f"เก็บคอมพ์ได้แค่ {len(comps)} ชุด (ปกติ 40+) — ไม่เขียนทับไฟล์เดิม", file=sys.stderr)
         sys.exit(1)
 
-    if len(data.get("artifacts", [])) < 12:
+    if len(data.get("artifacts", [])) < 20:
         print(f"อาร์ติแฟกต์ได้แค่ {len(data.get('artifacts', []))} ชิ้น — ใช้ของเดิม", file=sys.stderr)
         if OUT.exists():
             try:
