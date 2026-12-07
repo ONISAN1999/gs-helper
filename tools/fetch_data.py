@@ -162,6 +162,17 @@ def build_units_traits():
         for u in units:
             if u["name"] in skills:
                 u["skill"], u["skillDesc"] = skills[u["name"]]
+        # รหัสยูนิตสำหรับ "นำเข้ารหัสทีม" ในเกม
+        codes = {}
+        for x in look.get("units") or []:
+            nm = re.sub(r"\s*\(.*\)$", "", x.get("name") or "")
+            api = x.get("apiName") or ""
+            if x.get("code") and nm and nm not in codes and "19" in api \
+                    and not re.search(r"HeroAugment|Override|Cougar", api):
+                codes[nm] = x["code"]
+        for u in units:
+            if u["name"] in codes:
+                u["code"] = codes[u["name"]]
         # สูตรปั้นตราเผ่าของเซ็ตนี้ (CommunityDragon ไม่มี)
         for it in look.get("items") or []:
             comp = it.get("composition") or []
