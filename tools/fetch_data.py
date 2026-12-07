@@ -15,6 +15,9 @@ cdragon/tft/en_us.json แล้ว (ค้างอยู่ที่เซ็�
 """
 
 import json, os, re, datetime, urllib.request
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from skilltext import skill_text
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data")
@@ -50,6 +53,9 @@ def jget(url, timeout=180):
 
 # ---------- ยูนิต + เผ่า (MetaTFT) ----------
 
+LOOK_RECIPE = {}      # สูตรปั้นจาก lookup ของ MetaTFT (เติมตอนอ่านยูนิต)
+
+
 def build_units_traits():
     info = jget(CLUSTER)
     det = info["cluster_info"]["cluster_details"]
@@ -82,6 +88,25 @@ def build_units_traits():
             "icon": MCHAMP + asset.lower() + ".png",
         })
 
+    # ยูนิตที่มีแต่ร่างพัฒนา (Seraphine: Indie → Rising Star → Superstar) ไม่มี id แบบปกติเลย
+    # ถ้าชื่อนั้นยังไม่มีในรายการ ให้หยิบร่างที่ถูกที่สุดมาเป็นตัวแทน
+    have = {u["name"] for u in units}
+    extra = {}
+    for key, u in ul.items():
+        api = u.get("apiName") or key
+        asset = u.get("assetName") or api
+        name, cost = u.get("name"), u.get("unit_cost")
+        traits = [t for t in (u.get("traits") or []) if t]
+        if not name or not cost or not traits or name in have:
+            continue
+        if "19" not in api + asset or re.search(r"HeroAugment|Override|Cougar", api + asset, re.I):
+            continue
+        old_u = extra.get(name)
+        if not old_u or int(cost) < old_u["cost"]:
+            extra[name] = {"id": api, "name": name, "cost": int(cost), "traits": traits,
+                           "icon": MCHAMP + asset.lower() + ".png"}
+    units.extend(extra.values())
+
     # ยูนิตชื่อซ้ำ (ร่างแปลง) เอาตัวที่ราคาถูกสุดไว้ตัวเดียว
     by_name = {}
     for u in units:
@@ -107,6 +132,44 @@ def build_units_traits():
             "tiers": tiers,
             "icon": MTRAIT + api.lower() + ".png",
         })
+
+    # เงื่อนไขปลดล็อกยูนิต (ข้อความภาษาไทย) จากตาราง lookup ของ MetaTFT
+    try:
+        look = jget("https://data.metatft.com/lookups/TFTSet%d_latest_th_th.json" % num)
+        cond = {}
+        for x in look.get("units") or []:
+            k = x.get("unlock") or {}
+            t = re.sub(r"<[^>]+>", "", k.get("manual_conditions") or "").strip()
+            nm = re.sub(r"\s*\(.*\)$", "", x.get("name") or "")
+            if not t or not nm:
+                continue
+            e = {"t": t}
+            if k.get("levelRequired"):
+                e["lv"] = k["levelRequired"]
+            if e not in cond.setdefault(nm, []):
+                cond[nm].append(e)
+        for u in units:
+            if u["name"] in cond:
+                u["unlock"] = cond[u["name"]]
+        print("ยูนิตที่ต้องปลดล็อก %d ตัว" % len(cond))
+        # ชื่อสกิล + คำอธิบายภาษาไทย (แทนค่าตัวเลขตามดาว 1/2/3 แล้ว)
+        skills = {}
+        for x in look.get("units") or []:
+            nm = re.sub(r"\s*\(.*\)$", "", x.get("name") or "")
+            sn, sd = skill_text(x)
+            if nm and sn and nm not in skills:
+                skills[nm] = (sn, sd)
+        for u in units:
+            if u["name"] in skills:
+                u["skill"], u["skillDesc"] = skills[u["name"]]
+        # สูตรปั้นตราเผ่าของเซ็ตนี้ (CommunityDragon ไม่มี)
+        for it in look.get("items") or []:
+            comp = it.get("composition") or []
+            if it.get("apiName") and len(comp) == 2:
+                LOOK_RECIPE[it["apiName"]] = comp
+        print("สกิล %d ตัว · สูตรจาก lookup %d ชิ้น" % (len(skills), len(LOOK_RECIPE)))
+    except Exception as e:
+        print("เตือน: อ่านเงื่อนไขปลดล็อกไม่ได้:", e)
 
     return num, sorted(units, key=lambda u: (u["cost"], u["name"])), traits
 
@@ -150,7 +213,7 @@ def build_items():
             kind = "core"
         icon = (it.get("image") or {}).get("full") or (iid + ".png")
         out.append({"id": iid, "name": name, "kind": kind,
-                    "from": recipe.get(iid) or [], "desc": "",
+                    "from": recipe.get(iid) or LOOK_RECIPE.get(iid) or [], "desc": "",
                     "icon": img + icon})
     return out
 
