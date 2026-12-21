@@ -1,187 +1,13 @@
 {
- "fetchedAt": "2026-12-20T07:25:20Z",
+ "fetchedAt": "2026-12-21T08:10:30Z",
  "source": "metatft.com",
  "filter": "แพลตตินัม+ · 3 วัน",
  "comps": [
   {
-   "name": "Classical Thresh",
-   "tier": "S",
-   "avg": 4.17,
-   "win": 15.8,
-   "plan": "Fast 8",
-   "steps": [
-    [
-     4,
-     "-"
-    ],
-    [
-     5,
-     "2-5"
-    ],
-    [
-     6,
-     "3-2"
-    ],
-    [
-     7,
-     "3-6"
-    ],
-    [
-     8,
-     "4-2"
-    ],
-    [
-     9,
-     "5-5"
-    ],
-    [
-     10,
-     "7-1"
-    ]
-   ],
-   "early": [
-    [
-     [
-      "Katarina",
-      "Nasus",
-      "Renata Glasc",
-      "Samira"
-     ],
-     45.6
-    ],
-    [
-     [
-      "Katarina",
-      "Nasus",
-      "Renata Glasc",
-      "Samira",
-      "K'Sante"
-     ],
-     65.7
-    ],
-    [
-     [
-      "Nasus",
-      "Renata Glasc",
-      "Samira",
-      "Galio",
-      "K'Sante",
-      "Thresh"
-     ],
-     51.3
-    ],
-    [
-     [
-      "Lucian",
-      "Nasus",
-      "Renata Glasc",
-      "Samira",
-      "Galio",
-      "K'Sante",
-      "Thresh"
-     ],
-     55.1
-    ]
-   ],
-   "board": [
-    [
-     "Nasus",
-     0,
-     3
-    ],
-    [
-     "Thresh",
-     0,
-     4
-    ],
-    [
-     "K'Sante",
-     2,
-     3
-    ],
-    [
-     "Vladimir",
-     2,
-     4
-    ],
-    [
-     "Galio",
-     2,
-     5
-    ],
-    [
-     "Lucian",
-     3,
-     1
-    ],
-    [
-     "Mel",
-     3,
-     6
-    ],
-    [
-     "Smeech",
-     3,
-     7
-    ],
-    [
-     "Jhin",
-     3,
-     9
-    ]
-   ],
-   "three": [],
-   "carries": [
-    [
-     "Thresh",
-     [
-      "Gargoyle Stoneplate",
-      "Spirit Visage",
-      "Spirit Visage"
-     ]
-    ],
-    [
-     "Jhin",
-     [
-      "Infinity Edge",
-      "Last Whisper",
-      "Slayer Emblem"
-     ]
-    ],
-    [
-     "Vladimir",
-     [
-      "Blue Buff",
-      "Morellonomicon",
-      "Slayer Emblem"
-     ]
-    ],
-    [
-     "Mel",
-     [
-      "Red Buff",
-      "Spear of Shojin",
-      "Void Staff"
-     ]
-    ]
-   ],
-   "units": [
-    "Thresh",
-    "Jhin",
-    "Vladimir",
-    "Mel",
-    "Smeech",
-    "Galio",
-    "K'Sante",
-    "Lucian",
-    "Nasus"
-   ]
-  },
-  {
    "name": "Juggernaut Ashe",
    "tier": "S",
-   "avg": 4.18,
-   "win": 9.3,
+   "avg": 4.17,
+   "win": 9.4,
    "plan": "lvl 6",
    "steps": [
     [
@@ -217,7 +43,7 @@
       "Annie",
       "Ashe"
      ],
-     57
+     57.2
     ],
     [
      [
@@ -227,7 +53,7 @@
       "Ashe",
       "Lulu"
      ],
-     63
+     62.8
     ],
     [
      [
@@ -250,7 +76,7 @@
       "Syndra",
       "Zac"
      ],
-     61.1
+     60.7
     ]
    ],
    "board": [
@@ -348,10 +174,184 @@
    ]
   },
   {
+   "name": "Classical Thresh",
+   "tier": "S",
+   "avg": 4.17,
+   "win": 15.8,
+   "plan": "Fast 8",
+   "steps": [
+    [
+     4,
+     "-"
+    ],
+    [
+     5,
+     "2-5"
+    ],
+    [
+     6,
+     "3-2"
+    ],
+    [
+     7,
+     "3-6"
+    ],
+    [
+     8,
+     "4-2"
+    ],
+    [
+     9,
+     "5-3"
+    ],
+    [
+     10,
+     "7-1"
+    ]
+   ],
+   "early": [
+    [
+     [
+      "Katarina",
+      "Nasus",
+      "Renata Glasc",
+      "Samira"
+     ],
+     45.3
+    ],
+    [
+     [
+      "Katarina",
+      "Nasus",
+      "Renata Glasc",
+      "Samira",
+      "K'Sante"
+     ],
+     65.5
+    ],
+    [
+     [
+      "Nasus",
+      "Renata Glasc",
+      "Samira",
+      "Galio",
+      "K'Sante",
+      "Thresh"
+     ],
+     51.5
+    ],
+    [
+     [
+      "Lucian",
+      "Nasus",
+      "Renata Glasc",
+      "Samira",
+      "Galio",
+      "K'Sante",
+      "Thresh"
+     ],
+     54.6
+    ]
+   ],
+   "board": [
+    [
+     "Nasus",
+     0,
+     3
+    ],
+    [
+     "Thresh",
+     0,
+     4
+    ],
+    [
+     "K'Sante",
+     2,
+     3
+    ],
+    [
+     "Vladimir",
+     2,
+     4
+    ],
+    [
+     "Galio",
+     2,
+     5
+    ],
+    [
+     "Lucian",
+     3,
+     1
+    ],
+    [
+     "Mel",
+     3,
+     6
+    ],
+    [
+     "Smeech",
+     3,
+     7
+    ],
+    [
+     "Jhin",
+     3,
+     9
+    ]
+   ],
+   "three": [],
+   "carries": [
+    [
+     "Thresh",
+     [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Spirit Visage"
+     ]
+    ],
+    [
+     "Jhin",
+     [
+      "Infinity Edge",
+      "Last Whisper",
+      "Slayer Emblem"
+     ]
+    ],
+    [
+     "Vladimir",
+     [
+      "Blue Buff",
+      "Morellonomicon",
+      "Slayer Emblem"
+     ]
+    ],
+    [
+     "Mel",
+     [
+      "Red Buff",
+      "Spear of Shojin",
+      "Void Staff"
+     ]
+    ]
+   ],
+   "units": [
+    "Thresh",
+    "Jhin",
+    "Vladimir",
+    "Mel",
+    "Smeech",
+    "Galio",
+    "K'Sante",
+    "Lucian",
+    "Nasus"
+   ]
+  },
+  {
    "name": "Renegade Qiyana",
    "tier": "S",
-   "avg": 4.2,
-   "win": 13.4,
+   "avg": 4.22,
+   "win": 13.3,
    "plan": "lvl 6",
    "steps": [
     [
@@ -387,7 +387,7 @@
       "Qiyana",
       "Evelynn"
      ],
-     54.9
+     54.3
     ],
     [
      [
@@ -397,7 +397,7 @@
       "Ekko",
       "Evelynn"
      ],
-     62.6
+     62.9
     ],
     [
      [
@@ -408,7 +408,7 @@
       "Evelynn",
       "K'Sante"
      ],
-     66.8
+     66.7
     ],
     [
      [
@@ -420,7 +420,7 @@
       "K'Sante",
       "Graves"
      ],
-     62.3
+     62.5
     ]
    ],
    "board": [
@@ -511,9 +511,172 @@
    ]
   },
   {
-   "name": "Swiftstriker Kayle",
+   "name": "Trickshot Draven",
    "tier": "S",
    "avg": 4.22,
+   "win": 16.4,
+   "plan": "lvl 7",
+   "steps": [
+    [
+     4,
+     "-"
+    ],
+    [
+     5,
+     "3-1"
+    ],
+    [
+     6,
+     "3-2"
+    ],
+    [
+     7,
+     "3-6"
+    ],
+    [
+     8,
+     "6-1"
+    ],
+    [
+     9,
+     "6-6"
+    ]
+   ],
+   "early": [
+    [
+     [
+      "Gnar",
+      "Sett",
+      "Illaoi",
+      "Draven"
+     ],
+     62.3
+    ],
+    [
+     [
+      "Olaf",
+      "Illaoi",
+      "Braum",
+      "Draven",
+      "Kai'Sa"
+     ],
+     62.2
+    ],
+    [
+     [
+      "Olaf",
+      "Illaoi",
+      "Braum",
+      "Draven",
+      "Kai'Sa",
+      "Swain"
+     ],
+     54.6
+    ],
+    [
+     [
+      "Olaf",
+      "Illaoi",
+      "Braum",
+      "Draven",
+      "Kai'Sa",
+      "Swain",
+      "Vayne"
+     ],
+     61.2
+    ]
+   ],
+   "board": [
+    [
+     "Olaf",
+     0,
+     1
+    ],
+    [
+     "Swain",
+     0,
+     3
+    ],
+    [
+     "Illaoi",
+     0,
+     4
+    ],
+    [
+     "Braum",
+     0,
+     5
+    ],
+    [
+     "Vayne",
+     3,
+     1
+    ],
+    [
+     "Kai'Sa",
+     3,
+     7
+    ],
+    [
+     "Draven",
+     3,
+     9
+    ]
+   ],
+   "three": [
+    "Draven",
+    "Braum",
+    "Kai'Sa",
+    "Swain"
+   ],
+   "carries": [
+    [
+     "Draven",
+     [
+      "Infinity Edge",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ]
+    ],
+    [
+     "Braum",
+     [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ]
+    ],
+    [
+     "Kai'Sa",
+     [
+      "Guinsoo's Rageblade",
+      "Kraken's Fury",
+      "Last Whisper"
+     ]
+    ],
+    [
+     "Swain",
+     [
+      "Gargoyle Stoneplate",
+      "Protector's Vow",
+      "Spirit Visage"
+     ]
+    ]
+   ],
+   "units": [
+    "Draven",
+    "Braum",
+    "Kai'Sa",
+    "Swain",
+    "Vayne",
+    "Illaoi",
+    "Olaf"
+   ]
+  },
+  {
+   "name": "Swiftstriker Kayle",
+   "tier": "S",
+   "avg": 4.23,
    "win": 9.9,
    "plan": "Fast 8",
    "steps": [
@@ -554,7 +717,7 @@
       "Annie",
       "Karthus"
      ],
-     69.1
+     69.4
     ],
     [
      [
@@ -564,7 +727,7 @@
       "Annie",
       "Karthus"
      ],
-     73.9
+     72.4
     ],
     [
      [
@@ -575,7 +738,7 @@
       "Gragas",
       "Karthus"
      ],
-     54.2
+     54.4
     ],
     [
      [
@@ -587,7 +750,7 @@
       "Locke",
       "Yorick"
      ],
-     69.4
+     68
     ]
    ],
    "board": [
@@ -667,8 +830,8 @@
      "Locke",
      [
       "Edge of Night",
-      "Jeweled Gauntlet",
-      "Rabadon's Deathcap"
+      "Hand Of Justice",
+      "Jeweled Gauntlet"
      ]
     ]
    ],
@@ -685,173 +848,10 @@
    ]
   },
   {
-   "name": "Trickshot Draven",
-   "tier": "S",
-   "avg": 4.23,
-   "win": 16.3,
-   "plan": "lvl 7",
-   "steps": [
-    [
-     4,
-     "-"
-    ],
-    [
-     5,
-     "3-1"
-    ],
-    [
-     6,
-     "3-2"
-    ],
-    [
-     7,
-     "3-6"
-    ],
-    [
-     8,
-     "6-1"
-    ],
-    [
-     9,
-     "6-6"
-    ]
-   ],
-   "early": [
-    [
-     [
-      "Gnar",
-      "Sett",
-      "Illaoi",
-      "Draven"
-     ],
-     62.6
-    ],
-    [
-     [
-      "Olaf",
-      "Illaoi",
-      "Braum",
-      "Draven",
-      "Kai'Sa"
-     ],
-     60.6
-    ],
-    [
-     [
-      "Olaf",
-      "Illaoi",
-      "Braum",
-      "Draven",
-      "Kai'Sa",
-      "Swain"
-     ],
-     54.4
-    ],
-    [
-     [
-      "Olaf",
-      "Illaoi",
-      "Braum",
-      "Draven",
-      "Kai'Sa",
-      "Swain",
-      "Vayne"
-     ],
-     61.1
-    ]
-   ],
-   "board": [
-    [
-     "Olaf",
-     0,
-     1
-    ],
-    [
-     "Swain",
-     0,
-     3
-    ],
-    [
-     "Illaoi",
-     0,
-     4
-    ],
-    [
-     "Braum",
-     0,
-     5
-    ],
-    [
-     "Vayne",
-     3,
-     1
-    ],
-    [
-     "Kai'Sa",
-     3,
-     7
-    ],
-    [
-     "Draven",
-     3,
-     9
-    ]
-   ],
-   "three": [
-    "Draven",
-    "Braum",
-    "Kai'Sa",
-    "Swain"
-   ],
-   "carries": [
-    [
-     "Draven",
-     [
-      "Infinity Edge",
-      "Spear of Shojin",
-      "Striker's Flail"
-     ]
-    ],
-    [
-     "Braum",
-     [
-      "Crownguard",
-      "Gargoyle Stoneplate",
-      "Spirit Visage"
-     ]
-    ],
-    [
-     "Kai'Sa",
-     [
-      "Guinsoo's Rageblade",
-      "Kraken's Fury",
-      "Last Whisper"
-     ]
-    ],
-    [
-     "Swain",
-     [
-      "Gargoyle Stoneplate",
-      "Protector's Vow",
-      "Warmog's Armor"
-     ]
-    ]
-   ],
-   "units": [
-    "Draven",
-    "Braum",
-    "Kai'Sa",
-    "Swain",
-    "Vayne",
-    "Illaoi",
-    "Olaf"
-   ]
-  },
-  {
    "name": "Pentakill Mordekaiser",
    "tier": "A",
-   "avg": 4.27,
-   "win": 14.3,
+   "avg": 4.26,
+   "win": 14.4,
    "plan": "Fast 9",
    "steps": [
     [
@@ -901,7 +901,7 @@
       "Karthus",
       "Viego"
      ],
-     73.1
+     72.5
     ],
     [
      [
@@ -912,7 +912,7 @@
       "Samira",
       "Viego"
      ],
-     49.7
+     48.9
     ],
     [
      [
@@ -924,7 +924,7 @@
       "Yorick",
       "Mordekaiser"
      ],
-     73.8
+     73.6
     ]
    ],
    "board": [
@@ -989,7 +989,7 @@
      [
       "Gargoyle Stoneplate",
       "Sterak's Gage",
-      "Sterak's Gage"
+      "Warmog's Armor"
      ]
     ],
     [
@@ -1003,8 +1003,8 @@
     [
      "Mel",
      [
-      "Blue Buff",
       "Morellonomicon",
+      "Spear of Shojin",
       "Void Staff"
      ]
     ]
@@ -1065,7 +1065,7 @@
       "Ziggs",
       "Annie"
      ],
-     53.9
+     53.7
     ],
     [
      [
@@ -1075,7 +1075,7 @@
       "Ziggs",
       "Annie"
      ],
-     79.7
+     79.2
     ],
     [
      [
@@ -1086,7 +1086,7 @@
       "Braum",
       "Galio"
      ],
-     61.3
+     62.8
     ],
     [
      [
@@ -1098,7 +1098,7 @@
       "Jinx",
       "Yuumi"
      ],
-     70
+     68.4
     ]
    ],
    "board": [
@@ -1199,7 +1199,7 @@
    "name": "Slayer Viego",
    "tier": "A",
    "avg": 4.31,
-   "win": 11.8,
+   "win": 11.9,
    "plan": "lvl 7",
    "steps": [
     [
@@ -1235,17 +1235,17 @@
       "Camille",
       "Viego"
      ],
-     65.8
+     64.8
     ],
     [
      [
+      "Katarina",
       "Kayn",
       "Camille",
       "Amumu",
-      "Briar",
       "Viego"
      ],
-     73.7
+     75.9
     ],
     [
      [
@@ -1268,7 +1268,7 @@
       "Yasuo",
       "Yone"
      ],
-     55.9
+     56
     ]
    ],
    "board": [
@@ -1360,7 +1360,7 @@
   {
    "name": "Bodyguard Jax",
    "tier": "A",
-   "avg": 4.33,
+   "avg": 4.32,
    "win": 17.1,
    "plan": "lvl 6",
    "steps": [
@@ -1397,7 +1397,7 @@
       "Jax",
       "Seraphine"
      ],
-     52.1
+     52
     ],
     [
      [
@@ -1407,7 +1407,7 @@
       "Nasus",
       "Seraphine"
      ],
-     56.4
+     56.1
     ],
     [
      [
@@ -1418,7 +1418,7 @@
       "Seraphine (Rising Star)",
       "K'Sante"
      ],
-     53.8
+     53.7
     ],
     [
      [
@@ -1430,7 +1430,7 @@
       "K'Sante",
       "Leona"
      ],
-     73.1
+     72.8
     ]
    ],
    "board": [
@@ -1528,7 +1528,7 @@
   {
    "name": "Jazz Ahri",
    "tier": "A",
-   "avg": 4.33,
+   "avg": 4.34,
    "win": 15.3,
    "plan": "Fast 8",
    "steps": [
@@ -1579,7 +1579,7 @@
       "Illaoi",
       "Renekton"
      ],
-     71.1
+     72
     ],
     [
      [
@@ -1590,7 +1590,7 @@
       "Karthus",
       "Galio"
      ],
-     45
+     44.2
     ],
     [
      [
@@ -1602,7 +1602,7 @@
       "Garen",
       "Yuumi"
      ],
-     62.5
+     62
     ]
    ],
    "board": [
@@ -1703,16 +1703,12 @@
    "name": "Trickshot Vayne",
    "tier": "A",
    "avg": 4.35,
-   "win": 11,
+   "win": 11.1,
    "plan": "Fast 8",
    "steps": [
     [
-     3,
-     "1-4"
-    ],
-    [
      4,
-     "2-2"
+     "-"
     ],
     [
      5,
@@ -1747,17 +1743,17 @@
       "Taric",
       "Karthus"
      ],
-     66.4
+     65.9
     ],
     [
      [
       "Gnar",
       "Olaf",
-      "Annie",
+      "Taric",
       "Karthus",
       "Samira"
      ],
-     74.3
+     74.1
     ],
     [
      [
@@ -1768,7 +1764,7 @@
       "Braum",
       "Draven"
      ],
-     45.8
+     48.3
     ],
     [
      [
@@ -1780,7 +1776,7 @@
       "Vayne",
       "Zac"
      ],
-     57.2
+     57.9
     ]
    ],
    "board": [
@@ -1795,12 +1791,12 @@
      3
     ],
     [
-     "Yorick",
+     "Zac",
      0,
      4
     ],
     [
-     "Zac",
+     "Yorick",
      0,
      5
     ],
@@ -1851,9 +1847,9 @@
     [
      "Yorick",
      [
+      "Crownguard",
       "Gargoyle Stoneplate",
-      "Spirit Visage",
-      "Warmog's Armor"
+      "Protector's Vow"
      ]
     ],
     [
@@ -1917,7 +1913,7 @@
       "Amumu",
       "Malzahar"
      ],
-     63.5
+     63.3
     ],
     [
      [
@@ -1927,7 +1923,7 @@
       "Ekko",
       "Malzahar"
      ],
-     69
+     70
     ],
     [
      [
@@ -1938,7 +1934,7 @@
       "Ekko",
       "Malzahar"
      ],
-     56.9
+     57.5
     ],
     [
      [
@@ -1950,7 +1946,7 @@
       "Malzahar",
       "Alune"
      ],
-     60.3
+     60
     ]
    ],
    "board": [
@@ -2009,7 +2005,7 @@
      "Amumu",
      [
       "Gargoyle Stoneplate",
-      "Spirit Visage",
+      "Juggernaut Emblem",
       "Prodigy Emblem"
      ]
     ],
@@ -2018,14 +2014,14 @@
      [
       "Jeweled Gauntlet",
       "Morellonomicon",
-      "Rabadon's Deathcap"
+      "Void Staff"
      ]
     ],
     [
      "Ekko",
      [
+      "Bramble Vest",
       "Gargoyle Stoneplate",
-      "Protector's Vow",
       "Spirit Visage"
      ]
     ]
@@ -2084,7 +2080,7 @@
       "Taric",
       "Karthus"
      ],
-     63.6
+     63.8
     ],
     [
      [
@@ -2094,7 +2090,7 @@
       "Karthus",
       "Samira"
      ],
-     77.1
+     77.4
     ],
     [
      [
@@ -2105,7 +2101,7 @@
       "Karthus",
       "Samira"
      ],
-     54
+     54.7
     ],
     [
      [
@@ -2117,7 +2113,7 @@
       "Yorick",
       "Zac"
      ],
-     60.7
+     60.3
     ]
    ],
    "board": [
@@ -2217,8 +2213,8 @@
   {
    "name": "Ionic Spark Jinx",
    "tier": "A",
-   "avg": 4.44,
-   "win": 12.6,
+   "avg": 4.43,
+   "win": 12.7,
    "plan": "Fast 9",
    "steps": [
     [
@@ -2247,7 +2243,7 @@
     ],
     [
      10,
-     "7-1"
+     "6-6"
     ]
    ],
    "early": [
@@ -2258,7 +2254,7 @@
       "Ziggs",
       "Annie"
      ],
-     57
+     56.6
     ],
     [
      [
@@ -2268,7 +2264,7 @@
       "Lux",
       "Briar"
      ],
-     74.6
+     74.5
     ],
     [
      [
@@ -2279,7 +2275,7 @@
       "Briar",
       "Swain"
      ],
-     70.7
+     71.1
     ],
     [
      [
@@ -2291,7 +2287,7 @@
       "Tibbers",
       "Jinx"
      ],
-     68.9
+     69.2
     ]
    ],
    "board": [
@@ -2348,7 +2344,7 @@
      [
       "Guinsoo's Rageblade",
       "Infinity Edge",
-      "Striker's Flail"
+      "Last Whisper"
      ]
     ],
     [
@@ -2370,8 +2366,8 @@
     [
      "Aurora",
      [
-      "Red Buff",
-      "Spear of Shojin",
+      "Blue Buff",
+      "Morellonomicon",
       "Void Staff"
      ]
     ]
@@ -2389,7 +2385,7 @@
    ]
   },
   {
-   "name": "Choreographer Ahri",
+   "name": "Choreographer Ahri Garen",
    "tier": "A",
    "avg": 4.48,
    "win": 12.2,
@@ -2417,7 +2413,7 @@
     ],
     [
      9,
-     "5-6"
+     "5-5"
     ],
     [
      10,
@@ -2432,17 +2428,17 @@
       "Annie",
       "Karthus"
      ],
-     69.7
+     69.6
     ],
     [
      [
-      "Lillia",
       "Neeko",
+      "Gragas",
       "Lux",
-      "K'Sante",
+      "Ekko",
       "Malzahar"
      ],
-     64.8
+     67.2
     ],
     [
      [
@@ -2453,7 +2449,7 @@
       "Malzahar",
       "Swain"
      ],
-     68.2
+     67.7
     ],
     [
      [
@@ -2465,7 +2461,7 @@
       "Leona",
       "Yone"
      ],
-     66.1
+     66.7
     ]
    ],
    "board": [
@@ -2560,7 +2556,7 @@
    "name": "Trickshot Draven Kai'Sa",
    "tier": "A",
    "avg": 4.48,
-   "win": 15.9,
+   "win": 15.8,
    "plan": "lvl 7",
    "steps": [
     [
@@ -2596,7 +2592,7 @@
       "Taric",
       "Draven"
      ],
-     48.8
+     49.7
     ],
     [
      [
@@ -2606,7 +2602,7 @@
       "Draven",
       "Kai'Sa"
      ],
-     50.6
+     55.4
     ],
     [
      [
@@ -2617,7 +2613,7 @@
       "Draven",
       "Kai'Sa"
      ],
-     47.8
+     48.5
     ],
     [
      [
@@ -2629,7 +2625,7 @@
       "Kai'Sa",
       "Vayne"
      ],
-     56.6
+     56.9
     ]
    ],
    "board": [
@@ -2687,25 +2683,25 @@
     [
      "Kai'Sa",
      [
-      "Guinsoo's Rageblade",
-      "Kraken's Fury",
-      "Kraken's Fury"
+      "Deathblade",
+      "Giant Slayer",
+      "Guinsoo's Rageblade"
      ]
     ],
     [
      "Amumu",
      [
+      "Adaptive Helm",
       "Crownguard",
-      "Protector's Vow",
-      "Warmog's Armor"
+      "Titan's Resolve"
      ]
     ],
     [
      "Braum",
      [
-      "Bramble Vest",
+      "Crownguard",
       "Gargoyle Stoneplate",
-      "Spirit Visage"
+      "Warmog's Armor"
      ]
     ]
    ],
@@ -2722,8 +2718,8 @@
   {
    "name": "True Damage Senna",
    "tier": "B",
-   "avg": 4.54,
-   "win": 13.8,
+   "avg": 4.53,
+   "win": 13.9,
    "plan": "lvl 7",
    "steps": [
     [
@@ -2759,7 +2755,7 @@
       "Qiyana",
       "Senna"
      ],
-     47.5
+     46.2
     ],
     [
      [
@@ -2769,7 +2765,7 @@
       "Ekko",
       "Senna"
      ],
-     51.8
+     53.7
     ],
     [
      [
@@ -2780,7 +2776,7 @@
       "Ekko",
       "Senna"
      ],
-     39.1
+     41.3
     ],
     [
      [
@@ -2792,7 +2788,7 @@
       "Xayah",
       "Yasuo"
      ],
-     55.4
+     55.3
     ]
    ],
    "board": [
@@ -2891,7 +2887,7 @@
    "name": "Gu Feng Xayah",
    "tier": "B",
    "avg": 4.54,
-   "win": 17.1,
+   "win": 17.2,
    "plan": "Fast 9",
    "steps": [
     [
@@ -2931,7 +2927,7 @@
       "Annie",
       "Karthus"
      ],
-     72.6
+     71.7
     ],
     [
      [
@@ -2941,7 +2937,7 @@
       "Ziggs",
       "Annie"
      ],
-     73.6
+     76.7
     ],
     [
      [
@@ -2952,7 +2948,7 @@
       "Seraphine",
       "Xayah"
      ],
-     46.2
+     47.2
     ],
     [
      [
@@ -2964,7 +2960,7 @@
       "Janna",
       "Lee Sin"
      ],
-     70.9
+     73.3
     ]
    ],
    "board": [
@@ -3065,7 +3061,7 @@
    "name": "Trickshot Draven Braum",
    "tier": "B",
    "avg": 4.58,
-   "win": 13.5,
+   "win": 13.4,
    "plan": "lvl 7",
    "steps": [
     [
@@ -3101,7 +3097,7 @@
       "Braum",
       "Draven"
      ],
-     59.7
+     58.6
     ],
     [
      [
@@ -3111,7 +3107,7 @@
       "Draven",
       "Kai'Sa"
      ],
-     69
+     66.7
     ],
     [
      [
@@ -3122,7 +3118,7 @@
       "Draven",
       "Kai'Sa"
      ],
-     46.3
+     48.3
     ],
     [
      [
@@ -3134,7 +3130,7 @@
       "Kai'Sa",
       "Yorick"
      ],
-     60.7
+     60.5
     ]
    ],
    "board": [
@@ -3191,9 +3187,9 @@
     [
      "Braum",
      [
-      "Crownguard",
       "Gargoyle Stoneplate",
-      "Spirit Visage"
+      "Spirit Visage",
+      "Warmog's Armor"
      ]
     ],
     [
@@ -3201,7 +3197,7 @@
      [
       "Guinsoo's Rageblade",
       "Kraken's Fury",
-      "Kraken's Fury"
+      "Last Whisper"
      ]
     ],
     [
@@ -3224,10 +3220,173 @@
    ]
   },
   {
+   "name": "Jazz Bard",
+   "tier": "B",
+   "avg": 4.6,
+   "win": 11,
+   "plan": "lvl 7",
+   "steps": [
+    [
+     4,
+     "-"
+    ],
+    [
+     5,
+     "3-1"
+    ],
+    [
+     6,
+     "3-2"
+    ],
+    [
+     7,
+     "3-6"
+    ],
+    [
+     8,
+     "6-1"
+    ],
+    [
+     9,
+     "7-1"
+    ]
+   ],
+   "early": [
+    [
+     [
+      "Sett",
+      "Lucian",
+      "Bard",
+      "Galio"
+     ],
+     49.1
+    ],
+    [
+     [
+      "Jax",
+      "Amumu",
+      "Bard",
+      "Galio",
+      "K'Sante"
+     ],
+     60.2
+    ],
+    [
+     [
+      "Jax",
+      "Amumu",
+      "Bard",
+      "Galio",
+      "K'Sante",
+      "Swain"
+     ],
+     59.5
+    ],
+    [
+     [
+      "Jax",
+      "Amumu",
+      "Bard",
+      "Galio",
+      "K'Sante",
+      "Swain",
+      "Mel"
+     ],
+     63.4
+    ]
+   ],
+   "board": [
+    [
+     "Amumu",
+     0,
+     4
+    ],
+    [
+     "K'Sante",
+     2,
+     1
+    ],
+    [
+     "Galio",
+     2,
+     3
+    ],
+    [
+     "Swain",
+     2,
+     4
+    ],
+    [
+     "Jax",
+     2,
+     5
+    ],
+    [
+     "Mel",
+     3,
+     7
+    ],
+    [
+     "Bard",
+     3,
+     9
+    ]
+   ],
+   "three": [
+    "Bard",
+    "Amumu",
+    "Galio",
+    "Swain"
+   ],
+   "carries": [
+    [
+     "Bard",
+     [
+      "Archangel's Staff",
+      "Jeweled Gauntlet",
+      "Spear of Shojin"
+     ]
+    ],
+    [
+     "Amumu",
+     [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Titan's Resolve"
+     ]
+    ],
+    [
+     "Mel",
+     [
+      "Morellonomicon",
+      "Spear of Shojin",
+      "Void Staff"
+     ]
+    ],
+    [
+     "Galio",
+     [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ]
+    ]
+   ],
+   "units": [
+    "Bard",
+    "Amumu",
+    "Mel",
+    "Galio",
+    "K'Sante",
+    "Swain",
+    "Jax"
+   ]
+  },
+  {
    "name": "Renegade Aurora",
    "tier": "B",
    "avg": 4.6,
-   "win": 10.2,
+   "win": 10.1,
    "plan": "Fast 8",
    "steps": [
     [
@@ -3263,7 +3422,7 @@
       "Annie",
       "Karthus"
      ],
-     67.7
+     69.7
     ],
     [
      [
@@ -3273,7 +3432,7 @@
       "Annie",
       "Karthus"
      ],
-     64.8
+     67.1
     ],
     [
      [
@@ -3284,7 +3443,7 @@
       "Renekton",
       "Swain"
      ],
-     44
+     44.5
     ],
     [
      [
@@ -3296,7 +3455,7 @@
       "Locke",
       "Mel"
      ],
-     45.3
+     45.5
     ]
    ],
    "board": [
@@ -3360,375 +3519,31 @@
      ]
     ],
     [
-     "Locke",
-     [
-      "Edge of Night",
-      "Hand Of Justice",
-      "Jeweled Gauntlet"
-     ]
-    ],
-    [
      "Pyke",
      [
       "Edge of Night",
       "Hand Of Justice",
       "Sterak's Gage"
+     ]
+    ],
+    [
+     "Locke",
+     [
+      "Edge of Night",
+      "Hand Of Justice",
+      "Jeweled Gauntlet"
      ]
     ]
    ],
    "units": [
     "Aurora",
     "Alistar",
-    "Locke",
     "Pyke",
+    "Locke",
     "Mel",
     "Bard",
     "Galio",
     "Swain"
-   ]
-  },
-  {
-   "name": "Juggernaut Zac",
-   "tier": "B",
-   "avg": 4.6,
-   "win": 11.4,
-   "plan": "Fast 9",
-   "steps": [
-    [
-     4,
-     "-"
-    ],
-    [
-     5,
-     "2-6"
-    ],
-    [
-     6,
-     "3-2"
-    ],
-    [
-     7,
-     "3-5"
-    ],
-    [
-     8,
-     "4-2"
-    ],
-    [
-     9,
-     "5-2"
-    ]
-   ],
-   "early": [
-    [
-     [
-      "Taric",
-      "Zoe",
-      "Annie",
-      "Renekton"
-     ],
-     61
-    ],
-    [
-     [
-      "Olaf",
-      "Taric",
-      "Ziggs",
-      "Zoe",
-      "Ashe"
-     ],
-     73
-    ],
-    [
-     [
-      "Taric",
-      "Ziggs",
-      "Annie",
-      "Ashe",
-      "Lulu",
-      "Syndra"
-     ],
-     92.7
-    ],
-    [
-     [
-      "Taric",
-      "Zoe",
-      "Annie",
-      "Renekton",
-      "Braum",
-      "Syndra",
-      "Zac"
-     ],
-     56
-    ]
-   ],
-   "board": [
-    [
-     "Zac",
-     0,
-     4
-    ],
-    [
-     "Yorick",
-     0,
-     5
-    ],
-    [
-     "Taric",
-     1,
-     3
-    ],
-    [
-     "Braum",
-     1,
-     5
-    ],
-    [
-     "Vi",
-     2,
-     3
-    ],
-    [
-     "Annie",
-     2,
-     4
-    ],
-    [
-     "Yuumi",
-     3,
-     1
-    ],
-    [
-     "Taliyah",
-     3,
-     2
-    ],
-    [
-     "Mel",
-     3,
-     9
-    ]
-   ],
-   "three": [],
-   "carries": [
-    [
-     "Zac",
-     [
-      "Bramble Vest",
-      "Crownguard",
-      "Gargoyle Stoneplate"
-     ]
-    ],
-    [
-     "Yuumi",
-     [
-      "Archangel's Staff",
-      "Jeweled Gauntlet",
-      "Spear of Shojin"
-     ]
-    ],
-    [
-     "Taliyah",
-     [
-      "Morellonomicon",
-      "Spear of Shojin",
-      "Void Staff"
-     ]
-    ],
-    [
-     "Yorick",
-     [
-      "Gargoyle Stoneplate",
-      "Sunfire Cape",
-      "Warmog's Armor"
-     ]
-    ]
-   ],
-   "units": [
-    "Zac",
-    "Yuumi",
-    "Taliyah",
-    "Yorick",
-    "Vi",
-    "Mel",
-    "Braum",
-    "Annie",
-    "Taric"
-   ]
-  },
-  {
-   "name": "Rock Vayne",
-   "tier": "B",
-   "avg": 4.61,
-   "win": 6.5,
-   "plan": "Standard",
-   "steps": [
-    [
-     4,
-     "-"
-    ],
-    [
-     5,
-     "2-5"
-    ],
-    [
-     6,
-     "3-2"
-    ],
-    [
-     7,
-     "3-5"
-    ],
-    [
-     8,
-     "4-3"
-    ],
-    [
-     9,
-     "5-3"
-    ],
-    [
-     10,
-     "6-6"
-    ]
-   ],
-   "early": [
-    [
-     [
-      "Olaf",
-      "Taric",
-      "Varus",
-      "Camille"
-     ],
-     63.5
-    ],
-    [
-     [
-      "Gnar",
-      "Olaf",
-      "Varus",
-      "Camille",
-      "Viego"
-     ],
-     83.5
-    ],
-    [
-     [
-      "Gnar",
-      "Olaf",
-      "Varus",
-      "Camille",
-      "Karthus",
-      "Swain"
-     ],
-     72.2
-    ],
-    [
-     [
-      "Gnar",
-      "Olaf",
-      "Varus",
-      "Camille",
-      "Swain",
-      "Vayne",
-      "Yorick"
-     ],
-     62.9
-    ]
-   ],
-   "board": [
-    [
-     "Camille",
-     0,
-     1
-    ],
-    [
-     "Swain",
-     0,
-     3
-    ],
-    [
-     "Yorick",
-     0,
-     4
-    ],
-    [
-     "Locke",
-     0,
-     5
-    ],
-    [
-     "Olaf",
-     0,
-     7
-    ],
-    [
-     "Pyke",
-     2,
-     0
-    ],
-    [
-     "Vayne",
-     3,
-     1
-    ],
-    [
-     "Gnar",
-     3,
-     2
-    ],
-    [
-     "Varus",
-     3,
-     9
-    ]
-   ],
-   "three": [],
-   "carries": [
-    [
-     "Vayne",
-     [
-      "Guinsoo's Rageblade",
-      "Infinity Edge",
-      "Swiftstriker Emblem"
-     ]
-    ],
-    [
-     "Yorick",
-     [
-      "Evenshroud",
-      "Spirit Visage",
-      "Warmog's Armor"
-     ]
-    ],
-    [
-     "Pyke",
-     [
-      "Bloodthirster",
-      "Hand Of Justice",
-      "Sterak's Gage"
-     ]
-    ],
-    [
-     "Locke",
-     [
-      "Edge of Night",
-      "Hextech Gunblade",
-      "Jeweled Gauntlet"
-     ]
-    ]
-   ],
-   "units": [
-    "Vayne",
-    "Yorick",
-    "Pyke",
-    "Locke",
-    "Swain",
-    "Camille",
-    "Gnar",
-    "Olaf",
-    "Varus"
    ]
   },
   {
@@ -3771,7 +3586,7 @@
       "Lulu",
       "Seraphine"
      ],
-     41.5
+     41.2
     ],
     [
      [
@@ -3781,7 +3596,7 @@
       "Seraphine (Rising Star)",
       "Tristana"
      ],
-     52.1
+     52.3
     ],
     [
      [
@@ -3792,7 +3607,7 @@
       "Tristana",
       "Swain"
      ],
-     63.9
+     63.8
     ],
     [
      [
@@ -3804,7 +3619,7 @@
       "Swain",
       "Teemo"
      ],
-     61.9
+     62
     ]
    ],
    "board": [
@@ -3902,11 +3717,11 @@
    ]
   },
   {
-   "name": "Jazz Bard",
+   "name": "Rock Vayne",
    "tier": "B",
-   "avg": 4.63,
-   "win": 10.8,
-   "plan": "lvl 7",
+   "avg": 4.61,
+   "win": 6.6,
+   "plan": "Standard",
    "steps": [
     [
      4,
@@ -3914,7 +3729,7 @@
     ],
     [
      5,
-     "3-1"
+     "2-5"
     ],
     [
      6,
@@ -3922,146 +3737,327 @@
     ],
     [
      7,
-     "3-6"
+     "3-5"
     ],
     [
      8,
-     "6-1"
+     "4-3"
     ],
     [
      9,
-     "7-1"
+     "5-3"
+    ],
+    [
+     10,
+     "6-6"
     ]
    ],
    "early": [
     [
      [
-      "Sett",
-      "Lucian",
-      "Bard",
-      "Galio"
+      "Olaf",
+      "Taric",
+      "Varus",
+      "Camille"
      ],
-     48.8
+     64
     ],
     [
      [
-      "Jax",
-      "Amumu",
-      "Bard",
-      "Galio",
-      "K'Sante"
+      "Gnar",
+      "Olaf",
+      "Varus",
+      "Camille",
+      "Viego"
      ],
-     62.7
+     82.9
     ],
     [
      [
-      "Jax",
-      "Amumu",
-      "Bard",
-      "Galio",
-      "K'Sante",
+      "Gnar",
+      "Olaf",
+      "Varus",
+      "Camille",
+      "Karthus",
       "Swain"
      ],
-     58.4
+     71.1
     ],
     [
      [
-      "Jax",
-      "Amumu",
-      "Bard",
-      "Galio",
-      "K'Sante",
+      "Gnar",
+      "Olaf",
+      "Varus",
+      "Camille",
       "Swain",
-      "Mel"
+      "Vayne",
+      "Yorick"
      ],
      63.4
     ]
    ],
    "board": [
     [
-     "Amumu",
+     "Camille",
+     0,
+     1
+    ],
+    [
+     "Swain",
+     0,
+     3
+    ],
+    [
+     "Yorick",
      0,
      4
     ],
     [
-     "K'Sante",
-     2,
-     1
-    ],
-    [
-     "Galio",
-     2,
-     3
-    ],
-    [
-     "Swain",
-     2,
-     4
-    ],
-    [
-     "Jax",
-     2,
+     "Locke",
+     0,
      5
     ],
     [
-     "Mel",
-     3,
+     "Olaf",
+     0,
      7
     ],
     [
-     "Bard",
+     "Pyke",
+     2,
+     0
+    ],
+    [
+     "Vayne",
+     3,
+     1
+    ],
+    [
+     "Gnar",
+     3,
+     2
+    ],
+    [
+     "Varus",
      3,
      9
     ]
    ],
-   "three": [
-    "Bard",
-    "Amumu",
-    "Galio",
-    "Swain"
-   ],
+   "three": [],
    "carries": [
     [
-     "Bard",
+     "Vayne",
      [
-      "Archangel's Staff",
-      "Jeweled Gauntlet",
-      "Spear of Shojin"
+      "Guinsoo's Rageblade",
+      "Infinity Edge",
+      "Swiftstriker Emblem"
      ]
     ],
     [
-     "Amumu",
+     "Yorick",
      [
-      "Crownguard",
-      "Gargoyle Stoneplate",
-      "Spirit Visage"
+      "Evenshroud",
+      "Sunfire Cape",
+      "Warmog's Armor"
      ]
     ],
     [
-     "Mel",
+     "Pyke",
      [
-      "Morellonomicon",
-      "Spear of Shojin",
-      "Void Staff"
+      "Deathblade",
+      "Edge of Night",
+      "Sterak's Gage"
      ]
     ],
     [
-     "Galio",
+     "Locke",
      [
-      "Bramble Vest",
-      "Gargoyle Stoneplate",
-      "Spirit Visage"
+      "Edge of Night",
+      "Hand Of Justice",
+      "Rabadon's Deathcap"
      ]
     ]
    ],
    "units": [
-    "Bard",
-    "Amumu",
-    "Mel",
-    "Galio",
-    "K'Sante",
+    "Vayne",
+    "Yorick",
+    "Pyke",
+    "Locke",
     "Swain",
-    "Jax"
+    "Camille",
+    "Gnar",
+    "Olaf",
+    "Varus"
+   ]
+  },
+  {
+   "name": "Juggernaut Zac",
+   "tier": "B",
+   "avg": 4.64,
+   "win": 11.5,
+   "plan": "Fast 9",
+   "steps": [
+    [
+     4,
+     "-"
+    ],
+    [
+     5,
+     "2-5"
+    ],
+    [
+     6,
+     "3-2"
+    ],
+    [
+     7,
+     "3-5"
+    ],
+    [
+     8,
+     "4-2"
+    ],
+    [
+     9,
+     "5-2"
+    ]
+   ],
+   "early": [
+    [
+     [
+      "Taric",
+      "Zoe",
+      "Annie",
+      "Ashe"
+     ],
+     67.6
+    ],
+    [
+     [
+      "Taric",
+      "Zoe",
+      "Ashe",
+      "Renekton",
+      "Syndra"
+     ],
+     79.5
+    ],
+    [
+     [
+      "Taric",
+      "Ziggs",
+      "Annie",
+      "Ashe",
+      "Lulu",
+      "Syndra"
+     ],
+     92.7
+    ],
+    [
+     [
+      "Taric",
+      "Zoe",
+      "Annie",
+      "Renekton",
+      "Braum",
+      "Syndra",
+      "Zac"
+     ],
+     48.6
+    ]
+   ],
+   "board": [
+    [
+     "Zac",
+     0,
+     4
+    ],
+    [
+     "Yorick",
+     0,
+     5
+    ],
+    [
+     "Taric",
+     1,
+     3
+    ],
+    [
+     "Braum",
+     1,
+     5
+    ],
+    [
+     "Vi",
+     2,
+     3
+    ],
+    [
+     "Annie",
+     2,
+     4
+    ],
+    [
+     "Yuumi",
+     3,
+     1
+    ],
+    [
+     "Taliyah",
+     3,
+     2
+    ],
+    [
+     "Mel",
+     3,
+     9
+    ]
+   ],
+   "three": [],
+   "carries": [
+    [
+     "Zac",
+     [
+      "Bramble Vest",
+      "Dragon's Claw",
+      "Spirit Visage"
+     ]
+    ],
+    [
+     "Yuumi",
+     [
+      "Hextech Gunblade",
+      "Rabadon's Deathcap",
+      "Spear of Shojin"
+     ]
+    ],
+    [
+     "Taliyah",
+     [
+      "Jeweled Gauntlet",
+      "Nashor's Tooth",
+      "Striker's Flail"
+     ]
+    ],
+    [
+     "Yorick",
+     [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Steadfast Heart"
+     ]
+    ]
+   ],
+   "units": [
+    "Zac",
+    "Yuumi",
+    "Taliyah",
+    "Yorick",
+    "Vi",
+    "Mel",
+    "Braum",
+    "Annie",
+    "Taric"
    ]
   },
   {
@@ -4108,7 +4104,7 @@
       "Taric",
       "Karthus"
      ],
-     64.4
+     63.3
     ],
     [
      [
@@ -4118,7 +4114,7 @@
       "Renekton",
       "Syndra"
      ],
-     84.1
+     76.8
     ],
     [
      [
@@ -4129,19 +4125,19 @@
       "Gragas",
       "Karthus"
      ],
-     60
+     54.5
     ],
     [
      [
+      "Bard",
       "Galio",
       "K'Sante",
       "Swain",
       "Ahri",
       "Garen",
-      "Leona",
       "Mel"
      ],
-     63.6
+     73.3
     ]
    ],
    "board": [
@@ -4212,8 +4208,8 @@
     [
      "Garen",
      [
-      "Crownguard",
-      "Protector's Vow",
+      "Sterak's Gage",
+      "Sterak's Gage",
       "Sterak's Gage"
      ]
     ],
@@ -4239,9 +4235,183 @@
    ]
   },
   {
+   "name": "Beach Pop Graves",
+   "tier": "B",
+   "avg": 4.74,
+   "win": 7.3,
+   "plan": "Fast 8",
+   "steps": [
+    [
+     4,
+     "-"
+    ],
+    [
+     5,
+     "2-5"
+    ],
+    [
+     6,
+     "3-2"
+    ],
+    [
+     7,
+     "3-6"
+    ],
+    [
+     8,
+     "4-2"
+    ],
+    [
+     9,
+     "5-3"
+    ],
+    [
+     10,
+     "6-6"
+    ]
+   ],
+   "early": [
+    [
+     [
+      "Taric",
+      "Zoe",
+      "Annie",
+      "Renekton"
+     ],
+     54.5
+    ],
+    [
+     [
+      "Taric",
+      "Zoe",
+      "Ashe",
+      "Renekton",
+      "Syndra"
+     ],
+     60.4
+    ],
+    [
+     [
+      "Taric",
+      "Zoe",
+      "Annie",
+      "Ashe",
+      "Renekton",
+      "Syndra"
+     ],
+     64.1
+    ],
+    [
+     [
+      "Taric",
+      "Zoe",
+      "Ashe",
+      "Renekton",
+      "Syndra",
+      "Graves",
+      "Zac"
+     ],
+     70.1
+    ]
+   ],
+   "board": [
+    [
+     "Taric",
+     0,
+     3
+    ],
+    [
+     "Zac",
+     0,
+     4
+    ],
+    [
+     "Nunu & Willump",
+     1,
+     2
+    ],
+    [
+     "Renekton",
+     1,
+     5
+    ],
+    [
+     "Ashe",
+     2,
+     0
+    ],
+    [
+     "Graves",
+     2,
+     3
+    ],
+    [
+     "Pyke",
+     2,
+     4
+    ],
+    [
+     "Taliyah",
+     3,
+     1
+    ],
+    [
+     "Syndra",
+     3,
+     2
+    ]
+   ],
+   "three": [],
+   "carries": [
+    [
+     "Graves",
+     [
+      "Giant Slayer",
+      "Last Whisper",
+      "Sterak's Gage"
+     ]
+    ],
+    [
+     "Zac",
+     [
+      "Choreographer Emblem",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
+     ]
+    ],
+    [
+     "Taliyah",
+     [
+      "Morellonomicon",
+      "Spear of Shojin",
+      "Void Staff"
+     ]
+    ],
+    [
+     "Pyke",
+     [
+      "Edge of Night",
+      "Hand Of Justice",
+      "Beach Pop Emblem"
+     ]
+    ]
+   ],
+   "units": [
+    "Graves",
+    "Zac",
+    "Taliyah",
+    "Pyke",
+    "Nunu & Willump",
+    "Syndra",
+    "Ashe",
+    "Renekton",
+    "Taric"
+   ]
+  },
+  {
    "name": "Heartsteel Garen",
    "tier": "C",
-   "avg": 4.77,
+   "avg": 4.75,
    "win": 15.4,
    "plan": "Fast 9",
    "steps": [
@@ -4286,7 +4456,7 @@
       "Sett",
       "Ezreal"
      ],
-     57.6
+     61.9
     ],
     [
      [
@@ -4296,7 +4466,7 @@
       "Lucian",
       "Galio"
      ],
-     74.5
+     72.7
     ],
     [
      [
@@ -4307,7 +4477,7 @@
       "Galio",
       "K'Sante"
      ],
-     45
+     46.7
     ],
     [
      [
@@ -4319,7 +4489,7 @@
       "K'Sante",
       "Alune"
      ],
-     39.1
+     44.6
     ]
    ],
    "board": [
@@ -4390,8 +4560,8 @@
     [
      "Nidalee",
      [
+      "Hand Of Justice",
       "Jeweled Gauntlet",
-      "Spear of Shojin",
       "Striker's Flail"
      ]
     ],
@@ -4419,9 +4589,9 @@
   {
    "name": "Heartsteel Aphelios",
    "tier": "C",
-   "avg": 4.81,
-   "win": 9.6,
-   "plan": "Fast 8",
+   "avg": 4.78,
+   "win": 9.7,
+   "plan": "Fast 9",
    "steps": [
     [
      4,
@@ -4445,11 +4615,11 @@
     ],
     [
      9,
-     "5-3"
+     "5-2"
     ],
     [
      10,
-     "7-1"
+     "6-6"
     ]
    ],
    "early": [
@@ -4460,7 +4630,7 @@
       "Sett",
       "Ezreal"
      ],
-     57.5
+     57.8
     ],
     [
      [
@@ -4470,7 +4640,7 @@
       "Lucian",
       "Galio"
      ],
-     76.8
+     78.2
     ],
     [
      [
@@ -4481,7 +4651,7 @@
       "Galio",
       "K'Sante"
      ],
-     54.7
+     53.8
     ],
     [
      [
@@ -4493,7 +4663,7 @@
       "K'Sante",
       "Alune"
      ],
-     53.5
+     52.2
     ]
    ],
    "board": [
@@ -4508,7 +4678,7 @@
      3
     ],
     [
-     "Dr. Mundo",
+     "K'Sante",
      0,
      4
     ],
@@ -4518,7 +4688,7 @@
      5
     ],
     [
-     "K'Sante",
+     "Dr. Mundo",
      0,
      7
     ],
@@ -4550,31 +4720,31 @@
      [
       "Guinsoo's Rageblade",
       "Infinity Edge",
-      "Last Whisper"
+      "Striker's Flail"
      ]
     ],
     [
      "Leona",
      [
       "Evenshroud",
-      "Gargoyle Stoneplate",
+      "Spirit Visage",
       "Sunfire Cape"
      ]
     ],
     [
      "Yone",
      [
+      "Bloodthirster",
       "Edge of Night",
-      "Hand Of Justice",
-      "Titan's Resolve"
+      "Last Whisper"
      ]
     ],
     [
-     "Alune",
+     "K'Sante",
      [
-      "Adaptive Helm",
-      "Morellonomicon",
-      "Spear of Shojin"
+      "Evenshroud",
+      "Protector's Vow",
+      "Sunfire Cape"
      ]
     ]
    ],
@@ -4582,9 +4752,9 @@
     "Aphelios",
     "Leona",
     "Yone",
-    "Alune",
-    "Dr. Mundo",
     "K'Sante",
+    "Dr. Mundo",
+    "Alune",
     "Ezreal",
     "Kayn",
     "Sett"
@@ -4593,7 +4763,7 @@
   {
    "name": "Slayer Yone",
    "tier": "C",
-   "avg": 4.83,
+   "avg": 4.81,
    "win": 5.9,
    "plan": "Fast 8",
    "steps": [
@@ -4620,10 +4790,6 @@
     [
      9,
      "5-6"
-    ],
-    [
-     10,
-     "7-1"
     ]
    ],
    "early": [
@@ -4631,10 +4797,10 @@
      [
       "Katarina",
       "Kayn",
-      "Sett",
-      "Ezreal"
+      "Camille",
+      "Viego"
      ],
-     51.4
+     65.5
     ],
     [
      [
@@ -4644,18 +4810,18 @@
       "Amumu",
       "Briar"
      ],
-     66.7
+     68.8
     ],
     [
      [
+      "Katarina",
       "Kayn",
-      "Sett",
       "Camille",
+      "Amumu",
       "Briar",
-      "K'Sante",
       "Viego"
      ],
-     57.1
+     67.6
     ],
     [
      [
@@ -4667,7 +4833,7 @@
       "Viego",
       "Yasuo"
      ],
-     69.4
+     67.9
     ]
    ],
    "board": [
@@ -4725,9 +4891,9 @@
     [
      "Yasuo",
      [
-      "Bloodthirster",
       "Deathblade",
-      "Edge of Night"
+      "Hand Of Justice",
+      "Sterak's Gage"
      ]
     ],
     [
@@ -4762,7 +4928,7 @@
    "name": "Gu Feng Xayah Wukong",
    "tier": "C",
    "avg": 4.84,
-   "win": 11.9,
+   "win": 12,
    "plan": "Fast 8",
    "steps": [
     [
@@ -4799,10 +4965,10 @@
      [
       "Gnar",
       "Olaf",
-      "Taric",
+      "Annie",
       "Karthus"
      ],
-     62.8
+     67.3
     ],
     [
      [
@@ -4812,7 +4978,7 @@
       "Ziggs",
       "Annie"
      ],
-     81.8
+     82.3
     ],
     [
      [
@@ -4835,7 +5001,7 @@
       "Xayah",
       "Yasuo"
      ],
-     82
+     72.9
     ]
    ],
    "board": [
@@ -4860,6 +5026,11 @@
      5
     ],
     [
+     "Lee Sin",
+     2,
+     8
+    ],
+    [
      "Lucian",
      3,
      1
@@ -4870,12 +5041,7 @@
      2
     ],
     [
-     "Yone",
-     3,
-     5
-    ],
-    [
-     "Smeech",
+     "Janna",
      3,
      7
     ],
@@ -4904,21 +5070,29 @@
      ]
     ],
     [
+     "Lee Sin",
+     [
+      "Edge of Night",
+      "Scroll of Heavenly Prayer",
+      "Sterak's Gage"
+     ]
+    ],
+    [
      "Yuumi",
      [
-      "Blue Buff",
-      "Jeweled Gauntlet",
-      "Morellonomicon"
+      "Morellonomicon",
+      "Rabadon's Deathcap",
+      "Spear of Shojin"
      ]
     ]
    ],
    "units": [
     "Xayah",
     "Wukong",
+    "Lee Sin",
     "Yuumi",
-    "Smeech",
+    "Janna",
     "Rell",
-    "Yone",
     "Galio",
     "Illaoi",
     "Lucian"
@@ -4927,7 +5101,7 @@
   {
    "name": "Gu Feng Xayah Jinx",
    "tier": "C",
-   "avg": 4.86,
+   "avg": 4.84,
    "win": 8.7,
    "plan": "Fast 8",
    "steps": [
@@ -4968,7 +5142,7 @@
       "Ziggs",
       "Annie"
      ],
-     53
+     53.3
     ],
     [
      [
@@ -4978,18 +5152,18 @@
       "Lux",
       "Briar"
      ],
-     80.5
+     77.2
     ],
     [
      [
       "Elise",
       "Yunara",
+      "Ziggs",
       "Annie",
       "Lux",
-      "Briar",
-      "Xayah"
+      "Briar"
      ],
-     63.2
+     53.3
     ],
     [
      [
@@ -5001,7 +5175,7 @@
       "Tibbers",
       "Jinx"
      ],
-     64.6
+     69.2
     ]
    ],
    "board": [
@@ -5064,9 +5238,9 @@
     [
      "Jinx",
      [
-      "Deathblade",
       "Guinsoo's Rageblade",
-      "Last Whisper"
+      "Last Whisper",
+      "Red Buff"
      ]
     ],
     [
@@ -5074,7 +5248,7 @@
      [
       "Frontman Emblem",
       "Gargoyle Stoneplate",
-      "Spirit Visage"
+      "Warmog's Armor"
      ]
     ],
     [
@@ -5099,10 +5273,10 @@
    ]
   },
   {
-   "name": "Choreographer Ahri Garen",
+   "name": "Choreographer Ahri",
    "tier": "C",
-   "avg": 4.91,
-   "win": 13.8,
+   "avg": 4.9,
+   "win": 13.9,
    "plan": "Fast 9",
    "steps": [
     [
@@ -5146,7 +5320,7 @@
       "Annie",
       "Karthus"
      ],
-     70.7
+     72.9
     ],
     [
      [
@@ -5156,30 +5330,30 @@
       "Ekko",
       "Malzahar"
      ],
-     84.6
-    ],
-    [
-     [
-      "Olaf",
-      "Taric",
-      "Zoe",
-      "Karthus",
-      "Syndra",
-      "Viego"
-     ],
-     90.9
+     85.7
     ],
     [
      [
       "Neeko",
-      "Gragas",
       "Lux",
+      "Amumu",
+      "Braum",
+      "Ekko",
+      "Malzahar"
+     ],
+     84.6
+    ],
+    [
+     [
+      "Neeko",
+      "Lux",
+      "Amumu",
+      "Braum",
       "Ekko",
       "Malzahar",
-      "Alune",
-      "Leona"
+      "Alune"
      ],
-     73.3
+     100
     ]
    ],
    "board": [
@@ -5225,16 +5399,16 @@
      "Ahri",
      [
       "Archangel's Staff",
-      "Morellonomicon",
-      "Void Staff"
+      "Jeweled Gauntlet",
+      "Nashor's Tooth"
      ]
     ],
     [
      "Garen",
      [
-      "Gargoyle Stoneplate",
       "Sterak's Gage",
-      "Warmog's Armor"
+      "Sterak's Gage",
+      "Sterak's Gage"
      ]
     ],
     [
@@ -5242,7 +5416,7 @@
      [
       "Gargoyle Stoneplate",
       "Spirit Visage",
-      "Warmog's Armor"
+      "Spirit Visage"
      ]
     ]
    ],
@@ -5259,8 +5433,8 @@
   {
    "name": "Rock Vayne Swain",
    "tier": "C",
-   "avg": 4.93,
-   "win": 6.7,
+   "avg": 4.94,
+   "win": 6.6,
    "plan": "Fast 9",
    "steps": [
     [
@@ -5285,7 +5459,7 @@
     ],
     [
      9,
-     "5-1"
+     "5-2"
     ],
     [
      10,
@@ -5300,7 +5474,7 @@
       "Camille",
       "Swain"
      ],
-     63.6
+     62.8
     ],
     [
      [
@@ -5310,18 +5484,18 @@
       "Camille",
       "Swain"
      ],
-     68.9
+     71.3
     ],
     [
      [
       "Kayn",
-      "Sett",
+      "Olaf",
       "Varus",
+      "Annie",
       "Camille",
-      "Ezreal",
       "Swain"
      ],
-     48.6
+     61.1
     ],
     [
      [
@@ -5389,22 +5563,22 @@
      "Vayne",
      [
       "Guinsoo's Rageblade",
-      "Infinity Edge",
-      "Slayer Emblem"
+      "Kraken's Fury",
+      "Last Whisper"
      ]
     ],
     [
      "Swain",
      [
-      "Bramble Vest",
-      "Gargoyle Stoneplate",
-      "Warmog's Armor"
+      "Crownguard",
+      "Evenshroud",
+      "Gargoyle Stoneplate"
      ]
     ],
     [
      "Pyke",
      [
-      "Deathblade",
+      "Edge of Night",
       "Hand Of Justice",
       "Sterak's Gage"
      ]
@@ -5433,8 +5607,8 @@
   {
    "name": "Bodyguard Renata Glasc",
    "tier": "C",
-   "avg": 4.96,
-   "win": 7.2,
+   "avg": 4.97,
+   "win": 7.3,
    "plan": "lvl 6",
    "steps": [
     [
@@ -5451,7 +5625,7 @@
     ],
     [
      7,
-     "5-1"
+     "4-6"
     ],
     [
      8,
@@ -5470,7 +5644,7 @@
       "Jax",
       "Nasus"
      ],
-     63.1
+     62.9
     ],
     [
      [
@@ -5480,7 +5654,7 @@
       "Nasus",
       "Renata Glasc"
      ],
-     59.5
+     59.1
     ],
     [
      [
@@ -5491,7 +5665,7 @@
       "Renata Glasc",
       "K'Sante"
      ],
-     59.6
+     59.9
     ],
     [
      [
@@ -5557,9 +5731,9 @@
     [
      "Renata Glasc",
      [
-      "Jeweled Gauntlet",
-      "Red Buff",
-      "Spear of Shojin"
+      "Hextech Gunblade",
+      "Spear of Shojin",
+      "Void Staff"
      ]
     ],
     [
@@ -5574,14 +5748,16 @@
      "Nasus",
      [
       "Crownguard",
-      "Warmog's Armor",
-      "Warmog's Armor"
+      "Spirit Visage",
+      "Steadfast Heart"
      ]
     ],
     [
      "K'Sante",
      [
-      "Manager Emblem"
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Warmog's Armor"
      ]
     ]
    ],
@@ -5599,8 +5775,8 @@
   {
    "name": "Juggernaut Karthus",
    "tier": "C",
-   "avg": 4.97,
-   "win": 7.1,
+   "avg": 4.98,
+   "win": 6.8,
    "plan": "lvl 6",
    "steps": [
     [
@@ -5636,7 +5812,7 @@
       "Karthus",
       "Seraphine"
      ],
-     54.9
+     53.9
     ],
     [
      [
@@ -5646,18 +5822,18 @@
       "Karthus",
       "Seraphine"
      ],
-     69.8
+     67.5
     ],
     [
      [
       "Olaf",
       "Taric",
       "Annie",
-      "Gragas",
       "Karthus",
-      "Seraphine"
+      "Seraphine (Rising Star)",
+      "Yorick"
      ],
-     59.5
+     58.7
     ],
     [
      [
@@ -5669,15 +5845,10 @@
       "Braum",
       "Yorick"
      ],
-     57.3
+     60.8
     ]
    ],
    "board": [
-    [
-     "Taric",
-     0,
-     0
-    ],
     [
      "Zac",
      0,
@@ -5704,6 +5875,11 @@
      7
     ],
     [
+     "Taric",
+     1,
+     3
+    ],
+    [
      "Seraphine",
      3,
      7
@@ -5725,17 +5901,17 @@
     [
      "Karthus",
      [
+      "Giant Slayer",
       "Jeweled Gauntlet",
-      "Nashor's Tooth",
-      "Striker's Flail"
+      "Spear of Shojin"
      ]
     ],
     [
      "Annie",
      [
       "Bramble Vest",
-      "Dragon's Claw",
-      "Gargoyle Stoneplate"
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
      ]
     ],
     [
@@ -5767,8 +5943,8 @@
   {
    "name": "Heartsteel Aphelios Alune",
    "tier": "C",
-   "avg": 4.98,
-   "win": 13,
+   "avg": 4.99,
+   "win": 12.7,
    "plan": "Fast 9",
    "steps": [
     [
@@ -5808,7 +5984,7 @@
       "Sett",
       "Ezreal"
      ],
-     70.5
+     66.7
     ],
     [
      [
@@ -5818,7 +5994,7 @@
       "Lucian",
       "Galio"
      ],
-     82
+     83.1
     ],
     [
      [
@@ -5829,7 +6005,7 @@
       "Galio",
       "K'Sante"
      ],
-     66.7
+     52
     ],
     [
      [
@@ -5841,7 +6017,7 @@
       "K'Sante",
       "Alune"
      ],
-     62.1
+     62.5
     ]
    ],
    "board": [
@@ -5896,9 +6072,9 @@
     [
      "Aphelios",
      [
-      "Deathblade",
       "Guinsoo's Rageblade",
-      "Infinity Edge"
+      "Infinity Edge",
+      "Striker's Flail"
      ]
     ],
     [
@@ -5906,7 +6082,7 @@
      [
       "Crownguard",
       "Gargoyle Stoneplate",
-      "Sunfire Cape"
+      "Gargoyle Stoneplate"
      ]
     ],
     [
@@ -5941,8 +6117,8 @@
   {
    "name": "Renegade Graves",
    "tier": "D",
-   "avg": 5.12,
-   "win": 7.7,
+   "avg": 5.1,
+   "win": 7.8,
    "plan": "Fast 8",
    "steps": [
     [
@@ -5978,7 +6154,7 @@
       "Qiyana",
       "Evelynn"
      ],
-     53.5
+     54.9
     ],
     [
      [
@@ -5988,7 +6164,7 @@
       "Ekko",
       "Evelynn"
      ],
-     75
+     69.4
     ],
     [
      [
@@ -5999,7 +6175,7 @@
       "Evelynn",
       "K'Sante"
      ],
-     85.6
+     82.7
     ],
     [
      [
@@ -6011,7 +6187,7 @@
       "K'Sante",
       "Graves"
      ],
-     79.1
+     79.8
     ]
    ],
    "board": [
@@ -6061,17 +6237,17 @@
     [
      "Graves",
      [
-      "Edge of Night",
-      "Hand Of Justice",
+      "Bloodthirster",
+      "Quicksilver",
       "Sterak's Gage"
      ]
     ],
     [
      "Aurora",
      [
-      "Archangel's Staff",
-      "Blue Buff",
-      "Jeweled Gauntlet"
+      "Nashor's Tooth",
+      "Nashor's Tooth",
+      "Rabadon's Deathcap"
      ]
     ],
     [
@@ -6085,8 +6261,8 @@
     [
      "Pyke",
      [
-      "Deathblade",
       "Edge of Night",
+      "Hand Of Justice",
       "Hand Of Justice"
      ]
     ]
@@ -6105,8 +6281,8 @@
   {
    "name": "Swiftstriker Zeri",
    "tier": "D",
-   "avg": 5.14,
-   "win": 12.7,
+   "avg": 5.15,
+   "win": 12.4,
    "plan": "Fast 9",
    "steps": [
     [
@@ -6150,7 +6326,7 @@
       "Annie",
       "Karthus"
      ],
-     76.2
+     75.5
     ],
     [
      [
@@ -6160,7 +6336,7 @@
       "Ziggs",
       "Annie"
      ],
-     83.7
+     79.8
     ],
     [
      [
@@ -6171,7 +6347,7 @@
       "Lulu",
       "Syndra"
      ],
-     66
+     67.1
     ],
     [
      [
@@ -6183,7 +6359,7 @@
       "Swain",
       "Vayne"
      ],
-     63.8
+     64.9
     ]
    ],
    "board": [
@@ -6283,8 +6459,8 @@
   {
    "name": "Prodigy Lux",
    "tier": "D",
-   "avg": 5.15,
-   "win": 5.3,
+   "avg": 5.17,
+   "win": 5.1,
    "plan": "lvl 6",
    "steps": [
     [
@@ -6313,7 +6489,7 @@
     ],
     [
      9,
-     "6-3"
+     "6-2"
     ]
    ],
    "early": [
@@ -6324,17 +6500,17 @@
       "Annie",
       "Lux"
      ],
-     40.9
+     42.9
     ],
     [
      [
-      "Elise",
       "Neeko",
       "Annie",
       "Lux",
-      "Ekko"
+      "Ekko",
+      "Malzahar"
      ],
-     56
+     62.1
     ],
     [
      [
@@ -6345,7 +6521,7 @@
       "Malzahar",
       "Tibbers"
      ],
-     60.9
+     63.5
     ],
     [
      [
@@ -6357,10 +6533,15 @@
       "Tibbers",
       "Alune"
      ],
-     60.4
+     62.5
     ]
    ],
    "board": [
+    [
+     "Tibbers",
+     0,
+     1
+    ],
     [
      "Ekko",
      0,
@@ -6375,11 +6556,6 @@
      "Leona",
      0,
      5
-    ],
-    [
-     "Tibbers",
-     1,
-     3
     ],
     [
      "Neeko",
@@ -6426,16 +6602,16 @@
     [
      "Malzahar",
      [
+      "Giant Slayer",
       "Jeweled Gauntlet",
-      "Rabadon's Deathcap",
-      "Striker's Flail"
+      "Rabadon's Deathcap"
      ]
     ],
     [
      "Alune",
      [
+      "Blue Buff",
       "Morellonomicon",
-      "Spear of Shojin",
       "Void Staff"
      ]
     ]
@@ -6454,8 +6630,8 @@
   {
    "name": "Frontman Illaoi",
    "tier": "D",
-   "avg": 5.17,
-   "win": 8.1,
+   "avg": 5.19,
+   "win": 7.9,
    "plan": "lvl 6",
    "steps": [
     [
@@ -6499,7 +6675,7 @@
       "Renekton",
       "Seraphine"
      ],
-     47.8
+     47.6
     ],
     [
      [
@@ -6509,7 +6685,7 @@
       "Renekton",
       "Seraphine"
      ],
-     52.3
+     53.5
     ],
     [
      [
@@ -6532,7 +6708,7 @@
       "Bard",
       "Braum"
      ],
-     70.2
+     69
     ]
    ],
    "board": [
@@ -6575,8 +6751,8 @@
    "three": [
     "Illaoi",
     "Ashe",
-    "Seraphine",
     "Renekton",
+    "Seraphine",
     "Taric"
    ],
    "carries": [
@@ -6591,33 +6767,33 @@
     [
      "Ashe",
      [
+      "Deathblade",
       "Guinsoo's Rageblade",
-      "Infinity Edge",
-      "Kraken's Fury"
-     ]
-    ],
-    [
-     "Seraphine",
-     [
-      "Hextech Gunblade",
-      "Jeweled Gauntlet",
-      "Morellonomicon"
+      "Infinity Edge"
      ]
     ],
     [
      "Renekton",
      [
-      "Evenshroud",
-      "Gargoyle Stoneplate",
-      "Spirit Visage"
+      "Adaptive Helm",
+      "Adaptive Helm",
+      "Hand Of Justice"
+     ]
+    ],
+    [
+     "Seraphine",
+     [
+      "Archangel's Staff",
+      "Blue Buff",
+      "Morellonomicon"
      ]
     ]
    ],
    "units": [
     "Illaoi",
     "Ashe",
-    "Seraphine",
     "Renekton",
+    "Seraphine",
     "Bard",
     "Braum",
     "Taric"
@@ -6626,8 +6802,8 @@
   {
    "name": "Juggernaut Syndra",
    "tier": "D",
-   "avg": 5.24,
-   "win": 6.2,
+   "avg": 5.27,
+   "win": 6.1,
    "plan": "lvl 7",
    "steps": [
     [
@@ -6663,7 +6839,7 @@
       "Annie",
       "Syndra"
      ],
-     63.2
+     66.7
     ],
     [
      [
@@ -6673,18 +6849,18 @@
       "Malzahar",
       "Syndra"
      ],
-     57.8
+     55.3
     ],
     [
      [
       "Taric",
+      "Illaoi",
       "Renekton",
       "Braum",
-      "Ekko",
       "Malzahar",
       "Syndra"
      ],
-     61
+     54.5
     ],
     [
      [
@@ -6716,12 +6892,12 @@
      2
     ],
     [
-     "Garen",
+     "Taric",
      2,
      0
     ],
     [
-     "Taric",
+     "Baron Nashor",
      2,
      3
     ],
@@ -6746,17 +6922,17 @@
     [
      "Syndra",
      [
-      "Hextech Gunblade",
       "Jeweled Gauntlet",
+      "Rabadon's Deathcap",
       "Spear of Shojin"
      ]
     ],
     [
      "Malzahar",
      [
-      "Giant Slayer",
       "Jeweled Gauntlet",
-      "Red Buff"
+      "Rabadon's Deathcap",
+      "Striker's Flail"
      ]
     ],
     [
@@ -6764,14 +6940,14 @@
      [
       "Crownguard",
       "Gargoyle Stoneplate",
-      "Protector's Vow"
+      "Spirit Visage"
      ]
     ],
     [
      "Zac",
      [
       "Gargoyle Stoneplate",
-      "Protector's Vow",
+      "Gargoyle Stoneplate",
       "Warmog's Armor"
      ]
     ]
@@ -6781,16 +6957,16 @@
     "Malzahar",
     "Braum",
     "Zac",
-    "Garen",
+    "Baron Nashor",
     "Ekko",
     "Taric"
    ]
   },
   {
-   "name": "Bodyguard Jax Nasus",
+   "name": "Bodyguard Jax Leona",
    "tier": "D",
    "avg": 5.3,
-   "win": 6.8,
+   "win": 6.7,
    "plan": "lvl 6",
    "steps": [
     [
@@ -6826,7 +7002,7 @@
       "Jax",
       "Seraphine"
      ],
-     49.9
+     49.4
     ],
     [
      [
@@ -6836,7 +7012,7 @@
       "Nasus",
       "Seraphine"
      ],
-     54.7
+     54.9
     ],
     [
      [
@@ -6847,7 +7023,7 @@
       "Seraphine",
       "K'Sante"
      ],
-     55.1
+     54.8
     ],
     [
      [
@@ -6859,7 +7035,7 @@
       "K'Sante",
       "Leona"
      ],
-     54.3
+     55.7
     ]
    ],
    "board": [
@@ -6918,34 +7094,34 @@
      ]
     ],
     [
-     "Nasus",
-     [
-      "Dragon's Claw",
-      "Gargoyle Stoneplate",
-      "Warmog's Armor"
-     ]
-    ],
-    [
      "Leona",
      [
       "Crownguard",
-      "Ionic Spark",
-      "Warmog's Armor"
+      "Spirit Visage",
+      "Steadfast Heart"
+     ]
+    ],
+    [
+     "Nasus",
+     [
+      "Crownguard",
+      "Spirit Visage",
+      "Spirit Visage"
      ]
     ],
     [
      "K'Sante",
      [
-      "Crownguard",
+      "Ionic Spark",
       "Spirit Visage",
-      "Warmog's Armor"
+      "Sunfire Cape"
      ]
     ]
    ],
    "units": [
     "Jax",
-    "Nasus",
     "Leona",
+    "Nasus",
     "K'Sante",
     "Vi",
     "Bard",
@@ -6954,184 +7130,10 @@
    ]
   },
   {
-   "name": "True Damage Yasuo",
-   "tier": "D",
-   "avg": 5.33,
-   "win": 9.5,
-   "plan": "Fast 9",
-   "steps": [
-    [
-     4,
-     "-"
-    ],
-    [
-     5,
-     "2-6"
-    ],
-    [
-     6,
-     "3-2"
-    ],
-    [
-     7,
-     "3-5"
-    ],
-    [
-     8,
-     "4-2"
-    ],
-    [
-     9,
-     "5-2"
-    ],
-    [
-     10,
-     "6-5"
-    ]
-   ],
-   "early": [
-    [
-     [
-      "Kennen",
-      "Lillia",
-      "Qiyana",
-      "Senna"
-     ],
-     44.8
-    ],
-    [
-     [
-      "Kennen",
-      "Qiyana",
-      "Ekko",
-      "K'Sante",
-      "Senna"
-     ],
-     65.1
-    ],
-    [
-     [
-      "Kennen",
-      "Gragas",
-      "Qiyana",
-      "Ekko",
-      "Evelynn",
-      "K'Sante"
-     ],
-     73.1
-    ],
-    [
-     [
-      "Kennen",
-      "Qiyana",
-      "Braum",
-      "Ekko",
-      "K'Sante",
-      "Senna",
-      "Yasuo"
-     ],
-     55.5
-    ]
-   ],
-   "board": [
-    [
-     "Kennen",
-     0,
-     1
-    ],
-    [
-     "Leona",
-     0,
-     3
-    ],
-    [
-     "Ekko",
-     0,
-     4
-    ],
-    [
-     "Akali",
-     0,
-     5
-    ],
-    [
-     "Dr. Mundo",
-     0,
-     7
-    ],
-    [
-     "Yasuo",
-     2,
-     8
-    ],
-    [
-     "Miss Fortune",
-     3,
-     1
-    ],
-    [
-     "Yone",
-     3,
-     7
-    ],
-    [
-     "Senna",
-     3,
-     9
-    ]
-   ],
-   "three": [],
-   "carries": [
-    [
-     "Yasuo",
-     [
-      "Edge of Night",
-      "Infinity Edge",
-      "Last Whisper"
-     ]
-    ],
-    [
-     "Akali",
-     [
-      "Hand Of Justice",
-      "Ionic Spark",
-      "Jeweled Gauntlet"
-     ]
-    ],
-    [
-     "Ekko",
-     [
-      "Gargoyle Stoneplate",
-      "Protector's Vow",
-      "Warmog's Armor"
-     ]
-    ],
-    [
-     "Senna",
-     [
-      "Infinity Edge",
-      "Spear of Shojin",
-      "Spear of Shojin"
-     ]
-    ]
-   ],
-   "units": [
-    "Yasuo",
-    "Akali",
-    "Ekko",
-    "Senna",
-    "Dr. Mundo",
-    "Miss Fortune",
-    "Leona",
-    "Yone",
-    "Kennen"
-   ]
-  },
-  {
    "name": "Prodigy Malzahar Alune",
    "tier": "D",
-   "avg": 5.36,
-   "win": 8.8,
+   "avg": 5.33,
+   "win": 9.1,
    "plan": "Fast 9",
    "steps": [
     [
@@ -7167,7 +7169,7 @@
       "Taric",
       "Malzahar"
      ],
-     42.9
+     44.1
     ],
     [
      [
@@ -7177,7 +7179,7 @@
       "Ekko",
       "Malzahar"
      ],
-     80.6
+     82
     ],
     [
      [
@@ -7188,7 +7190,7 @@
       "Ekko",
       "Malzahar"
      ],
-     52.9
+     48.1
     ],
     [
      [
@@ -7200,7 +7202,7 @@
       "Malzahar",
       "Alune"
      ],
-     69.6
+     70.6
     ]
    ],
    "board": [
@@ -7221,8 +7223,8 @@
     ],
     [
      "Baron Nashor",
-     1,
-     5
+     2,
+     4
     ],
     [
      "Neeko",
@@ -7276,9 +7278,9 @@
     [
      "Leona",
      [
+      "Adaptive Helm",
       "Gargoyle Stoneplate",
-      "Steadfast Heart",
-      "Warmog's Armor"
+      "Spirit Visage"
      ]
     ]
    ],
@@ -7294,10 +7296,185 @@
    ]
   },
   {
+   "name": "True Damage Yasuo",
+   "tier": "D",
+   "avg": 5.34,
+   "win": 9.3,
+   "plan": "Fast 9",
+   "steps": [
+    [
+     4,
+     "-"
+    ],
+    [
+     5,
+     "2-6"
+    ],
+    [
+     6,
+     "3-2"
+    ],
+    [
+     7,
+     "3-5"
+    ],
+    [
+     8,
+     "4-2"
+    ],
+    [
+     9,
+     "5-2"
+    ],
+    [
+     10,
+     "6-5"
+    ]
+   ],
+   "early": [
+    [
+     [
+      "Kennen",
+      "Qiyana",
+      "Senna"
+     ],
+     8.8
+    ],
+    [
+     [
+      "Kennen",
+      "Lillia",
+      "Qiyana",
+      "Evelynn",
+      "Senna"
+     ],
+     81.5
+    ],
+    [
+     [
+      "Kennen",
+      "Gragas",
+      "Qiyana",
+      "Ekko",
+      "Evelynn",
+      "K'Sante"
+     ],
+     74.6
+    ],
+    [
+     [
+      "Kennen",
+      "Qiyana",
+      "Braum",
+      "Ekko",
+      "K'Sante",
+      "Senna",
+      "Yasuo"
+     ],
+     57.6
+    ]
+   ],
+   "board": [
+    [
+     "Kennen",
+     0,
+     1
+    ],
+    [
+     "Leona",
+     0,
+     3
+    ],
+    [
+     "Ekko",
+     0,
+     4
+    ],
+    [
+     "Akali",
+     0,
+     5
+    ],
+    [
+     "Dr. Mundo",
+     0,
+     7
+    ],
+    [
+     "Yasuo",
+     2,
+     8
+    ],
+    [
+     "Miss Fortune",
+     3,
+     1
+    ],
+    [
+     "Yone",
+     3,
+     7
+    ],
+    [
+     "Senna",
+     3,
+     9
+    ]
+   ],
+   "three": [
+    "Senna"
+   ],
+   "carries": [
+    [
+     "Yasuo",
+     [
+      "Bloodthirster",
+      "Deathblade",
+      "Sterak's Gage"
+     ]
+    ],
+    [
+     "Akali",
+     [
+      "Hand Of Justice",
+      "Jeweled Gauntlet",
+      "Quicksilver"
+     ]
+    ],
+    [
+     "Senna",
+     [
+      "Infinity Edge",
+      "Spear of Shojin",
+      "Spear of Shojin"
+     ]
+    ],
+    [
+     "Ekko",
+     [
+      "Crownguard",
+      "Evenshroud",
+      "Sunfire Cape"
+     ]
+    ]
+   ],
+   "units": [
+    "Yasuo",
+    "Akali",
+    "Senna",
+    "Ekko",
+    "Dr. Mundo",
+    "Miss Fortune",
+    "Leona",
+    "Yone",
+    "Kennen"
+   ]
+  },
+  {
    "name": "Beach Pop Ashe",
    "tier": "D",
-   "avg": 5.36,
-   "win": 2.8,
+   "avg": 5.35,
+   "win": 2.9,
    "plan": "lvl 6",
    "steps": [
     [
@@ -7329,21 +7506,21 @@
     [
      [
       "Taric",
-      "Ziggs",
-      "Annie",
-      "Ashe"
+      "Zoe",
+      "Ashe",
+      "Renekton"
      ],
-     66.7
+     27.3
     ],
     [
      [
       "Taric",
       "Zoe",
+      "Annie",
       "Ashe",
-      "Renekton",
-      "Syndra"
+      "Renekton"
      ],
-     60
+     65.4
     ],
     [
      [
@@ -7354,7 +7531,7 @@
       "Lulu",
       "Syndra"
      ],
-     67.6
+     69.2
     ],
     [
      [
@@ -7366,19 +7543,19 @@
       "Syndra",
       "Zac"
      ],
-     64.1
+     63.5
     ]
    ],
    "board": [
     [
+     "Swain",
+     0,
+     3
+    ],
+    [
      "Zac",
      0,
      4
-    ],
-    [
-     "Swain",
-     1,
-     1
     ],
     [
      "Taric",
@@ -7420,25 +7597,25 @@
     [
      "Ashe",
      [
-      "Deathblade",
-      "Deathblade",
-      "Guinsoo's Rageblade"
+      "Giant Slayer",
+      "Infinity Edge",
+      "Last Whisper"
      ]
     ],
     [
      "Zac",
      [
+      "Crownguard",
       "Gargoyle Stoneplate",
-      "Gargoyle Stoneplate",
-      "Spirit Visage"
+      "Warmog's Armor"
      ]
     ],
     [
      "Renekton",
      [
+      "Crownguard",
       "Gargoyle Stoneplate",
-      "Spirit Visage",
-      "Warmog's Armor"
+      "Spirit Visage"
      ]
     ]
    ],
@@ -7454,181 +7631,9 @@
    ]
   },
   {
-   "name": "Classical Thresh Jhin",
-   "tier": "D",
-   "avg": 5.43,
-   "win": 6.9,
-   "plan": "Fast 8",
-   "steps": [
-    [
-     3,
-     "1-4"
-    ],
-    [
-     4,
-     "2-1"
-    ],
-    [
-     5,
-     "2-6"
-    ],
-    [
-     6,
-     "3-2"
-    ],
-    [
-     7,
-     "3-6"
-    ],
-    [
-     8,
-     "4-2"
-    ],
-    [
-     9,
-     "5-3"
-    ],
-    [
-     10,
-     "6-5"
-    ]
-   ],
-   "early": [
-    [
-     [
-      "Katarina",
-      "Nasus",
-      "Renata Glasc",
-      "Samira"
-     ],
-     40.5
-    ],
-    [
-     [
-      "Katarina",
-      "Kennen",
-      "Nasus",
-      "Renata Glasc",
-      "Samira"
-     ],
-     58.1
-    ],
-    [
-     [
-      "Katarina",
-      "Nasus",
-      "Renata Glasc",
-      "Samira",
-      "K'Sante",
-      "Thresh"
-     ],
-     46.4
-    ],
-    [
-     [
-      "Lucian",
-      "Nasus",
-      "Renata Glasc",
-      "Samira",
-      "Galio",
-      "K'Sante",
-      "Thresh"
-     ],
-     53.8
-    ]
-   ],
-   "board": [
-    [
-     "Illaoi",
-     0,
-     3
-    ],
-    [
-     "Thresh",
-     0,
-     4
-    ],
-    [
-     "Nasus",
-     0,
-     5
-    ],
-    [
-     "Vladimir",
-     2,
-     4
-    ],
-    [
-     "Renata Glasc",
-     3,
-     1
-    ],
-    [
-     "Samira",
-     3,
-     2
-    ],
-    [
-     "Yuumi",
-     3,
-     7
-    ],
-    [
-     "Jhin",
-     3,
-     9
-    ]
-   ],
-   "three": [],
-   "carries": [
-    [
-     "Thresh",
-     [
-      "Gargoyle Stoneplate",
-      "Protector's Vow",
-      "Steadfast Heart"
-     ]
-    ],
-    [
-     "Jhin",
-     [
-      "Infinity Edge",
-      "Last Whisper",
-      "Renegade Emblem"
-     ]
-    ],
-    [
-     "Vladimir",
-     [
-      "Jeweled Gauntlet",
-      "Spear of Shojin",
-      "Striker's Flail"
-     ]
-    ],
-    [
-     "Renata Glasc",
-     [
-      "Archangel's Staff",
-      "Blue Buff",
-      "Hextech Gunblade"
-     ]
-    ]
-   ],
-   "units": [
-    "Thresh",
-    "Jhin",
-    "Vladimir",
-    "Renata Glasc",
-    "Yuumi",
-    "Illaoi",
-    "Nasus",
-    "Samira"
-   ]
-  },
-  {
    "name": "Arcanist Mel",
    "tier": "D",
-   "avg": 5.44,
+   "avg": 5.41,
    "win": 8.1,
    "plan": "Fast 9",
    "steps": [
@@ -7669,7 +7674,7 @@
       "Annie",
       "Karthus"
      ],
-     77.6
+     72.4
     ],
     [
      [
@@ -7683,14 +7688,14 @@
     ],
     [
      [
-      "Elise",
-      "Sett",
       "Illaoi",
+      "Renata Glasc",
       "Renekton",
-      "Seraphine",
-      "Swain"
+      "Swain",
+      "Mel",
+      "Thresh"
      ],
-     31.3
+     70.8
     ],
     [
      [
@@ -7757,17 +7762,17 @@
     [
      "Mel",
      [
-      "Giant Slayer",
-      "Morellonomicon",
+      "Hextech Gunblade",
+      "Spear of Shojin",
       "Void Staff"
      ]
     ],
     [
      "Rell",
      [
-      "Crownguard",
-      "Dragon's Claw",
-      "Gargoyle Stoneplate"
+      "Frontman Emblem",
+      "Gargoyle Stoneplate",
+      "Warmog's Armor"
      ]
     ]
    ],
@@ -7784,9 +7789,181 @@
    ]
   },
   {
+   "name": "Classical Thresh Jhin",
+   "tier": "D",
+   "avg": 5.43,
+   "win": 7,
+   "plan": "Fast 8",
+   "steps": [
+    [
+     3,
+     "1-4"
+    ],
+    [
+     4,
+     "2-1"
+    ],
+    [
+     5,
+     "2-6"
+    ],
+    [
+     6,
+     "3-2"
+    ],
+    [
+     7,
+     "3-6"
+    ],
+    [
+     8,
+     "4-2"
+    ],
+    [
+     9,
+     "5-3"
+    ],
+    [
+     10,
+     "6-6"
+    ]
+   ],
+   "early": [
+    [
+     [
+      "Katarina",
+      "Nasus",
+      "Renata Glasc",
+      "Samira"
+     ],
+     39.8
+    ],
+    [
+     [
+      "Katarina",
+      "Kennen",
+      "Nasus",
+      "Renata Glasc",
+      "Samira"
+     ],
+     57.6
+    ],
+    [
+     [
+      "Katarina",
+      "Nasus",
+      "Renata Glasc",
+      "Samira",
+      "K'Sante",
+      "Thresh"
+     ],
+     47.2
+    ],
+    [
+     [
+      "Sett",
+      "Illaoi",
+      "Renata Glasc",
+      "Renekton",
+      "Galio",
+      "Swain",
+      "Thresh"
+     ],
+     58.3
+    ]
+   ],
+   "board": [
+    [
+     "Illaoi",
+     0,
+     3
+    ],
+    [
+     "Thresh",
+     0,
+     4
+    ],
+    [
+     "Nasus",
+     0,
+     5
+    ],
+    [
+     "Vladimir",
+     2,
+     4
+    ],
+    [
+     "Renata Glasc",
+     3,
+     1
+    ],
+    [
+     "Samira",
+     3,
+     2
+    ],
+    [
+     "Yuumi",
+     3,
+     7
+    ],
+    [
+     "Jhin",
+     3,
+     9
+    ]
+   ],
+   "three": [],
+   "carries": [
+    [
+     "Thresh",
+     [
+      "Gargoyle Stoneplate",
+      "Spirit Visage",
+      "Spirit Visage"
+     ]
+    ],
+    [
+     "Jhin",
+     [
+      "Deathblade",
+      "Deathblade",
+      "Infinity Edge"
+     ]
+    ],
+    [
+     "Vladimir",
+     [
+      "Jeweled Gauntlet",
+      "Spear of Shojin",
+      "Striker's Flail"
+     ]
+    ],
+    [
+     "Renata Glasc",
+     [
+      "Archangel's Staff",
+      "Jeweled Gauntlet",
+      "Spear of Shojin"
+     ]
+    ]
+   ],
+   "units": [
+    "Thresh",
+    "Jhin",
+    "Vladimir",
+    "Renata Glasc",
+    "Yuumi",
+    "Illaoi",
+    "Nasus",
+    "Samira"
+   ]
+  },
+  {
    "name": "Heartsteel Ezreal",
    "tier": "D",
-   "avg": 5.46,
+   "avg": 5.47,
    "win": 4.5,
    "plan": "lvl 6",
    "steps": [
@@ -7823,7 +8000,7 @@
       "Ezreal",
       "Lucian"
      ],
-     48.3
+     49
     ],
     [
      [
@@ -7833,7 +8010,7 @@
       "Lucian",
       "Galio"
      ],
-     66.1
+     64.8
     ],
     [
      [
@@ -7844,7 +8021,7 @@
       "Galio",
       "K'Sante"
      ],
-     61.8
+     62.2
     ],
     [
      [
@@ -7856,7 +8033,7 @@
       "K'Sante",
       "Jhin"
      ],
-     49.9
+     49.7
     ]
    ],
    "board": [
@@ -7912,7 +8089,7 @@
      [
       "Blue Buff",
       "Deathblade",
-      "Deathblade"
+      "Infinity Edge"
      ]
     ],
     [
@@ -7927,15 +8104,15 @@
      "Nasus",
      [
       "Crownguard",
-      "Evenshroud",
-      "Gargoyle Stoneplate"
+      "Gargoyle Stoneplate",
+      "Protector's Vow"
      ]
     ],
     [
-     "K'Sante",
+     "Galio",
      [
-      "Dragon's Claw",
       "Gargoyle Stoneplate",
+      "Spirit Visage",
       "Warmog's Armor"
      ]
     ]
@@ -7944,18 +8121,18 @@
     "Ezreal",
     "Lucian",
     "Nasus",
-    "K'Sante",
+    "Galio",
     "Jhin",
     "Yuumi",
-    "Galio",
+    "K'Sante",
     "Sett"
    ]
   },
   {
    "name": "Beach Pop Zac Zoe",
    "tier": "D",
-   "avg": 5.56,
-   "win": 3.3,
+   "avg": 5.52,
+   "win": 3.4,
    "plan": "Standard",
    "steps": [
     [
@@ -7993,9 +8170,9 @@
       "Taric",
       "Zoe",
       "Annie",
-      "Ashe"
+      "Renekton"
      ],
-     80.3
+     48.2
     ],
     [
      [
@@ -8005,7 +8182,7 @@
       "Renekton",
       "Syndra"
      ],
-     72.4
+     72.5
     ],
     [
      [
@@ -8016,7 +8193,7 @@
       "Renekton",
       "Syndra"
      ],
-     51
+     51.7
     ],
     [
      [
@@ -8028,7 +8205,7 @@
       "Syndra",
       "Zac"
      ],
-     71.6
+     72.5
     ]
    ],
    "board": [
@@ -8086,19 +8263,19 @@
      ]
     ],
     [
-     "Zoe",
-     [
-      "Giant Slayer",
-      "Jeweled Gauntlet",
-      "Spear of Shojin"
-     ]
-    ],
-    [
      "Taliyah",
      [
       "Morellonomicon",
       "Spear of Shojin",
       "Void Staff"
+     ]
+    ],
+    [
+     "Zoe",
+     [
+      "Giant Slayer",
+      "Jeweled Gauntlet",
+      "Spear of Shojin"
      ]
     ],
     [
@@ -8112,8 +8289,8 @@
    ],
    "units": [
     "Zac",
-    "Zoe",
     "Taliyah",
+    "Zoe",
     "Syndra",
     "Graves",
     "Swain",
@@ -8124,9 +8301,9 @@
   {
    "name": "K/DA Evelynn",
    "tier": "D",
-   "avg": 5.59,
-   "win": 4.9,
-   "plan": "lvl 7",
+   "avg": 5.57,
+   "win": 5.1,
+   "plan": "Standard",
    "steps": [
     [
      4,
@@ -8159,9 +8336,9 @@
       "Lillia",
       "Neeko",
       "Gragas",
-      "Seraphine"
+      "Evelynn"
      ],
-     37.8
+     44
     ],
     [
      [
@@ -8171,7 +8348,7 @@
       "Evelynn",
       "Kai'Sa"
      ],
-     51.5
+     53.1
     ],
     [
      [
@@ -8182,7 +8359,7 @@
       "Evelynn",
       "Kai'Sa"
      ],
-     60.5
+     58.3
     ],
     [
      [
@@ -8194,7 +8371,7 @@
       "Kai'Sa",
       "Leona"
      ],
-     55.9
+     57
     ]
    ],
    "board": [
@@ -8248,27 +8425,27 @@
    ],
    "carries": [
     [
+     "Ahri",
+     [
+      "Rabadon's Deathcap",
+      "Spear of Shojin",
+      "Void Staff"
+     ]
+    ],
+    [
      "Evelynn",
      [
       "Jeweled Gauntlet",
       "Nashor's Tooth",
-      "Striker's Flail"
-     ]
-    ],
-    [
-     "Ahri",
-     [
-      "Morellonomicon",
-      "Spear of Shojin",
-      "Void Staff"
+      "Nashor's Tooth"
      ]
     ],
     [
      "Leona",
      [
       "Gargoyle Stoneplate",
-      "Gargoyle Stoneplate",
-      "Sunfire Cape"
+      "Spirit Visage",
+      "Spirit Visage"
      ]
     ],
     [
@@ -8281,8 +8458,8 @@
     ]
    ],
    "units": [
-    "Evelynn",
     "Ahri",
+    "Evelynn",
     "Leona",
     "Kai'Sa",
     "Akali",
@@ -8294,8 +8471,8 @@
   {
    "name": "Illbeats Illaoi",
    "tier": "D",
-   "avg": 5.65,
-   "win": 6.7,
+   "avg": 5.66,
+   "win": 6.4,
    "plan": "lvl 6",
    "steps": [
     [
@@ -8335,7 +8512,7 @@
       "Qiyana",
       "Samira"
      ],
-     51
+     42.4
     ],
     [
      [
@@ -8345,7 +8522,7 @@
       "Samira",
       "Draven"
      ],
-     46.9
+     47.6
     ],
     [
      [
@@ -8356,7 +8533,7 @@
       "Draven",
       "Thresh"
      ],
-     56.4
+     58.2
     ],
     [
      [
@@ -8368,7 +8545,7 @@
       "Thresh",
       "Vayne"
      ],
-     63.3
+     60.7
     ]
    ],
    "board": [
@@ -8417,8 +8594,8 @@
     [
      "Illaoi",
      [
-      "Dragon's Claw",
       "Gargoyle Stoneplate",
+      "Spirit Visage",
       "Spirit Visage"
      ]
     ],
@@ -8426,24 +8603,24 @@
      "Samira",
      [
       "Deathblade",
-      "Deathblade",
-      "Spear of Shojin"
+      "Spear of Shojin",
+      "Striker's Flail"
      ]
     ],
     [
      "Draven",
      [
-      "Last Whisper",
-      "Red Buff",
-      "Spear of Shojin"
+      "Blue Buff",
+      "Infinity Edge",
+      "Last Whisper"
      ]
     ],
     [
      "Qiyana",
      [
-      "Bloodthirster",
       "Edge of Night",
-      "Hand Of Justice"
+      "Hand Of Justice",
+      "Quicksilver"
      ]
     ]
    ],
@@ -8460,9 +8637,9 @@
   {
    "name": "Jazz Galio",
    "tier": "D",
-   "avg": 5.79,
-   "win": 7.1,
-   "plan": "Standard",
+   "avg": 5.74,
+   "win": 7.3,
+   "plan": "lvl 7",
    "steps": [
     [
      3,
@@ -8470,7 +8647,7 @@
     ],
     [
      4,
-     "2-1"
+     "2-2"
     ],
     [
      5,
@@ -8501,7 +8678,7 @@
       "Lucian",
       "Galio"
      ],
-     57.4
+     58.3
     ],
     [
      [
@@ -8511,7 +8688,7 @@
       "Bard",
       "Galio"
      ],
-     35.7
+     47.9
     ],
     [
      [
@@ -8522,7 +8699,7 @@
       "Galio",
       "Swain"
      ],
-     70.7
+     65.5
     ],
     [
      [
@@ -8544,29 +8721,14 @@
      4
     ],
     [
-     "Rell",
-     0,
-     5
-    ],
-    [
      "Swain",
      1,
      3
     ],
     [
-     "Smeech",
-     2,
-     8
-    ],
-    [
-     "Bard",
-     3,
-     1
-    ],
-    [
      "Lucian",
      3,
-     2
+     1
     ],
     [
      "Ezreal",
@@ -8582,44 +8744,48 @@
      "Ziggs",
      3,
      6
+    ],
+    [
+     "Bard",
+     3,
+     9
     ]
    ],
    "three": [
-    "Bard",
-    "Lucian"
+    "Galio",
+    "Lucian",
+    "Bard"
    ],
    "carries": [
     [
      "Galio",
      [
-      "Adaptive Helm",
       "Gargoyle Stoneplate",
-      "Gargoyle Stoneplate"
-     ]
-    ],
-    [
-     "Bard",
-     [
-      "Blue Buff",
-      "Jeweled Gauntlet",
-      "Morellonomicon"
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
      ]
     ],
     [
      "Lucian",
      [
-      "Deathblade",
       "Infinity Edge",
+      "Last Whisper",
+      "Spear of Shojin"
+     ]
+    ],
+    [
+     "Bard",
+     [
+      "Jeweled Gauntlet",
+      "Morellonomicon",
       "Spear of Shojin"
      ]
     ]
    ],
    "units": [
     "Galio",
-    "Bard",
     "Lucian",
-    "Smeech",
-    "Rell",
+    "Bard",
     "Swain",
     "Ezreal",
     "Tristana",
@@ -8629,8 +8795,8 @@
   {
    "name": "Arcanist Karthus",
    "tier": "D",
-   "avg": 5.92,
-   "win": 1.9,
+   "avg": 5.93,
+   "win": 2.2,
    "plan": "lvl 6",
    "steps": [
     [
@@ -8670,17 +8836,17 @@
       "Annie",
       "Karthus"
      ],
-     62.2
+     62.6
     ],
     [
      [
+      "Gnar",
       "Olaf",
-      "Ziggs",
-      "Zoe",
       "Annie",
-      "Karthus"
+      "Karthus",
+      "Swain"
      ],
-     39.3
+     53.3
     ],
     [
      [
@@ -8691,7 +8857,7 @@
       "Renekton",
       "Swain"
      ],
-     56.1
+     56.5
     ],
     [
      [
@@ -8703,7 +8869,7 @@
       "Mel",
       "Yorick"
      ],
-     63.3
+     60
     ]
    ],
    "board": [
@@ -8763,14 +8929,6 @@
      ]
     ],
     [
-     "Mel",
-     [
-      "Hextech Gunblade",
-      "Spear of Shojin",
-      "Void Staff"
-     ]
-    ],
-    [
      "Annie",
      [
       "Gargoyle Stoneplate",
@@ -8779,21 +8937,29 @@
      ]
     ],
     [
-     "Vladimir",
+     "Mel",
      [
-      "Jeweled Gauntlet",
-      "Nashor's Tooth",
-      "Spear of Shojin"
+      "Archangel's Staff",
+      "Morellonomicon",
+      "Void Staff"
+     ]
+    ],
+    [
+     "Swain",
+     [
+      "Crownguard",
+      "Gargoyle Stoneplate",
+      "Spirit Visage"
      ]
     ]
    ],
    "units": [
     "Karthus",
-    "Mel",
     "Annie",
+    "Mel",
+    "Swain",
     "Vladimir",
     "Yorick",
-    "Swain",
     "Olaf",
     "Zoe"
    ]
@@ -8801,8 +8967,8 @@
   {
    "name": "Ionic Spark Yunara",
    "tier": "D",
-   "avg": 6.16,
-   "win": 3.2,
+   "avg": 6.08,
+   "win": 3.5,
    "plan": "lvl 5",
    "steps": [
     [
@@ -8846,17 +9012,17 @@
       "Ziggs",
       "Annie"
      ],
-     50.4
+     50.3
     ],
     [
      [
       "Elise",
-      "Sett",
+      "Kobuko",
       "Yunara",
       "Ziggs",
       "Annie"
      ],
-     69.6
+     75.3
     ],
     [
      [
@@ -8879,7 +9045,7 @@
       "Tibbers",
       "Jinx"
      ],
-     62.9
+     60
     ]
    ],
    "board": [
@@ -8915,7 +9081,7 @@
     ],
     [
      "Vi",
-     2,
+     1,
      5
     ],
     [
@@ -8930,15 +9096,16 @@
     ]
    ],
    "three": [
-    "Yunara"
+    "Yunara",
+    "Elise"
    ],
    "carries": [
     [
      "Yunara",
      [
-      "Deathblade",
       "Guinsoo's Rageblade",
-      "Kraken's Fury"
+      "Kraken's Fury",
+      "Last Whisper"
      ]
     ],
     [
@@ -8984,14 +9151,14 @@
    "id": "DA_Artifact_TitanicHydra",
    "name": "Titanic Hydra",
    "tier": "S",
-   "avg": 3.87,
-   "delta": -0.63,
-   "win": 20.2,
-   "games": 21230,
+   "avg": 3.85,
+   "delta": -0.65,
+   "win": 20.5,
+   "games": 38478,
    "freq": 0.6,
    "units": [
-    "Graves",
     "Kai'Sa",
+    "Graves",
     "Unlockable Unit",
     "Ashe",
     "Unlockable Unit"
@@ -9003,8 +9170,8 @@
    "tier": "S",
    "avg": 4.01,
    "delta": -0.49,
-   "win": 17,
-   "games": 87445,
+   "win": 17.2,
+   "games": 157797,
    "freq": 2.6,
    "units": [
     "Kai'Sa",
@@ -9018,10 +9185,10 @@
    "id": "DA_Artifact_GoldCollector",
    "name": "Gold Collector",
    "tier": "S",
-   "avg": 4.09,
-   "delta": -0.41,
-   "win": 16.1,
-   "games": 104266,
+   "avg": 4.08,
+   "delta": -0.42,
+   "win": 16.2,
+   "games": 188335,
    "freq": 3.1,
    "units": [
     "Jhin",
@@ -9037,8 +9204,8 @@
    "tier": "S",
    "avg": 4.17,
    "delta": -0.33,
-   "win": 17.4,
-   "games": 12990,
+   "win": 17.3,
+   "games": 23303,
    "freq": 0.4,
    "units": [
     "Unlockable Unit",
@@ -9052,78 +9219,44 @@
    "id": "DA_Artifact_LichBane",
    "name": "Lich Bane",
    "tier": "A",
-   "avg": 4.2,
-   "delta": -0.3,
-   "win": 15.6,
-   "games": 20152,
+   "avg": 4.21,
+   "delta": -0.29,
+   "win": 15.4,
+   "games": 35901,
    "freq": 0.6,
    "units": [
     "Jax",
     "Unlockable Unit",
     "Evelynn",
-    "Ahri",
-    "Yuumi"
+    "Yuumi",
+    "Ahri"
    ]
   },
   {
    "id": "DA_Artifact_HellfireHatchet",
    "name": "Hellfire Hatchet",
    "tier": "A",
-   "avg": 4.24,
-   "delta": -0.26,
-   "win": 13.9,
-   "games": 14923,
+   "avg": 4.25,
+   "delta": -0.25,
+   "win": 13.7,
+   "games": 26811,
    "freq": 0.4,
    "units": [
     "Graves",
-    "Jax",
     "Kai'Sa",
+    "Jax",
     "Yone",
     "Unlockable Unit"
-   ]
-  },
-  {
-   "id": "DA_Artifact_StatikkShiv",
-   "name": "Statikk Shiv",
-   "tier": "A",
-   "avg": 4.26,
-   "delta": -0.24,
-   "win": 12.3,
-   "games": 16619,
-   "freq": 0.5,
-   "units": [
-    "Unlockable Unit",
-    "Kayle",
-    "Ziggs",
-    "Kai'Sa",
-    "Twisted Fate"
-   ]
-  },
-  {
-   "id": "DA_Artifact_LightshieldCrest",
-   "name": "Lightshield Crest",
-   "tier": "A",
-   "avg": 4.26,
-   "delta": -0.24,
-   "win": 14.1,
-   "games": 27483,
-   "freq": 0.8,
-   "units": [
-    "Leona",
-    "Yorick",
-    "Unlockable Unit",
-    "Zac",
-    "Nasus"
    ]
   },
   {
    "id": "DA_Artifact_EternalPact",
    "name": "Eternal Pact",
    "tier": "A",
-   "avg": 4.3,
-   "delta": -0.2,
-   "win": 14.1,
-   "games": 17669,
+   "avg": 4.27,
+   "delta": -0.23,
+   "win": 14.2,
+   "games": 31739,
    "freq": 0.5,
    "units": [
     "Ahri",
@@ -9134,13 +9267,47 @@
    ]
   },
   {
+   "id": "DA_Artifact_LightshieldCrest",
+   "name": "Lightshield Crest",
+   "tier": "A",
+   "avg": 4.27,
+   "delta": -0.23,
+   "win": 13.9,
+   "games": 49822,
+   "freq": 0.8,
+   "units": [
+    "Leona",
+    "Yorick",
+    "Unlockable Unit",
+    "Zac",
+    "Nasus"
+   ]
+  },
+  {
+   "id": "DA_Artifact_StatikkShiv",
+   "name": "Statikk Shiv",
+   "tier": "A",
+   "avg": 4.28,
+   "delta": -0.22,
+   "win": 12.2,
+   "games": 29870,
+   "freq": 0.5,
+   "units": [
+    "Unlockable Unit",
+    "Kayle",
+    "Ziggs",
+    "Kai'Sa",
+    "Twisted Fate"
+   ]
+  },
+  {
    "id": "DA_Artifact_WitsEnd",
    "name": "Wit's End",
    "tier": "A",
-   "avg": 4.3,
-   "delta": -0.2,
+   "avg": 4.29,
+   "delta": -0.21,
    "win": 13.3,
-   "games": 17451,
+   "games": 30789,
    "freq": 0.5,
    "units": [
     "Jax",
@@ -9154,10 +9321,10 @@
    "id": "DA_Artifact_Dawncore",
    "name": "Dawncore",
    "tier": "B",
-   "avg": 4.3,
-   "delta": -0.2,
+   "avg": 4.32,
+   "delta": -0.18,
    "win": 14.6,
-   "games": 36817,
+   "games": 65374,
    "freq": 1.1,
    "units": [
     "Ahri",
@@ -9174,7 +9341,7 @@
    "avg": 4.32,
    "delta": -0.18,
    "win": 13.5,
-   "games": 24426,
+   "games": 43841,
    "freq": 0.7,
    "units": [
     "Graves",
@@ -9185,36 +9352,19 @@
    ]
   },
   {
-   "id": "DA_Artifact_ZhonyasParadox",
-   "name": "Zhonya's Paradox",
-   "tier": "B",
-   "avg": 4.32,
-   "delta": -0.18,
-   "win": 14.6,
-   "games": 13339,
-   "freq": 0.4,
-   "units": [
-    "Unlockable Unit",
-    "Mordekaiser",
-    "Unlockable Unit",
-    "Evelynn",
-    "Locke"
-   ]
-  },
-  {
    "id": "DA_Artifact_MogulsMail",
    "name": "Mogul's Mail",
    "tier": "B",
    "avg": 4.32,
    "delta": -0.18,
-   "win": 14.6,
-   "games": 78938,
+   "win": 14.7,
+   "games": 140516,
    "freq": 2.3,
    "units": [
     "Yorick",
     "Unlockable Unit",
     "Zac",
-    "Garen",
+    "Braum",
     "Leona"
    ]
   },
@@ -9225,7 +9375,7 @@
    "avg": 4.32,
    "delta": -0.18,
    "win": 16.3,
-   "games": 14400,
+   "games": 25877,
    "freq": 0.4,
    "units": [
     "Senna",
@@ -9236,64 +9386,47 @@
    ]
   },
   {
+   "id": "DA_Artifact_ZhonyasParadox",
+   "name": "Zhonya's Paradox",
+   "tier": "B",
+   "avg": 4.34,
+   "delta": -0.16,
+   "win": 14.5,
+   "games": 23715,
+   "freq": 0.4,
+   "units": [
+    "Unlockable Unit",
+    "Mordekaiser",
+    "Unlockable Unit",
+    "Evelynn",
+    "Locke"
+   ]
+  },
+  {
    "id": "DA_Artifact_Mittens",
    "name": "Mittens",
    "tier": "B",
    "avg": 4.36,
    "delta": -0.14,
    "win": 13.6,
-   "games": 17657,
+   "games": 31460,
    "freq": 0.5,
    "units": [
     "Graves",
     "Unlockable Unit",
     "Mordekaiser",
-    "Jax",
-    "Qiyana"
-   ]
-  },
-  {
-   "id": "DA_Artifact_SeekersArmguard",
-   "name": "Seeker's Armguard",
-   "tier": "B",
-   "avg": 4.36,
-   "delta": -0.14,
-   "win": 14.7,
-   "games": 19169,
-   "freq": 0.6,
-   "units": [
-    "Jax",
-    "Unlockable Unit",
-    "Mordekaiser",
-    "Unlockable Unit",
-    "Evelynn"
-   ]
-  },
-  {
-   "id": "DA_Artifact_Fishbones",
-   "name": "Fishbones",
-   "tier": "B",
-   "avg": 4.38,
-   "delta": -0.12,
-   "win": 12.1,
-   "games": 22766,
-   "freq": 0.7,
-   "units": [
-    "Unlockable Unit",
-    "Jinx",
-    "Jhin",
-    "Unlockable Unit",
-    "Vayne"
+    "Qiyana",
+    "Jax"
    ]
   },
   {
    "id": "DA_Artifact_NavoriFlickerblade",
    "name": "Flickerblades",
    "tier": "B",
-   "avg": 4.39,
-   "delta": -0.11,
-   "win": 11.8,
-   "games": 32571,
+   "avg": 4.38,
+   "delta": -0.12,
+   "win": 11.7,
+   "games": 58548,
    "freq": 1,
    "units": [
     "Unlockable Unit",
@@ -9304,13 +9437,47 @@
    ]
   },
   {
+   "id": "DA_Artifact_Fishbones",
+   "name": "Fishbones",
+   "tier": "B",
+   "avg": 4.38,
+   "delta": -0.12,
+   "win": 12,
+   "games": 40900,
+   "freq": 0.7,
+   "units": [
+    "Unlockable Unit",
+    "Jinx",
+    "Jhin",
+    "Unlockable Unit",
+    "Vayne"
+   ]
+  },
+  {
+   "id": "DA_Artifact_SeekersArmguard",
+   "name": "Seeker's Armguard",
+   "tier": "B",
+   "avg": 4.38,
+   "delta": -0.12,
+   "win": 14.4,
+   "games": 34205,
+   "freq": 0.6,
+   "units": [
+    "Jax",
+    "Unlockable Unit",
+    "Mordekaiser",
+    "Unlockable Unit",
+    "Evelynn"
+   ]
+  },
+  {
    "id": "DA_Artifact_Hullcrusher",
    "name": "Hullcrusher",
    "tier": "C",
-   "avg": 4.43,
-   "delta": -0.07,
+   "avg": 4.42,
+   "delta": -0.08,
    "win": 12.5,
-   "games": 16241,
+   "games": 28970,
    "freq": 0.5,
    "units": [
     "Garen",
@@ -9321,13 +9488,30 @@
    ]
   },
   {
+   "id": "DA_Artifact_BlightingJewel",
+   "name": "Blighting Jewel",
+   "tier": "C",
+   "avg": 4.43,
+   "delta": -0.07,
+   "win": 14.1,
+   "games": 48492,
+   "freq": 0.8,
+   "units": [
+    "Unlockable Unit",
+    "Seraphine",
+    "Mel",
+    "Yuumi",
+    "Ahri"
+   ]
+  },
+  {
    "id": "DA_Artifact_TheIndomitable",
    "name": "The Indomitable",
    "tier": "C",
    "avg": 4.44,
    "delta": -0.06,
-   "win": 12.4,
-   "games": 28219,
+   "win": 12.7,
+   "games": 50640,
    "freq": 0.8,
    "units": [
     "Yorick",
@@ -9338,37 +9522,20 @@
    ]
   },
   {
-   "id": "DA_Artifact_BlightingJewel",
-   "name": "Blighting Jewel",
-   "tier": "C",
-   "avg": 4.44,
-   "delta": -0.06,
-   "win": 13.8,
-   "games": 27375,
-   "freq": 0.8,
-   "units": [
-    "Unlockable Unit",
-    "Seraphine",
-    "Mel",
-    "Ahri",
-    "Yuumi"
-   ]
-  },
-  {
    "id": "DA_Artifact_Manazane",
    "name": "Manazane",
    "tier": "C",
-   "avg": 4.45,
-   "delta": -0.05,
-   "win": 13,
-   "games": 27038,
+   "avg": 4.44,
+   "delta": -0.06,
+   "win": 13.2,
+   "games": 48588,
    "freq": 0.8,
    "units": [
     "Ahri",
     "Unlockable Unit",
     "Seraphine",
-    "Yuumi",
-    "Aurora"
+    "Aurora",
+    "Yuumi"
    ]
   },
   {
@@ -9377,25 +9544,42 @@
    "tier": "C",
    "avg": 4.47,
    "delta": -0.03,
-   "win": 11.3,
-   "games": 19480,
+   "win": 11.2,
+   "games": 35190,
    "freq": 0.6,
    "units": [
     "Unlockable Unit",
     "Zac",
+    "Braum",
     "Shyvana",
-    "Yorick",
-    "Unlockable Unit"
+    "Yorick"
+   ]
+  },
+  {
+   "id": "DA_Artifact_CappaJuice",
+   "name": "Cappa Juice",
+   "tier": "C",
+   "avg": 4.48,
+   "delta": -0.02,
+   "win": 13.7,
+   "games": 14568,
+   "freq": 0.2,
+   "units": [
+    "Unlockable Unit",
+    "Kayle",
+    "Ahri",
+    "Unlockable Unit",
+    "Vayne"
    ]
   },
   {
    "id": "DA_Artifact_DeathsDefiance",
    "name": "Death's Defiance",
    "tier": "C",
-   "avg": 4.47,
-   "delta": -0.03,
-   "win": 11.8,
-   "games": 14634,
+   "avg": 4.48,
+   "delta": -0.02,
+   "win": 11.7,
+   "games": 26196,
    "freq": 0.4,
    "units": [
     "Graves",
@@ -9406,64 +9590,13 @@
    ]
   },
   {
-   "id": "DA_Artifact_CappaJuice",
-   "name": "Cappa Juice",
-   "tier": "D",
-   "avg": 4.5,
-   "delta": 0,
-   "win": 13.5,
-   "games": 8175,
-   "freq": 0.2,
-   "units": [
-    "Unlockable Unit",
-    "Kayle",
-    "Unlockable Unit",
-    "Vayne",
-    "Ahri"
-   ]
-  },
-  {
-   "id": "DA_Artifact_LudensTempest",
-   "name": "Luden's Tempest",
-   "tier": "D",
-   "avg": 4.51,
-   "delta": 0.01,
-   "win": 10.8,
-   "games": 15016,
-   "freq": 0.4,
-   "units": [
-    "Ahri",
-    "Unlockable Unit",
-    "Evelynn",
-    "Yuumi",
-    "Aurora"
-   ]
-  },
-  {
-   "id": "DA_Artifact_VoidGauntlet",
-   "name": "Void Gauntlet",
-   "tier": "D",
-   "avg": 4.53,
-   "delta": 0.03,
-   "win": 11.6,
-   "games": 13198,
-   "freq": 0.4,
-   "units": [
-    "Yorick",
-    "Garen",
-    "Unlockable Unit",
-    "Zac",
-    "Shyvana"
-   ]
-  },
-  {
    "id": "DA_Artifact_RapidFireCannon",
    "name": "Rapid Firecannon",
    "tier": "D",
-   "avg": 4.54,
-   "delta": 0.04,
-   "win": 12.1,
-   "games": 18369,
+   "avg": 4.51,
+   "delta": 0.01,
+   "win": 12.2,
+   "games": 32793,
    "freq": 0.5,
    "units": [
     "Unlockable Unit",
@@ -9474,20 +9607,54 @@
    ]
   },
   {
+   "id": "DA_Artifact_VoidGauntlet",
+   "name": "Void Gauntlet",
+   "tier": "D",
+   "avg": 4.52,
+   "delta": 0.02,
+   "win": 11.7,
+   "games": 23550,
+   "freq": 0.4,
+   "units": [
+    "Yorick",
+    "Leona",
+    "Garen",
+    "Unlockable Unit",
+    "Zac"
+   ]
+  },
+  {
+   "id": "DA_Artifact_LudensTempest",
+   "name": "Luden's Tempest",
+   "tier": "D",
+   "avg": 4.53,
+   "delta": 0.03,
+   "win": 10.8,
+   "games": 26973,
+   "freq": 0.4,
+   "units": [
+    "Ahri",
+    "Unlockable Unit",
+    "Evelynn",
+    "Yuumi",
+    "Aurora"
+   ]
+  },
+  {
    "id": "DA_Artifact_AegisOfDusk",
    "name": "Aegis of Dusk",
    "tier": "D",
-   "avg": 4.56,
-   "delta": 0.06,
-   "win": 10.9,
-   "games": 15256,
+   "avg": 4.59,
+   "delta": 0.09,
+   "win": 11,
+   "games": 27342,
    "freq": 0.5,
    "units": [
     "Yorick",
     "Leona",
     "Garen",
     "Nasus",
-    "Unlockable Unit"
+    "Shyvana"
    ]
   },
   {
@@ -9496,14 +9663,14 @@
    "tier": "D",
    "avg": 4.78,
    "delta": 0.28,
-   "win": 9.8,
-   "games": 11503,
+   "win": 9.7,
+   "games": 20700,
    "freq": 0.3,
    "units": [
     "Shyvana",
     "Leona",
-    "Garen",
     "Braum",
+    "Garen",
     "Annie"
    ]
   }
@@ -9516,8 +9683,8 @@
     "ThiefsGloves",
     "SpiritVisage"
    ],
-   "avg": 4.4302,
-   "games": 978606
+   "avg": 4.4434,
+   "games": 1061666
   },
   {
    "unit": "Galio",
@@ -9526,8 +9693,8 @@
     "ThiefsGloves",
     "SpiritVisage"
    ],
-   "avg": 4.471,
-   "games": 836667
+   "avg": 4.4686,
+   "games": 900955
   },
   {
    "unit": "Leona",
@@ -9536,8 +9703,8 @@
     "SpiritVisage",
     "WarmogsArmor"
    ],
-   "avg": 4.4315,
-   "games": 827610
+   "avg": 4.4452,
+   "games": 887092
   },
   {
    "unit": "Mel",
@@ -9546,8 +9713,8 @@
     "Morellonomicon",
     "SpearOfShojin"
    ],
-   "avg": 4.3076,
-   "games": 621311
+   "avg": 4.2969,
+   "games": 660935
   },
   {
    "unit": "Olaf",
@@ -9556,8 +9723,8 @@
     "GuinsoosRageblade",
     "GargoyleStoneplate"
    ],
-   "avg": 4.3919,
-   "games": 618134
+   "avg": 4.3811,
+   "games": 653099
   },
   {
    "unit": "Yorick",
@@ -9566,8 +9733,8 @@
     "SpiritVisage",
     "WarmogsArmor"
    ],
-   "avg": 4.3215,
-   "games": 563554
+   "avg": 4.3213,
+   "games": 581572
   },
   {
    "unit": "Swain",
@@ -9576,8 +9743,18 @@
     "SpiritVisage",
     "WarmogsArmor"
    ],
-   "avg": 4.507,
-   "games": 518056
+   "avg": 4.4912,
+   "games": 562654
+  },
+  {
+   "unit": "Lucian",
+   "items": [
+    "LastWhisper",
+    "InfinityEdge",
+    "SpearOfShojin"
+   ],
+   "avg": 4.4551,
+   "games": 557398
   },
   {
    "unit": "Garen",
@@ -9586,18 +9763,8 @@
     "GargoyleStoneplate",
     "Crownguard"
    ],
-   "avg": 4.4374,
-   "games": 511399
-  },
-  {
-   "unit": "Lucian",
-   "items": [
-    "LastWhisper",
-    "BFSword",
-    "InfinityEdge"
-   ],
-   "avg": 4.4545,
-   "games": 509406
+   "avg": 4.4395,
+   "games": 537448
   },
   {
    "unit": "Illaoi",
@@ -9606,8 +9773,8 @@
     "GargoyleStoneplate",
     "SpiritVisage"
    ],
-   "avg": 4.494,
-   "games": 390100
+   "avg": 4.4858,
+   "games": 434469
   },
   {
    "unit": "Braum",
@@ -9616,8 +9783,8 @@
     "SpiritVisage",
     "Crownguard"
    ],
-   "avg": 4.4756,
-   "games": 378110
+   "avg": 4.4655,
+   "games": 415423
   },
   {
    "unit": "Dr. Mundo",
@@ -9626,18 +9793,8 @@
     "WarmogsArmor",
     "SpiritVisage"
    ],
-   "avg": 4.1996,
-   "games": 373748
-  },
-  {
-   "unit": "Nasus",
-   "items": [
-    "SpiritVisage",
-    "WarmogsArmor",
-    "GargoyleStoneplate"
-   ],
-   "avg": 4.3669,
-   "games": 363169
+   "avg": 4.191,
+   "games": 398796
   },
   {
    "unit": "Yuumi",
@@ -9646,28 +9803,18 @@
     "Morellonomicon",
     "JeweledGauntlet"
    ],
-   "avg": 4.3505,
-   "games": 353134
+   "avg": 4.354,
+   "games": 387240
   },
   {
-   "unit": "Bard",
+   "unit": "Nasus",
    "items": [
-    "VoidStaff",
-    "Morellonomicon",
-    "SpearOfShojin"
+    "SpiritVisage",
+    "WarmogsArmor",
+    "GargoyleStoneplate"
    ],
-   "avg": 4.5453,
-   "games": 346724
-  },
-  {
-   "unit": "Ahri",
-   "items": [
-    "JeweledGauntlet",
-    "SpearOfShojin",
-    "StrikersFlail"
-   ],
-   "avg": 4.5005,
-   "games": 345679
+   "avg": 4.379,
+   "games": 375220
   },
   {
    "unit": "Vayne",
@@ -9676,38 +9823,28 @@
     "KrakensFury",
     "LastWhisper"
    ],
-   "avg": 4.279,
-   "games": 340644
+   "avg": 4.2702,
+   "games": 366105
   },
   {
-   "unit": "Annie",
+   "unit": "Ahri",
    "items": [
-    "GargoyleStoneplate",
-    "Crownguard",
-    "SpiritVisage"
+    "JeweledGauntlet",
+    "SpearOfShojin",
+    "StrikersFlail"
    ],
-   "avg": 4.5347,
-   "games": 325426
+   "avg": 4.5069,
+   "games": 365245
   },
   {
-   "unit": "Kennen",
+   "unit": "Bard",
    "items": [
-    "ThiefsGloves",
-    "GargoyleStoneplate",
-    "WarmogsArmor"
+    "VoidStaff",
+    "Morellonomicon",
+    "SpearOfShojin"
    ],
-   "avg": 4.4097,
-   "games": 325137
-  },
-  {
-   "unit": "Zac",
-   "items": [
-    "GargoyleStoneplate",
-    "SpiritVisage",
-    "Crownguard"
-   ],
-   "avg": 4.2594,
-   "games": 316088
+   "avg": 4.5389,
+   "games": 364986
   },
   {
    "unit": "Alune",
@@ -9716,38 +9853,28 @@
     "SpearOfShojin",
     "VoidStaff"
    ],
-   "avg": 4.6618,
-   "games": 314530
+   "avg": 4.6694,
+   "games": 352137
   },
   {
-   "unit": "Pyke",
-   "items": [
-    "EdgeOfNight",
-    "ThiefsGloves",
-    "HandOfJustice"
-   ],
-   "avg": 4.1956,
-   "games": 313562
-  },
-  {
-   "unit": "Taric",
+   "unit": "Annie",
    "items": [
     "GargoyleStoneplate",
-    "WarmogsArmor",
+    "Crownguard",
     "SpiritVisage"
    ],
-   "avg": 4.4719,
-   "games": 313316
+   "avg": 4.5461,
+   "games": 340526
   },
   {
-   "unit": "Graves",
+   "unit": "Kennen",
    "items": [
-    "SteraksGage",
-    "HandOfJustice",
-    "EdgeOfNight"
+    "ThiefsGloves",
+    "GargoyleStoneplate",
+    "WarmogsArmor"
    ],
-   "avg": 4.1744,
-   "games": 313160
+   "avg": 4.4275,
+   "games": 339711
   },
   {
    "unit": "Twisted Fate",
@@ -9756,18 +9883,18 @@
     "JeweledGauntlet",
     "VoidStaff"
    ],
-   "avg": 3.7783,
-   "games": 308739
+   "avg": 3.7702,
+   "games": 331266
   },
   {
-   "unit": "Ekko",
+   "unit": "Graves",
    "items": [
-    "GargoyleStoneplate",
-    "Evenshroud",
-    "SunfireCape"
+    "SteraksGage",
+    "HandOfJustice",
+    "EdgeOfNight"
    ],
-   "avg": 4.4995,
-   "games": 302025
+   "avg": 4.1643,
+   "games": 327215
   },
   {
    "unit": "Smeech",
@@ -9776,28 +9903,48 @@
     "SteraksGage",
     "EdgeOfNight"
    ],
-   "avg": 3.0225,
-   "games": 299348
+   "avg": 3.0215,
+   "games": 326682
   },
   {
-   "unit": "Jax",
+   "unit": "Pyke",
    "items": [
-    "TitansResolve",
-    "SpearOfShojin",
-    "Bloodthirster"
+    "EdgeOfNight",
+    "ThiefsGloves",
+    "HandOfJustice"
    ],
-   "avg": 4.5489,
-   "games": 294511
+   "avg": 4.1853,
+   "games": 325215
   },
   {
-   "unit": "Rell",
+   "unit": "Ekko",
+   "items": [
+    "GargoyleStoneplate",
+    "Evenshroud",
+    "SunfireCape"
+   ],
+   "avg": 4.4873,
+   "games": 324011
+  },
+  {
+   "unit": "Zac",
    "items": [
     "GargoyleStoneplate",
     "SpiritVisage",
-    "WarmogsArmor"
+    "Crownguard"
    ],
-   "avg": 3.85,
-   "games": 284806
+   "avg": 4.2723,
+   "games": 322707
+  },
+  {
+   "unit": "Taric",
+   "items": [
+    "GargoyleStoneplate",
+    "WarmogsArmor",
+    "SpiritVisage"
+   ],
+   "avg": 4.4837,
+   "games": 315394
   },
   {
    "unit": "Yone",
@@ -9806,8 +9953,18 @@
     "ThiefsGloves",
     "HandOfJustice"
    ],
-   "avg": 4.6086,
-   "games": 278887
+   "avg": 4.6139,
+   "games": 314808
+  },
+  {
+   "unit": "Rell",
+   "items": [
+    "GargoyleStoneplate",
+    "SpiritVisage",
+    "WarmogsArmor"
+   ],
+   "avg": 3.8358,
+   "games": 300509
   },
   {
    "unit": "Locke",
@@ -9816,8 +9973,8 @@
     "EdgeOfNight",
     "JeweledGauntlet"
    ],
-   "avg": 4.3326,
-   "games": 274009
+   "avg": 4.3312,
+   "games": 293045
   },
   {
    "unit": "Shyvana",
@@ -9826,8 +9983,18 @@
     "SpiritVisage",
     "WarmogsArmor"
    ],
-   "avg": 4.4898,
-   "games": 269725
+   "avg": 4.4877,
+   "games": 291021
+  },
+  {
+   "unit": "Jax",
+   "items": [
+    "TitansResolve",
+    "SpearOfShojin",
+    "Bloodthirster"
+   ],
+   "avg": 4.5739,
+   "games": 289596
   },
   {
    "unit": "Aurora",
@@ -9836,28 +10003,8 @@
     "JeweledGauntlet",
     "StrikersFlail"
    ],
-   "avg": 4.2411,
-   "games": 261568
-  },
-  {
-   "unit": "Seraphine",
-   "items": [
-    "Morellonomicon",
-    "VoidStaff",
-    "SpearOfShojin"
-   ],
-   "avg": 4.4693,
-   "games": 259865
-  },
-  {
-   "unit": "Viego",
-   "items": [
-    "InfinityEdge",
-    "HandOfJustice",
-    "EdgeOfNight"
-   ],
-   "avg": 4.5697,
-   "games": 253404
+   "avg": 4.2259,
+   "games": 284347
   },
   {
    "unit": "Jinx",
@@ -9866,8 +10013,18 @@
     "InfinityEdge",
     "LastWhisper"
    ],
-   "avg": 4.5013,
-   "games": 246396
+   "avg": 4.503,
+   "games": 265213
+  },
+  {
+   "unit": "Seraphine",
+   "items": [
+    "Morellonomicon",
+    "VoidStaff",
+    "SpearOfShojin"
+   ],
+   "avg": 4.4831,
+   "games": 260183
   },
   {
    "unit": "Gragas",
@@ -9876,8 +10033,18 @@
     "Evenshroud",
     "SpiritVisage"
    ],
-   "avg": 4.6335,
-   "games": 240742
+   "avg": 4.6065,
+   "games": 254435
+  },
+  {
+   "unit": "Viego",
+   "items": [
+    "InfinityEdge",
+    "HandOfJustice",
+    "EdgeOfNight"
+   ],
+   "avg": 4.5576,
+   "games": 254068
   },
   {
    "unit": "Gnar",
@@ -9886,28 +10053,8 @@
     "TacticiansCrown",
     "LastWhisper"
    ],
-   "avg": 4.4581,
-   "games": 233691
-  },
-  {
-   "unit": "Lillia",
-   "items": [
-    "ThiefsGloves",
-    "GargoyleStoneplate",
-    "WarmogsArmor"
-   ],
-   "avg": 4.4999,
-   "games": 231698
-  },
-  {
-   "unit": "Vi",
-   "items": [
-    "Bloodthirster",
-    "ThiefsGloves",
-    "SteraksGage"
-   ],
-   "avg": 3.7045,
-   "games": 222845
+   "avg": 4.4559,
+   "games": 242178
   },
   {
    "unit": "Kayle",
@@ -9916,8 +10063,8 @@
     "GuinsoosRageblade",
     "StrikersFlail"
    ],
-   "avg": 4.382,
-   "games": 220804
+   "avg": 4.3674,
+   "games": 233630
   },
   {
    "unit": "Draven",
@@ -9926,18 +10073,28 @@
     "SpearOfShojin",
     "LastWhisper"
    ],
-   "avg": 4.3752,
-   "games": 206268
+   "avg": 4.3631,
+   "games": 230788
   },
   {
-   "unit": "Nidalee",
+   "unit": "Lillia",
    "items": [
-    "JeweledGauntlet",
     "ThiefsGloves",
-    "VoidStaff"
+    "GargoyleStoneplate",
+    "WarmogsArmor"
    ],
-   "avg": 3.7614,
-   "games": 205093
+   "avg": 4.5234,
+   "games": 230626
+  },
+  {
+   "unit": "Vi",
+   "items": [
+    "ThiefsGloves",
+    "Bloodthirster",
+    "SteraksGage"
+   ],
+   "avg": 3.7076,
+   "games": 221821
   },
   {
    "unit": "Vladimir",
@@ -9946,8 +10103,8 @@
     "BlueBuff",
     "SpearOfShojin"
    ],
-   "avg": 4.2438,
-   "games": 203678
+   "avg": 4.222,
+   "games": 219077
   },
   {
    "unit": "Nunu & Willump",
@@ -9956,8 +10113,18 @@
     "Morellonomicon",
     "AdaptiveHelm"
    ],
-   "avg": 4.0928,
-   "games": 194555
+   "avg": 4.0475,
+   "games": 211278
+  },
+  {
+   "unit": "Nidalee",
+   "items": [
+    "JeweledGauntlet",
+    "ThiefsGloves",
+    "SpearOfShojin"
+   ],
+   "avg": 3.7568,
+   "games": 210497
   },
   {
    "unit": "Miss Fortune",
@@ -9966,18 +10133,8 @@
     "SpearOfShojin",
     "InfinityEdge"
    ],
-   "avg": 4.0847,
-   "games": 193359
-  },
-  {
-   "unit": "Thresh",
-   "items": [
-    "GargoyleStoneplate",
-    "SpiritVisage",
-    "Crownguard"
-   ],
-   "avg": 4.3402,
-   "games": 184871
+   "avg": 4.08,
+   "games": 206591
   },
   {
    "unit": "Kai'Sa",
@@ -9986,8 +10143,18 @@
     "KrakensFury",
     "LastWhisper"
    ],
-   "avg": 4.4581,
-   "games": 182700
+   "avg": 4.4396,
+   "games": 203950
+  },
+  {
+   "unit": "Thresh",
+   "items": [
+    "GargoyleStoneplate",
+    "SpiritVisage",
+    "Crownguard"
+   ],
+   "avg": 4.3384,
+   "games": 200581
   },
   {
    "unit": "Jhin",
@@ -9996,58 +10163,8 @@
     "LastWhisper",
     "Deathblade"
    ],
-   "avg": 4.3116,
-   "games": 180613
-  },
-  {
-   "unit": "Ziggs",
-   "items": [
-    "GuinsoosRageblade",
-    "JeweledGauntlet",
-    "StrikersFlail"
-   ],
-   "avg": 4.5263,
-   "games": 168588
-  },
-  {
-   "unit": "Evelynn",
-   "items": [
-    "RabadonsDeathcap",
-    "NashorsTooth",
-    "JeweledGauntlet"
-   ],
-   "avg": 4.38,
-   "games": 167462
-  },
-  {
-   "unit": "Qiyana",
-   "items": [
-    "HandOfJustice",
-    "EdgeOfNight",
-    "Deathblade"
-   ],
-   "avg": 4.4055,
-   "games": 156529
-  },
-  {
-   "unit": "Zeri",
-   "items": [
-    "SpearOfShojin",
-    "InfinityEdge",
-    "LastWhisper"
-   ],
-   "avg": 4.0892,
-   "games": 152392
-  },
-  {
-   "unit": "Karthus",
-   "items": [
-    "JeweledGauntlet",
-    "SpearOfShojin",
-    "RabadonsDeathcap"
-   ],
-   "avg": 4.6283,
-   "games": 145365
+   "avg": 4.3043,
+   "games": 194442
   },
   {
    "unit": "Aphelios",
@@ -10056,48 +10173,18 @@
     "InfinityEdge",
     "LastWhisper"
    ],
-   "avg": 4.6338,
-   "games": 144810
+   "avg": 4.6102,
+   "games": 181771
   },
   {
-   "unit": "Mordekaiser",
+   "unit": "Evelynn",
    "items": [
-    "GuinsoosRageblade",
-    "EdgeOfNight",
-    "Bloodthirster"
+    "RabadonsDeathcap",
+    "NashorsTooth",
+    "JeweledGauntlet"
    ],
-   "avg": 4.3623,
-   "games": 143939
-  },
-  {
-   "unit": "Amumu",
-   "items": [
-    "GargoyleStoneplate",
-    "SpiritVisage",
-    "Crownguard"
-   ],
-   "avg": 4.5172,
-   "games": 143467
-  },
-  {
-   "unit": "Lulu",
-   "items": [
-    "SpearOfShojin",
-    "ArchangelsStaff",
-    "BlueBuff"
-   ],
-   "avg": 4.455,
-   "games": 142248
-  },
-  {
-   "unit": "Xayah",
-   "items": [
-    "InfinityEdge",
-    "SpearOfShojin",
-    "LastWhisper"
-   ],
-   "avg": 4.6393,
-   "games": 142142
+   "avg": 4.3617,
+   "games": 181034
   },
   {
    "unit": "Kayn",
@@ -10106,18 +10193,28 @@
     "InfinityEdge",
     "HandOfJustice"
    ],
-   "avg": 4.8245,
-   "games": 141956
+   "avg": 4.7948,
+   "games": 177765
   },
   {
-   "unit": "Malzahar",
+   "unit": "Ziggs",
    "items": [
+    "GuinsoosRageblade",
     "JeweledGauntlet",
-    "StrikersFlail",
-    "RabadonsDeathcap"
+    "StrikersFlail"
    ],
-   "avg": 4.5806,
-   "games": 136882
+   "avg": 4.5415,
+   "games": 173702
+  },
+  {
+   "unit": "Qiyana",
+   "items": [
+    "HandOfJustice",
+    "EdgeOfNight",
+    "Deathblade"
+   ],
+   "avg": 4.4016,
+   "games": 172153
   },
   {
    "unit": "Sett",
@@ -10126,8 +10223,78 @@
     "GargoyleStoneplate",
     "HandOfJustice"
    ],
-   "avg": 5.0609,
-   "games": 136627
+   "avg": 4.9972,
+   "games": 171799
+  },
+  {
+   "unit": "Amumu",
+   "items": [
+    "GargoyleStoneplate",
+    "SpiritVisage",
+    "Crownguard"
+   ],
+   "avg": 4.5137,
+   "games": 152462
+  },
+  {
+   "unit": "Xayah",
+   "items": [
+    "InfinityEdge",
+    "SpearOfShojin",
+    "LastWhisper"
+   ],
+   "avg": 4.6453,
+   "games": 151062
+  },
+  {
+   "unit": "Zeri",
+   "items": [
+    "SpearOfShojin",
+    "InfinityEdge",
+    "LastWhisper"
+   ],
+   "avg": 4.0987,
+   "games": 148548
+  },
+  {
+   "unit": "Karthus",
+   "items": [
+    "JeweledGauntlet",
+    "SpearOfShojin",
+    "RabadonsDeathcap"
+   ],
+   "avg": 4.6136,
+   "games": 143562
+  },
+  {
+   "unit": "Mordekaiser",
+   "items": [
+    "GuinsoosRageblade",
+    "EdgeOfNight",
+    "Bloodthirster"
+   ],
+   "avg": 4.3396,
+   "games": 142926
+  },
+  {
+   "unit": "Lulu",
+   "items": [
+    "SpearOfShojin",
+    "ArchangelsStaff",
+    "BlueBuff"
+   ],
+   "avg": 4.4717,
+   "games": 142565
+  },
+  {
+   "unit": "Malzahar",
+   "items": [
+    "JeweledGauntlet",
+    "RabadonsDeathcap",
+    "StrikersFlail"
+   ],
+   "avg": 4.5814,
+   "games": 135077
   },
   {
    "unit": "Gwen",
@@ -10137,17 +10304,7 @@
     "HandOfJustice"
    ],
    "avg": 4.2632,
-   "games": 122037
-  },
-  {
-   "unit": "Syndra",
-   "items": [
-    "JeweledGauntlet",
-    "Morellonomicon",
-    "ThiefsGloves"
-   ],
-   "avg": 4.3758,
-   "games": 117691
+   "games": 131003
   },
   {
    "unit": "Elise",
@@ -10156,68 +10313,8 @@
     "HandOfJustice",
     "GargoyleStoneplate"
    ],
-   "avg": 4.8147,
-   "games": 117689
-  },
-  {
-   "unit": "Tibbers",
-   "items": [
-    "GargoyleStoneplate",
-    "ThiefsGloves",
-    "SpiritVisage"
-   ],
-   "avg": 4.3807,
-   "games": 108734
-  },
-  {
-   "unit": "Wukong",
-   "items": [
-    "GargoyleStoneplate",
-    "SpiritVisage",
-    "WarmogsArmor"
-   ],
-   "avg": 4.5349,
-   "games": 106830
-  },
-  {
-   "unit": "Rakan",
-   "items": [
-    "ThiefsGloves",
-    "Morellonomicon",
-    "AdaptiveHelm"
-   ],
-   "avg": 2.1449,
-   "games": 106376
-  },
-  {
-   "unit": "Ashe",
-   "items": [
-    "InfinityEdge",
-    "LastWhisper",
-    "Deathblade"
-   ],
-   "avg": 4.4069,
-   "games": 106288
-  },
-  {
-   "unit": "Alistar",
-   "items": [
-    "ProtectorsVow",
-    "GargoyleStoneplate",
-    "SpiritVisage"
-   ],
-   "avg": 4.4801,
-   "games": 102080
-  },
-  {
-   "unit": "Yasuo",
-   "items": [
-    "HandOfJustice",
-    "InfinityEdge",
-    "Bloodthirster"
-   ],
-   "avg": 4.4947,
-   "games": 98513
+   "avg": 4.81,
+   "games": 125363
   },
   {
    "unit": "Ezreal",
@@ -10226,18 +10323,78 @@
     "GuinsoosRageblade",
     "LastWhisper"
    ],
-   "avg": 5.0617,
-   "games": 90940
+   "avg": 5.0228,
+   "games": 120421
   },
   {
-   "unit": "Neeko",
+   "unit": "Syndra",
    "items": [
     "JeweledGauntlet",
-    "SpearOfShojin",
-    "StrikersFlail"
+    "Morellonomicon",
+    "VoidStaff"
    ],
-   "avg": 4.9198,
-   "games": 82902
+   "avg": 4.409,
+   "games": 118760
+  },
+  {
+   "unit": "Tibbers",
+   "items": [
+    "GargoyleStoneplate",
+    "ThiefsGloves",
+    "SpiritVisage"
+   ],
+   "avg": 4.3866,
+   "games": 116347
+  },
+  {
+   "unit": "Rakan",
+   "items": [
+    "ThiefsGloves",
+    "Morellonomicon",
+    "VoidStaff"
+   ],
+   "avg": 2.152,
+   "games": 113397
+  },
+  {
+   "unit": "Wukong",
+   "items": [
+    "GargoyleStoneplate",
+    "SpiritVisage",
+    "WarmogsArmor"
+   ],
+   "avg": 4.5419,
+   "games": 112926
+  },
+  {
+   "unit": "Alistar",
+   "items": [
+    "ProtectorsVow",
+    "GargoyleStoneplate",
+    "SpiritVisage"
+   ],
+   "avg": 4.4717,
+   "games": 108839
+  },
+  {
+   "unit": "Yasuo",
+   "items": [
+    "HandOfJustice",
+    "InfinityEdge",
+    "Bloodthirster"
+   ],
+   "avg": 4.4948,
+   "games": 106400
+  },
+  {
+   "unit": "Ashe",
+   "items": [
+    "InfinityEdge",
+    "LastWhisper",
+    "Deathblade"
+   ],
+   "avg": 4.4336,
+   "games": 104366
   },
   {
    "unit": "Janna",
@@ -10246,8 +10403,18 @@
     "SpearOfShojin",
     "VoidStaff"
    ],
-   "avg": 4.1609,
-   "games": 81033
+   "avg": 4.1763,
+   "games": 86282
+  },
+  {
+   "unit": "Neeko",
+   "items": [
+    "JeweledGauntlet",
+    "SpearOfShojin",
+    "StrikersFlail"
+   ],
+   "avg": 4.9023,
+   "games": 83477
   },
   {
    "unit": "Senna",
@@ -10256,28 +10423,48 @@
     "InfinityEdge",
     "LastWhisper"
    ],
-   "avg": 4.8181,
-   "games": 76550
+   "avg": 4.8199,
+   "games": 82163
   },
   {
    "unit": "Lee Sin",
    "items": [
     "Heavenscale19_HeavenlyPrayer",
     "Bloodthirster",
-    "SteraksGage"
+    "Heavenscale19_DangerousItem"
    ],
-   "avg": 3.6173,
-   "games": 68135
+   "avg": 3.6272,
+   "games": 72322
   },
   {
    "unit": "Renekton",
    "items": [
-    "SteraksGage",
     "HandOfJustice",
+    "SteraksGage",
     "InfinityEdge"
    ],
-   "avg": 4.95,
-   "games": 67187
+   "avg": 4.9631,
+   "games": 70797
+  },
+  {
+   "unit": "Akali",
+   "items": [
+    "JeweledGauntlet",
+    "HandOfJustice",
+    "EdgeOfNight"
+   ],
+   "avg": 3.4666,
+   "games": 64941
+  },
+  {
+   "unit": "Tristana",
+   "items": [
+    "ThiefsGloves",
+    "InfinityEdge",
+    "Deathblade"
+   ],
+   "avg": 4.7196,
+   "games": 64558
   },
   {
    "unit": "Kobuko",
@@ -10286,38 +10473,8 @@
     "SpiritVisage",
     "WarmogsArmor"
    ],
-   "avg": 4.8082,
-   "games": 61508
-  },
-  {
-   "unit": "Samira",
-   "items": [
-    "LastWhisper",
-    "InfinityEdge",
-    "SpearOfShojin"
-   ],
-   "avg": 4.6806,
-   "games": 60443
-  },
-  {
-   "unit": "Akali",
-   "items": [
-    "JeweledGauntlet",
-    "HandOfJustice",
-    "EdgeOfNight"
-   ],
-   "avg": 3.4767,
-   "games": 60154
-  },
-  {
-   "unit": "Tristana",
-   "items": [
-    "InfinityEdge",
-    "ThiefsGloves",
-    "Deathblade"
-   ],
-   "avg": 4.745,
-   "games": 59731
+   "avg": 4.7889,
+   "games": 64296
   },
   {
    "unit": "Sona",
@@ -10326,8 +10483,18 @@
     "BlueBuff",
     "JeweledGauntlet"
    ],
-   "avg": 2.7214,
-   "games": 59472
+   "avg": 2.7038,
+   "games": 63219
+  },
+  {
+   "unit": "Samira",
+   "items": [
+    "LastWhisper",
+    "InfinityEdge",
+    "SpearOfShojin"
+   ],
+   "avg": 4.6876,
+   "games": 63005
   },
   {
    "unit": "Briar",
@@ -10336,8 +10503,8 @@
     "SteraksGage",
     "Bloodthirster"
    ],
-   "avg": 4.7425,
-   "games": 57186
+   "avg": 4.7296,
+   "games": 61414
   },
   {
    "unit": "Lux",
@@ -10346,8 +10513,8 @@
     "SpearOfShojin",
     "VoidStaff"
    ],
-   "avg": 4.841,
-   "games": 55866
+   "avg": 4.8456,
+   "games": 59154
   },
   {
    "unit": "Teemo",
@@ -10356,8 +10523,8 @@
     "SpearOfShojin",
     "StrikersFlail"
    ],
-   "avg": 4.1666,
-   "games": 48844
+   "avg": 4.1545,
+   "games": 51047
   },
   {
    "unit": "Taliyah",
@@ -10366,28 +10533,28 @@
     "SpearOfShojin",
     "VoidStaff"
    ],
-   "avg": 4.1397,
-   "games": 48289
+   "avg": 4.147,
+   "games": 49675
   },
   {
    "unit": "Camille",
    "items": [
     "ThiefsGloves",
     "HandOfJustice",
-    "SteraksGage"
+    "Bloodthirster"
    ],
-   "avg": 4.724,
-   "games": 45084
+   "avg": 4.729,
+   "games": 47771
   },
   {
    "unit": "Renata Glasc",
    "items": [
     "ArchangelsStaff",
-    "Morellonomicon",
-    "HextechGunblade"
+    "HextechGunblade",
+    "Morellonomicon"
    ],
-   "avg": 4.9877,
-   "games": 38775
+   "avg": 5.0223,
+   "games": 41491
   },
   {
    "unit": "Zoe",
@@ -10396,8 +10563,8 @@
     "SpearOfShojin",
     "VoidStaff"
    ],
-   "avg": 5.2254,
-   "games": 25888
+   "avg": 5.2292,
+   "games": 26685
   },
   {
    "unit": "Yunara",
@@ -10406,8 +10573,8 @@
     "InfinityEdge",
     "LastWhisper"
    ],
-   "avg": 5.3535,
-   "games": 24956
+   "avg": 5.3807,
+   "games": 25801
   },
   {
    "unit": "Akali",
@@ -10416,8 +10583,8 @@
     "HandOfJustice",
     "Bloodthirster"
    ],
-   "avg": 4.3593,
-   "games": 23230
+   "avg": 4.353,
+   "games": 22909
   },
   {
    "unit": "Baron Nashor",
@@ -10426,8 +10593,8 @@
     "GiantSlayer",
     "SteraksGage"
    ],
-   "avg": 2.8325,
-   "games": 19618
+   "avg": 2.8441,
+   "games": 20759
   },
   {
    "unit": "Katarina",
@@ -10436,8 +10603,8 @@
     "HandOfJustice",
     "EdgeOfNight"
    ],
-   "avg": 5.2912,
-   "games": 15603
+   "avg": 5.2952,
+   "games": 16860
   },
   {
    "unit": "Varus",
@@ -10446,8 +10613,8 @@
     "InfinityEdge",
     "LastWhisper"
    ],
-   "avg": 5.2237,
-   "games": 14030
+   "avg": 5.2321,
+   "games": 14659
   }
  ],
  "unitTiers": [
@@ -10455,22 +10622,22 @@
    "unit": "Rakan",
    "tier": "S",
    "avg": 2.14,
-   "win": 41.3,
+   "win": 41.2,
    "freq": 3.6,
    "items": [
     "Rakan",
     "Thief's Gloves",
     "Morellonomicon",
-    "Adaptive Helm",
-    "Void Staff"
+    "Void Staff",
+    "Adaptive Helm"
    ]
   },
   {
    "unit": "Sona",
    "tier": "S",
-   "avg": 2.75,
-   "win": 44,
-   "freq": 2.1,
+   "avg": 2.74,
+   "win": 43.9,
+   "freq": 2.2,
    "items": [
     "Sona",
     "Adaptive Helm",
@@ -10483,7 +10650,7 @@
    "unit": "Baron Nashor",
    "tier": "S",
    "avg": 2.81,
-   "win": 31.2,
+   "win": 31,
    "freq": 0.9,
    "items": [
     "Baron Nashor",
@@ -10497,7 +10664,7 @@
    "unit": "Smeech",
    "tier": "S",
    "avg": 2.95,
-   "win": 26.3,
+   "win": 26.2,
    "freq": 10.4,
    "items": [
     "Smeech",
@@ -10525,35 +10692,35 @@
    "unit": "Lee Sin",
    "tier": "S",
    "avg": 3.63,
-   "win": 23.1,
+   "win": 23.2,
    "freq": 3,
    "items": [
     "Lee Sin",
     "Scroll of Heavenly Prayer",
     "Bloodthirster",
-    "Sterak's Gage",
-    "Scroll of The Beast"
+    "Scroll of The Beast",
+    "Sterak's Gage"
    ]
   },
   {
    "unit": "Nidalee",
    "tier": "S",
    "avg": 3.73,
-   "win": 20.5,
-   "freq": 8,
+   "win": 20.7,
+   "freq": 7.7,
    "items": [
     "Jeweled Gauntlet",
     "Thief's Gloves",
-    "Void Staff",
     "Spear of Shojin",
+    "Void Staff",
     "Hand Of Justice"
    ]
   },
   {
    "unit": "Twisted Fate",
    "tier": "S",
-   "avg": 3.76,
-   "win": 19.4,
+   "avg": 3.75,
+   "win": 19.5,
    "freq": 11.7,
    "items": [
     "Guinsoo's Rageblade",
@@ -10566,12 +10733,12 @@
   {
    "unit": "Vi",
    "tier": "S",
-   "avg": 3.79,
+   "avg": 3.78,
    "win": 22,
-   "freq": 8.7,
+   "freq": 8.5,
    "items": [
-    "Bloodthirster",
     "Thief's Gloves",
+    "Bloodthirster",
     "Sterak's Gage",
     "Titan's Resolve",
     "Hand Of Justice"
@@ -10580,9 +10747,9 @@
   {
    "unit": "Rell",
    "tier": "S",
-   "avg": 3.89,
+   "avg": 3.88,
    "win": 19.4,
-   "freq": 11.2,
+   "freq": 11.1,
    "items": [
     "Gargoyle Stoneplate",
     "Spirit Visage",
@@ -10608,7 +10775,7 @@
   {
    "unit": "Taliyah",
    "tier": "S",
-   "avg": 4.03,
+   "avg": 4.02,
    "win": 13.1,
    "freq": 2,
    "items": [
@@ -10622,7 +10789,7 @@
   {
    "unit": "Nunu & Willump",
    "tier": "S",
-   "avg": 4.05,
+   "avg": 4.03,
    "win": 18.7,
    "freq": 8.1,
    "items": [
@@ -10637,7 +10804,7 @@
    "unit": "Miss Fortune",
    "tier": "S",
    "avg": 4.07,
-   "win": 19.2,
+   "win": 19.4,
    "freq": 8.2,
    "items": [
     "Last Whisper",
@@ -10652,7 +10819,7 @@
    "tier": "S",
    "avg": 4.15,
    "win": 13,
-   "freq": 10.2,
+   "freq": 10,
    "items": [
     "Pyke",
     "Edge of Night",
@@ -10665,7 +10832,7 @@
    "unit": "Vladimir",
    "tier": "S",
    "avg": 4.15,
-   "win": 15.9,
+   "win": 16,
    "freq": 8.6,
    "items": [
     "Vladimir",
@@ -10678,9 +10845,9 @@
   {
    "unit": "Dr. Mundo",
    "tier": "S",
-   "avg": 4.18,
-   "win": 18,
-   "freq": 16,
+   "avg": 4.17,
+   "win": 17.9,
+   "freq": 16.1,
    "items": [
     "Gargoyle Stoneplate",
     "Warmog's Armor",
@@ -10692,9 +10859,9 @@
   {
    "unit": "Graves",
    "tier": "S",
-   "avg": 4.18,
-   "win": 12.1,
-   "freq": 11.1,
+   "avg": 4.17,
+   "win": 12.2,
+   "freq": 11,
    "items": [
     "Sterak's Gage",
     "Hand Of Justice",
@@ -10707,8 +10874,8 @@
    "unit": "Zeri",
    "tier": "S",
    "avg": 4.18,
-   "win": 17.7,
-   "freq": 6,
+   "win": 17.6,
+   "freq": 5.8,
    "items": [
     "Spear of Shojin",
     "Infinity Edge",
@@ -10718,10 +10885,24 @@
    ]
   },
   {
+   "unit": "Zac",
+   "tier": "A",
+   "avg": 4.21,
+   "win": 10.5,
+   "freq": 11,
+   "items": [
+    "Zac",
+    "Gargoyle Stoneplate",
+    "Spirit Visage",
+    "Crownguard",
+    "Warmog's Armor"
+   ]
+  },
+  {
    "unit": "Janna",
    "tier": "A",
    "avg": 4.22,
-   "win": 19.1,
+   "win": 19.2,
    "freq": 3.7,
    "items": [
     "Janna",
@@ -10732,25 +10913,11 @@
    ]
   },
   {
-   "unit": "Zac",
-   "tier": "A",
-   "avg": 4.22,
-   "win": 10.4,
-   "freq": 11.3,
-   "items": [
-    "Zac",
-    "Gargoyle Stoneplate",
-    "Spirit Visage",
-    "Crownguard",
-    "Warmog's Armor"
-   ]
-  },
-  {
    "unit": "Mordekaiser",
    "tier": "A",
-   "avg": 4.24,
+   "avg": 4.23,
    "win": 13.1,
-   "freq": 6.1,
+   "freq": 5.9,
    "items": [
     "Mordekaiser",
     "Guinsoo's Rageblade",
@@ -10763,7 +10930,7 @@
    "unit": "Gwen",
    "tier": "A",
    "avg": 4.24,
-   "win": 12.8,
+   "win": 12.9,
    "freq": 5,
    "items": [
     "Gwen",
@@ -10804,8 +10971,8 @@
   {
    "unit": "Vayne",
    "tier": "A",
-   "avg": 4.26,
-   "win": 13,
+   "avg": 4.25,
+   "win": 13.2,
    "freq": 12.6,
    "items": [
     "Vayne",
@@ -10820,7 +10987,7 @@
    "tier": "A",
    "avg": 4.27,
    "win": 13.4,
-   "freq": 23.4,
+   "freq": 23.1,
    "items": [
     "Void Staff",
     "Morellonomicon",
@@ -10832,9 +10999,9 @@
   {
    "unit": "Aurora",
    "tier": "A",
-   "avg": 4.28,
+   "avg": 4.27,
    "win": 12.8,
-   "freq": 9.9,
+   "freq": 10,
    "items": [
     "Spear of Shojin",
     "Jeweled Gauntlet",
@@ -10844,25 +11011,11 @@
    ]
   },
   {
-   "unit": "Thresh",
-   "tier": "A",
-   "avg": 4.29,
-   "win": 14.7,
-   "freq": 8.4,
-   "items": [
-    "Thresh",
-    "Gargoyle Stoneplate",
-    "Spirit Visage",
-    "Crownguard",
-    "Warmog's Armor"
-   ]
-  },
-  {
    "unit": "Yorick",
    "tier": "A",
    "avg": 4.29,
    "win": 11.1,
-   "freq": 21.3,
+   "freq": 20.9,
    "items": [
     "Gargoyle Stoneplate",
     "Spirit Visage",
@@ -10872,17 +11025,31 @@
    ]
   },
   {
+   "unit": "Thresh",
+   "tier": "A",
+   "avg": 4.3,
+   "win": 14.7,
+   "freq": 8.5,
+   "items": [
+    "Thresh",
+    "Gargoyle Stoneplate",
+    "Spirit Visage",
+    "Crownguard",
+    "Warmog's Armor"
+   ]
+  },
+  {
    "unit": "Syndra",
    "tier": "A",
    "avg": 4.34,
    "win": 9.8,
-   "freq": 5,
+   "freq": 4.9,
    "items": [
     "Jeweled Gauntlet",
     "Morellonomicon",
-    "Thief's Gloves",
     "Void Staff",
-    "Spear of Shojin"
+    "Spear of Shojin",
+    "Thief's Gloves"
    ]
   },
   {
@@ -10890,13 +11057,27 @@
    "tier": "A",
    "avg": 4.35,
    "win": 14.7,
-   "freq": 19,
+   "freq": 18.6,
    "items": [
     "Sterak's Gage",
     "Gargoyle Stoneplate",
     "Crownguard",
     "Spirit Visage",
     "Warmog's Armor"
+   ]
+  },
+  {
+   "unit": "Draven",
+   "tier": "A",
+   "avg": 4.35,
+   "win": 14.9,
+   "freq": 8.6,
+   "items": [
+    "Infinity Edge",
+    "Spear of Shojin",
+    "Last Whisper",
+    "Deathblade",
+    "Striker's Flail"
    ]
   },
   {
@@ -10914,17 +11095,17 @@
    ]
   },
   {
-   "unit": "Draven",
+   "unit": "Olaf",
    "tier": "A",
-   "avg": 4.36,
-   "win": 14.8,
-   "freq": 8.5,
+   "avg": 4.37,
+   "win": 11.8,
+   "freq": 23,
    "items": [
-    "Infinity Edge",
-    "Spear of Shojin",
-    "Last Whisper",
-    "Deathblade",
-    "Striker's Flail"
+    "Thief's Gloves",
+    "Guinsoo's Rageblade",
+    "Gargoyle Stoneplate",
+    "Giant's Belt",
+    "Infinity Edge"
    ]
   },
   {
@@ -10932,7 +11113,7 @@
    "tier": "A",
    "avg": 4.37,
    "win": 10.3,
-   "freq": 8.5,
+   "freq": 8.4,
    "items": [
     "Kayle",
     "Jeweled Gauntlet",
@@ -10942,25 +11123,11 @@
    ]
   },
   {
-   "unit": "Olaf",
-   "tier": "A",
-   "avg": 4.37,
-   "win": 11.7,
-   "freq": 23.2,
-   "items": [
-    "Thief's Gloves",
-    "Guinsoo's Rageblade",
-    "Gargoyle Stoneplate",
-    "Infinity Edge",
-    "Giant's Belt"
-   ]
-  },
-  {
    "unit": "Lulu",
    "tier": "A",
-   "avg": 4.39,
-   "win": 12,
-   "freq": 6.4,
+   "avg": 4.38,
+   "win": 12.1,
+   "freq": 6.3,
    "items": [
     "Lulu",
     "Spear of Shojin",
@@ -10970,9 +11137,23 @@
    ]
   },
   {
-   "unit": "Akali",
+   "unit": "Ashe",
    "tier": "A",
    "avg": 4.39,
+   "win": 8.3,
+   "freq": 4.5,
+   "items": [
+    "Ashe",
+    "Infinity Edge",
+    "Last Whisper",
+    "Deathblade",
+    "Guinsoo's Rageblade"
+   ]
+  },
+  {
+   "unit": "Akali",
+   "tier": "A",
+   "avg": 4.4,
    "win": 14.4,
    "freq": 1.1,
    "items": [
@@ -10984,38 +11165,10 @@
    ]
   },
   {
-   "unit": "Lucian",
-   "tier": "A",
-   "avg": 4.39,
-   "win": 14,
-   "freq": 18.2,
-   "items": [
-    "Last Whisper",
-    "B.F. Sword",
-    "Infinity Edge",
-    "Recurve Bow",
-    "Spear of Shojin"
-   ]
-  },
-  {
-   "unit": "Ashe",
-   "tier": "A",
-   "avg": 4.39,
-   "win": 8.3,
-   "freq": 4.6,
-   "items": [
-    "Ashe",
-    "Infinity Edge",
-    "Last Whisper",
-    "Deathblade",
-    "Guinsoo's Rageblade"
-   ]
-  },
-  {
    "unit": "Tibbers",
-   "tier": "B",
+   "tier": "A",
    "avg": 4.4,
-   "win": 12.1,
+   "win": 12.2,
    "freq": 4.6,
    "items": [
     "Tibbers",
@@ -11026,11 +11179,25 @@
    ]
   },
   {
+   "unit": "Lucian",
+   "tier": "B",
+   "avg": 4.4,
+   "win": 13.9,
+   "freq": 18.3,
+   "items": [
+    "Last Whisper",
+    "Infinity Edge",
+    "Spear of Shojin",
+    "B.F. Sword",
+    "Recurve Bow"
+   ]
+  },
+  {
    "unit": "Nasus",
    "tier": "B",
-   "avg": 4.41,
+   "avg": 4.4,
    "win": 15,
-   "freq": 15,
+   "freq": 14.9,
    "items": [
     "Spirit Visage",
     "Warmog's Armor",
@@ -11043,64 +11210,36 @@
    "unit": "K'Sante",
    "tier": "B",
    "avg": 4.42,
-   "win": 14.2,
-   "freq": 37.7,
+   "win": 14.1,
+   "freq": 38.2,
    "items": [
     "Gargoyle Stoneplate",
     "Thief's Gloves",
     "Spirit Visage",
-    "Warmog's Armor",
-    "Sunfire Cape"
+    "Evenshroud",
+    "Protector's Vow"
    ]
   },
   {
    "unit": "Leona",
    "tier": "B",
    "avg": 4.44,
-   "win": 14.7,
-   "freq": 32,
+   "win": 14.6,
+   "freq": 32.2,
    "items": [
     "Gargoyle Stoneplate",
     "Spirit Visage",
     "Warmog's Armor",
     "Crownguard",
-    "Thief's Gloves"
-   ]
-  },
-  {
-   "unit": "Evelynn",
-   "tier": "B",
-   "avg": 4.45,
-   "win": 12.4,
-   "freq": 6.9,
-   "items": [
-    "Evelynn",
-    "Rabadon's Deathcap",
-    "Nashor's Tooth",
-    "Jeweled Gauntlet",
-    "Hand Of Justice"
-   ]
-  },
-  {
-   "unit": "Ahri",
-   "tier": "B",
-   "avg": 4.45,
-   "win": 13.8,
-   "freq": 11.5,
-   "items": [
-    "Jeweled Gauntlet",
-    "Spear of Shojin",
-    "Striker's Flail",
-    "Rabadon's Deathcap",
-    "Blue Buff"
+    "Protector's Vow"
    ]
   },
   {
    "unit": "Aphelios",
    "tier": "B",
-   "avg": 4.45,
-   "win": 12.1,
-   "freq": 6.7,
+   "avg": 4.44,
+   "win": 11.9,
+   "freq": 7.2,
    "items": [
     "Aphelios",
     "Guinsoo's Rageblade",
@@ -11113,8 +11252,8 @@
    "unit": "Braum",
    "tier": "B",
    "avg": 4.45,
-   "win": 12.8,
-   "freq": 15.2,
+   "win": 12.9,
+   "freq": 15.3,
    "items": [
     "Gargoyle Stoneplate",
     "Spirit Visage",
@@ -11124,11 +11263,67 @@
    ]
   },
   {
+   "unit": "Kai'Sa",
+   "tier": "B",
+   "avg": 4.45,
+   "win": 14.6,
+   "freq": 7.9,
+   "items": [
+    "Guinsoo's Rageblade",
+    "Kraken's Fury",
+    "Last Whisper",
+    "IllBeats Emblem",
+    "Infinity Edge"
+   ]
+  },
+  {
+   "unit": "Ahri",
+   "tier": "B",
+   "avg": 4.45,
+   "win": 13.8,
+   "freq": 11.4,
+   "items": [
+    "Jeweled Gauntlet",
+    "Spear of Shojin",
+    "Striker's Flail",
+    "Rabadon's Deathcap",
+    "Blue Buff"
+   ]
+  },
+  {
+   "unit": "Evelynn",
+   "tier": "B",
+   "avg": 4.46,
+   "win": 12.3,
+   "freq": 7.1,
+   "items": [
+    "Evelynn",
+    "Rabadon's Deathcap",
+    "Nashor's Tooth",
+    "Jeweled Gauntlet",
+    "Hand Of Justice"
+   ]
+  },
+  {
+   "unit": "Amumu",
+   "tier": "B",
+   "avg": 4.46,
+   "win": 13.1,
+   "freq": 6.2,
+   "items": [
+    "Gargoyle Stoneplate",
+    "Spirit Visage",
+    "Crownguard",
+    "Warmog's Armor",
+    "Prodigy Emblem"
+   ]
+  },
+  {
    "unit": "Illaoi",
    "tier": "B",
    "avg": 4.46,
    "win": 14.5,
-   "freq": 14.3,
+   "freq": 14.5,
    "items": [
     "Protector's Vow",
     "Gargoyle Stoneplate",
@@ -11142,41 +11337,13 @@
    "tier": "B",
    "avg": 4.46,
    "win": 12.8,
-   "freq": 29.7,
+   "freq": 29.6,
    "items": [
     "Gargoyle Stoneplate",
     "Thief's Gloves",
     "Spirit Visage",
     "Warmog's Armor",
     "Sunfire Cape"
-   ]
-  },
-  {
-   "unit": "Amumu",
-   "tier": "B",
-   "avg": 4.46,
-   "win": 13,
-   "freq": 6.2,
-   "items": [
-    "Gargoyle Stoneplate",
-    "Spirit Visage",
-    "Crownguard",
-    "Warmog's Armor",
-    "Prodigy Emblem"
-   ]
-  },
-  {
-   "unit": "Kai'Sa",
-   "tier": "B",
-   "avg": 4.46,
-   "win": 14.5,
-   "freq": 7.7,
-   "items": [
-    "Guinsoo's Rageblade",
-    "Kraken's Fury",
-    "Last Whisper",
-    "IllBeats Emblem",
-    "Infinity Edge"
    ]
   },
   {
@@ -11208,24 +11375,10 @@
    ]
   },
   {
-   "unit": "Taric",
-   "tier": "B",
-   "avg": 4.49,
-   "win": 9.1,
-   "freq": 11.2,
-   "items": [
-    "Gargoyle Stoneplate",
-    "Warmog's Armor",
-    "Spirit Visage",
-    "Thief's Gloves",
-    "Sunfire Cape"
-   ]
-  },
-  {
    "unit": "Ziggs",
    "tier": "B",
-   "avg": 4.49,
-   "win": 11.5,
+   "avg": 4.48,
+   "win": 11.6,
    "freq": 7.3,
    "items": [
     "Guinsoo's Rageblade",
@@ -11236,39 +11389,39 @@
    ]
   },
   {
+   "unit": "Taric",
+   "tier": "B",
+   "avg": 4.48,
+   "win": 9.2,
+   "freq": 10.9,
+   "items": [
+    "Gargoyle Stoneplate",
+    "Warmog's Armor",
+    "Spirit Visage",
+    "Thief's Gloves",
+    "Sunfire Cape"
+   ]
+  },
+  {
    "unit": "Kennen",
    "tier": "B",
    "avg": 4.49,
-   "win": 13.8,
+   "win": 13.7,
    "freq": 12.8,
    "items": [
     "Thief's Gloves",
     "Gargoyle Stoneplate",
     "Warmog's Armor",
-    "Spirit Visage",
-    "Jeweled Gauntlet"
-   ]
-  },
-  {
-   "unit": "Viego",
-   "tier": "B",
-   "avg": 4.49,
-   "win": 11.8,
-   "freq": 10.3,
-   "items": [
-    "Infinity Edge",
-    "Hand Of Justice",
-    "Edge of Night",
-    "Thief's Gloves",
-    "Deathblade"
+    "Jeweled Gauntlet",
+    "Spirit Visage"
    ]
   },
   {
    "unit": "Seraphine",
    "tier": "B",
-   "avg": 4.5,
+   "avg": 4.49,
    "win": 15.8,
-   "freq": 10.4,
+   "freq": 10.2,
    "items": [
     "Seraphine",
     "Morellonomicon",
@@ -11278,11 +11431,25 @@
    ]
   },
   {
+   "unit": "Viego",
+   "tier": "B",
+   "avg": 4.49,
+   "win": 11.8,
+   "freq": 10,
+   "items": [
+    "Infinity Edge",
+    "Hand Of Justice",
+    "Edge of Night",
+    "Thief's Gloves",
+    "Deathblade"
+   ]
+  },
+  {
    "unit": "Jinx",
    "tier": "B",
    "avg": 4.5,
-   "win": 11.2,
-   "freq": 9.3,
+   "win": 11.3,
+   "freq": 9.2,
    "items": [
     "Jinx",
     "Guinsoo's Rageblade",
@@ -11292,25 +11459,11 @@
    ]
   },
   {
-   "unit": "Qiyana",
-   "tier": "B",
-   "avg": 4.5,
-   "win": 12,
-   "freq": 6.5,
-   "items": [
-    "Hand Of Justice",
-    "Edge of Night",
-    "Deathblade",
-    "Infinity Edge",
-    "Gold Collector"
-   ]
-  },
-  {
    "unit": "Swain",
    "tier": "B",
    "avg": 4.51,
    "win": 11.9,
-   "freq": 20.9,
+   "freq": 21,
    "items": [
     "Gargoyle Stoneplate",
     "Spirit Visage",
@@ -11320,11 +11473,25 @@
    ]
   },
   {
+   "unit": "Qiyana",
+   "tier": "B",
+   "avg": 4.51,
+   "win": 11.9,
+   "freq": 6.7,
+   "items": [
+    "Hand Of Justice",
+    "Edge of Night",
+    "Deathblade",
+    "Infinity Edge",
+    "Gold Collector"
+   ]
+  },
+  {
    "unit": "Gnar",
    "tier": "B",
    "avg": 4.52,
-   "win": 10,
-   "freq": 8.7,
+   "win": 10.1,
+   "freq": 8.5,
    "items": [
     "Guinsoo's Rageblade",
     "Tacticians Crown",
@@ -11336,15 +11503,15 @@
   {
    "unit": "Malzahar",
    "tier": "B",
-   "avg": 4.52,
-   "win": 12.2,
-   "freq": 5.3,
+   "avg": 4.53,
+   "win": 12.3,
+   "freq": 5.2,
    "items": [
     "Jeweled Gauntlet",
-    "Striker's Flail",
     "Rabadon's Deathcap",
-    "Giant Slayer",
-    "Hextech Gunblade"
+    "Striker's Flail",
+    "Hextech Gunblade",
+    "Giant Slayer"
    ]
   },
   {
@@ -11352,7 +11519,7 @@
    "tier": "B",
    "avg": 4.53,
    "win": 12.3,
-   "freq": 13.3,
+   "freq": 13.4,
    "items": [
     "Gargoyle Stoneplate",
     "Evenshroud",
@@ -11365,8 +11532,8 @@
    "unit": "Annie",
    "tier": "B",
    "avg": 4.53,
-   "win": 9.8,
-   "freq": 13,
+   "win": 9.9,
+   "freq": 12.9,
    "items": [
     "Gargoyle Stoneplate",
     "Crownguard",
@@ -11378,15 +11545,15 @@
   {
    "unit": "Yone",
    "tier": "B",
-   "avg": 4.54,
-   "win": 11.7,
-   "freq": 11.4,
+   "avg": 4.55,
+   "win": 11.6,
+   "freq": 11.8,
    "items": [
     "Bloodthirster",
     "Thief's Gloves",
     "Hand Of Justice",
     "Edge of Night",
-    "Infinity Edge"
+    "Sterak's Gage"
    ]
   },
   {
@@ -11394,27 +11561,13 @@
    "tier": "B",
    "avg": 4.57,
    "win": 11.3,
-   "freq": 6.5,
+   "freq": 6.3,
    "items": [
     "Jeweled Gauntlet",
     "Spear of Shojin",
     "Rabadon's Deathcap",
     "Archangel's Staff",
-    "Void Staff"
-   ]
-  },
-  {
-   "unit": "Alistar",
-   "tier": "B",
-   "avg": 4.59,
-   "win": 10.7,
-   "freq": 3.3,
-   "items": [
-    "Alistar",
-    "Protector's Vow",
-    "Gargoyle Stoneplate",
-    "Spirit Visage",
-    "Warmog's Armor"
+    "Blue Buff"
    ]
   },
   {
@@ -11425,18 +11578,32 @@
    "freq": 3.2,
    "items": [
     "Tristana",
-    "Infinity Edge",
     "Thief's Gloves",
+    "Infinity Edge",
     "Deathblade",
     "Guinsoo's Rageblade"
+   ]
+  },
+  {
+   "unit": "Alistar",
+   "tier": "B",
+   "avg": 4.59,
+   "win": 10.6,
+   "freq": 3.3,
+   "items": [
+    "Alistar",
+    "Protector's Vow",
+    "Gargoyle Stoneplate",
+    "Spirit Visage",
+    "Warmog's Armor"
    ]
   },
   {
    "unit": "Alune",
    "tier": "C",
    "avg": 4.6,
-   "win": 12.3,
-   "freq": 13.3,
+   "win": 12.2,
+   "freq": 13.7,
    "items": [
     "Alune",
     "Morellonomicon",
@@ -11448,9 +11615,9 @@
   {
    "unit": "Wukong",
    "tier": "C",
-   "avg": 4.61,
-   "win": 15,
-   "freq": 4.9,
+   "avg": 4.6,
+   "win": 15.2,
+   "freq": 4.8,
    "items": [
     "Wukong",
     "Gargoyle Stoneplate",
@@ -11462,9 +11629,9 @@
   {
    "unit": "Bard",
    "tier": "C",
-   "avg": 4.61,
+   "avg": 4.62,
    "win": 10.4,
-   "freq": 12,
+   "freq": 11.9,
    "items": [
     "Void Staff",
     "Morellonomicon",
@@ -11476,9 +11643,9 @@
   {
    "unit": "Lillia",
    "tier": "C",
-   "avg": 4.63,
-   "win": 14.2,
-   "freq": 9.2,
+   "avg": 4.62,
+   "win": 14.1,
+   "freq": 9.1,
    "items": [
     "Thief's Gloves",
     "Gargoyle Stoneplate",
@@ -11490,9 +11657,9 @@
   {
    "unit": "Jax",
    "tier": "C",
-   "avg": 4.66,
+   "avg": 4.65,
    "win": 13.7,
-   "freq": 11.4,
+   "freq": 11.1,
    "items": [
     "Titan's Resolve",
     "Spear of Shojin",
@@ -11519,14 +11686,14 @@
    "unit": "Gragas",
    "tier": "C",
    "avg": 4.69,
-   "win": 11.5,
+   "win": 11.4,
    "freq": 9.9,
    "items": [
     "Gargoyle Stoneplate",
     "Evenshroud",
     "Spirit Visage",
     "Crownguard",
-    "Warmog's Armor"
+    "Sunfire Cape"
    ]
   },
   {
@@ -11538,8 +11705,8 @@
    "items": [
     "Thief's Gloves",
     "Hand Of Justice",
-    "Sterak's Gage",
     "Bloodthirster",
+    "Sterak's Gage",
     "Infinity Edge"
    ]
   },
@@ -11547,7 +11714,7 @@
    "unit": "Xayah",
    "tier": "C",
    "avg": 4.7,
-   "win": 13.6,
+   "win": 13.7,
    "freq": 6.3,
    "items": [
     "Infinity Edge",
@@ -11574,9 +11741,9 @@
   {
    "unit": "Kayn",
    "tier": "C",
-   "avg": 4.74,
+   "avg": 4.73,
    "win": 9.7,
-   "freq": 6.7,
+   "freq": 7.3,
    "items": [
     "Thief's Gloves",
     "Infinity Edge",
@@ -11589,21 +11756,21 @@
    "unit": "Lux",
    "tier": "C",
    "avg": 4.76,
-   "win": 9.9,
+   "win": 10,
    "freq": 3,
    "items": [
     "Jeweled Gauntlet",
     "Spear of Shojin",
     "Void Staff",
     "Rabadon's Deathcap",
-    "Giant Slayer"
+    "Morellonomicon"
    ]
   },
   {
    "unit": "Elise",
    "tier": "C",
    "avg": 4.78,
-   "win": 9.9,
+   "win": 10,
    "freq": 5.1,
    "items": [
     "Jeweled Gauntlet",
@@ -11618,13 +11785,27 @@
    "tier": "D",
    "avg": 4.87,
    "win": 10.2,
-   "freq": 4.1,
+   "freq": 4,
    "items": [
     "Jeweled Gauntlet",
     "Spear of Shojin",
     "Striker's Flail",
     "Rabadon's Deathcap",
     "Void Staff"
+   ]
+  },
+  {
+   "unit": "Senna",
+   "tier": "D",
+   "avg": 4.88,
+   "win": 11.2,
+   "freq": 3.4,
+   "items": [
+    "Spear of Shojin",
+    "Infinity Edge",
+    "Last Whisper",
+    "Blue Buff",
+    "Deathblade"
    ]
   },
   {
@@ -11642,59 +11823,45 @@
    ]
   },
   {
-   "unit": "Senna",
-   "tier": "D",
-   "avg": 4.88,
-   "win": 11.1,
-   "freq": 3.4,
-   "items": [
-    "Spear of Shojin",
-    "Infinity Edge",
-    "Last Whisper",
-    "Blue Buff",
-    "Deathblade"
-   ]
-  },
-  {
    "unit": "Renekton",
    "tier": "D",
    "avg": 4.96,
    "win": 7.4,
-   "freq": 3.2,
+   "freq": 3.3,
    "items": [
-    "Sterak's Gage",
     "Hand Of Justice",
+    "Sterak's Gage",
     "Infinity Edge",
-    "Gargoyle Stoneplate",
+    "Adaptive Helm",
     "Titan's Resolve"
-   ]
-  },
-  {
-   "unit": "Ezreal",
-   "tier": "D",
-   "avg": 4.99,
-   "win": 7.9,
-   "freq": 4.5,
-   "items": [
-    "Infinity Edge",
-    "Guinsoo's Rageblade",
-    "Last Whisper",
-    "Spear of Shojin",
-    "Blue Buff"
    ]
   },
   {
    "unit": "Sett",
    "tier": "D",
-   "avg": 4.99,
-   "win": 8.9,
-   "freq": 6.6,
+   "avg": 4.96,
+   "win": 9,
+   "freq": 7.1,
    "items": [
     "Infinity Edge",
     "Gargoyle Stoneplate",
     "Hand Of Justice",
     "Spirit Visage",
     "Thief's Gloves"
+   ]
+  },
+  {
+   "unit": "Ezreal",
+   "tier": "D",
+   "avg": 4.97,
+   "win": 8,
+   "freq": 5.1,
+   "items": [
+    "Infinity Edge",
+    "Guinsoo's Rageblade",
+    "Last Whisper",
+    "Spear of Shojin",
+    "Blue Buff"
    ]
   },
   {
@@ -11707,20 +11874,20 @@
     "Spear of Shojin",
     "Infinity Edge",
     "Last Whisper",
-    "Red Buff",
-    "Guinsoo's Rageblade"
+    "Guinsoo's Rageblade",
+    "Red Buff"
    ]
   },
   {
    "unit": "Renata Glasc",
    "tier": "D",
    "avg": 5.11,
-   "win": 9.6,
-   "freq": 2,
+   "win": 9.7,
+   "freq": 2.1,
    "items": [
     "Archangel's Staff",
-    "Morellonomicon",
     "Hextech Gunblade",
+    "Morellonomicon",
     "Void Staff",
     "Spear of Shojin"
    ]
@@ -11728,8 +11895,8 @@
   {
    "unit": "Zoe",
    "tier": "D",
-   "avg": 5.27,
-   "win": 5.7,
+   "avg": 5.25,
+   "win": 5.9,
    "freq": 1.3,
    "items": [
     "Jeweled Gauntlet",
@@ -11742,8 +11909,8 @@
   {
    "unit": "Yunara",
    "tier": "D",
-   "avg": 5.44,
-   "win": 7.5,
+   "avg": 5.43,
+   "win": 7.4,
    "freq": 1.2,
    "items": [
     "Guinsoo's Rageblade",
@@ -11756,8 +11923,8 @@
   {
    "unit": "Katarina",
    "tier": "D",
-   "avg": 5.45,
-   "win": 8.3,
+   "avg": 5.46,
+   "win": 8.1,
    "freq": 0.9,
    "items": [
     "Jeweled Gauntlet",
@@ -12668,6 +12835,11 @@
    "name": "True Damage Prismatic Tour",
    "tier": "C",
    "icon": "true_damage_prismatic_tour"
+  },
+  {
+   "name": "Unearthed Treasure",
+   "tier": "C",
+   "icon": "unearthed_treasure"
   },
   {
    "name": "Upward Mobility",
